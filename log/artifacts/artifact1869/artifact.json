@@ -2,20 +2,20 @@
   "setKey": "GladiatorsFinale",
   "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "def",
-      "value": 23.0
+      "key": "def_",
+      "value": 5.1
+    },
+    {
+      "key": "critDMG_",
+      "value": 5.4
     },
     {
       "key": "eleMas",
       "value": 23.0
-    },
-    {
-      "key": "def_",
-      "value": 5.8
     },
     {
       "key": "atk",

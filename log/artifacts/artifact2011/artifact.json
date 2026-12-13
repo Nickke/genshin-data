@@ -1,20 +1,16 @@
 {
-  "setKey": "Berserker",
-  "slotKey": "plume",
+  "setKey": "Instructor",
+  "slotKey": "flower",
   "rarity": 3,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 11.0
-    },
-    {
       "key": "critRate_",
-      "value": 2.1
+      "value": 1.9
     }
   ],
-  "location": "Gorou",
+  "location": "",
   "lock": false,
   "id": 2011
 }

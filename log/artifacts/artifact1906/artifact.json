@@ -6,20 +6,20 @@
   "level": 0,
   "substats": [
     {
-      "key": "def",
+      "key": "enerRech_",
+      "value": 6.5
+    },
+    {
+      "key": "eleMas",
       "value": 21.0
     },
     {
-      "key": "hp_",
-      "value": 5.8
+      "key": "hp",
+      "value": 209.0
     },
     {
       "key": "def_",
-      "value": 5.8
-    },
-    {
-      "key": "hp",
-      "value": 239.0
+      "value": 5.1
     }
   ],
   "location": "",

@@ -2,12 +2,12 @@
   "setKey": "BlizzardStrayer",
   "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "eleMas",
   "level": 0,
   "substats": [
     {
-      "key": "critDMG_",
-      "value": 7.0
+      "key": "enerRech_",
+      "value": 5.8
     },
     {
       "key": "atk",
@@ -15,14 +15,14 @@
     },
     {
       "key": "hp",
-      "value": 269.0
+      "value": 209.0
     },
     {
-      "key": "eleMas",
-      "value": 23.0
+      "key": "atk_",
+      "value": 5.3
     }
   ],
-  "location": "Layla",
+  "location": "",
   "lock": false,
   "id": 1965
 }

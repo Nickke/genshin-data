@@ -1,13 +1,13 @@
 {
-  "setKey": "Berserker",
-  "slotKey": "plume",
+  "setKey": "Instructor",
+  "slotKey": "flower",
   "rarity": 3,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 3.5
+      "key": "critRate_",
+      "value": 2.3
     }
   ],
   "location": "",

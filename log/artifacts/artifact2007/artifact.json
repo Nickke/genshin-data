@@ -1,13 +1,13 @@
 {
-  "setKey": "Instructor",
-  "slotKey": "flower",
+  "setKey": "Adventurer",
+  "slotKey": "goblet",
   "rarity": 3,
-  "mainStatKey": "hp",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "critRate_",
-      "value": 2.3
+      "key": "atk_",
+      "value": 2.8
     }
   ],
   "location": "",

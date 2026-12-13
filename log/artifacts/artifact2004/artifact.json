@@ -1,13 +1,13 @@
 {
-  "setKey": "TheExile",
+  "setKey": "LuckyDog",
   "slotKey": "flower",
   "rarity": 3,
   "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 3.2
+      "key": "atk_",
+      "value": 3.5
     }
   ],
   "location": "",

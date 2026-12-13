@@ -4,7 +4,12 @@
   "rarity": 4,
   "mainStatKey": "hp",
   "level": 0,
-  "substats": [],
+  "substats": [
+    {
+      "key": "enerRech_",
+      "value": 307.0
+    }
+  ],
   "location": "",
   "lock": false,
   "id": 1986

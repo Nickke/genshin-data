@@ -2,27 +2,27 @@
   "setKey": "GladiatorsFinale",
   "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "def_",
+  "mainStatKey": "critDMG_",
   "level": 0,
   "substats": [
     {
-      "key": "critDMG_",
-      "value": 5.4
-    },
-    {
-      "key": "eleMas",
-      "value": 16.0
-    },
-    {
-      "key": "critRate_",
-      "value": 3.9
+      "key": "def_",
+      "value": 6.6
     },
     {
       "key": "enerRech_",
       "value": 5.8
+    },
+    {
+      "key": "hp_",
+      "value": 4.7
+    },
+    {
+      "key": "atk_",
+      "value": 4.1
     }
   ],
-  "location": "Gorou",
+  "location": "Xinyan",
   "lock": true,
   "id": 1808
 }

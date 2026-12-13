@@ -1,13 +1,13 @@
 {
-  "setKey": "Berserker",
+  "setKey": "TheExile",
   "slotKey": "flower",
   "rarity": 3,
   "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "critDMG_",
-      "value": 4.2
+      "key": "hp_",
+      "value": 3.2
     }
   ],
   "location": "",

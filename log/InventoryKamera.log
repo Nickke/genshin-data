@@ -1,13 +1,13 @@
-2026-12-13 19:53:48.149|INFO|InventoryKamera|Kamera initialized
-2026-12-13 19:53:49.672|INFO|GenshinProcesor|Scraper initialized
-2026-12-13 19:53:49.705|INFO|MainForm|Inventory Kamera version 2.0.7
-2026-12-13 19:53:49.944|INFO|DatabaseManager|Checking for newer game data...
-2026-12-13 19:53:50.356|INFO|DatabaseManager|Checking for newer game data...
-2026-12-13 19:53:50.442|INFO|MainForm|Game data is up to date (7.2)
-2026-12-13 19:53:50.607|INFO|MainForm|Current game data is up to date with data for 7.2
-2026-12-13 19:54:05.507|INFO|MainForm|Starting scan
-2026-12-13 19:54:05.507|INFO|MainForm|Hotkey registered
-2026-12-13 19:54:05.507|INFO|MainForm|Scan settings: 
+2026-12-13 21:31:12.500|INFO|InventoryKamera|Kamera initialized
+2026-12-13 21:31:13.550|INFO|GenshinProcesor|Scraper initialized
+2026-12-13 21:31:13.573|INFO|MainForm|Inventory Kamera version 2.0.8
+2026-12-13 21:31:13.752|INFO|DatabaseManager|Checking for newer game data...
+2026-12-13 21:31:13.910|INFO|DatabaseManager|Checking for newer game data...
+2026-12-13 21:31:14.211|INFO|MainForm|Current game data is up to date with data for 7.2
+2026-12-13 21:31:14.211|INFO|MainForm|Game data is up to date (7.2)
+2026-12-13 21:31:16.652|INFO|MainForm|Starting scan
+2026-12-13 21:31:16.652|INFO|MainForm|Hotkey registered
+2026-12-13 21:31:16.652|INFO|MainForm|Scan settings: 
 	Game Version Data:			 7.2
 	Weapons:				 True
 	Artifacts:				 True
@@ -21,541 +21,560 @@
 	Min Artifact Level:		 0
 	Equip Artifacts:		 True
 	Delay:					 0
-2026-12-13 19:54:05.612|INFO|InventoryKamera|Kamera initialized
-2026-12-13 19:54:05.612|INFO|MainForm|Resolution: 1600x900
-2026-12-13 19:54:07.982|INFO|InventoryKamera|Logging directory reset
-2026-12-13 19:54:08.570|INFO|GenshinProcesor|Internally set traveler custom name to nickke
-2026-12-13 19:54:08.570|INFO|GenshinProcesor|Internally set wanderer custom name to zefiro
-2026-12-13 19:54:08.570|INFO|GenshinProcesor|Internally set manekin custom name to bruce
-2026-12-13 19:54:08.570|INFO|GenshinProcesor|Internally set manekina custom name to saphire
-2026-12-13 19:54:08.570|INFO|InventoryKamera|Scanning weapons...
-2026-12-13 19:54:14.145|INFO|UserInterface|Parsed 193 weapons to scan
-2026-12-13 19:54:14.145|INFO|WeaponScraper|Found 193 for weapon count.
-2026-12-13 19:54:53.128|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:53.345|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:53.720|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:53.752|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:56.786|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:56.860|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:57.138|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:57.230|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:57.333|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:57.567|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:57.749|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:57.907|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:58.132|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:58.305|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:58.520|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:58.738|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:58.879|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:59.073|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:59.249|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:59.478|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:59.634|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:54:59.829|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:55:00.058|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:55:00.232|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:55:00.394|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:55:00.563|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:55:00.782|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:55:00.989|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
-2026-12-13 19:55:02.451|INFO|WeaponScraper|Stopping weapon scan based on scans queued (193 of 193)
-2026-12-13 19:55:04.466|INFO|InventoryKamera|Done scanning weapons
-2026-12-13 19:55:04.466|INFO|InventoryKamera|Scanning artifacts...
-2026-12-13 19:55:09.569|INFO|UserInterface|Parsed 2015 artifacts to scan
-2026-12-13 19:55:09.569|INFO|ArtifactScraper|Found 2015 for artifact count.
-2026-12-13 20:04:04.086|INFO|ArtifactScraper|Stopping artifact scan based on scans queued (2015 of 2015)
-2026-12-13 20:04:06.111|INFO|InventoryKamera|Done scanning artifacts
-2026-12-13 20:04:06.111|INFO|InventoryKamera|Scanning characters...
-2026-12-13 20:04:10.385|INFO|CharacterScraper|Sandrone Level: 90
-2026-12-13 20:04:10.385|INFO|CharacterScraper|Sandrone Ascended: False
-2026-12-13 20:04:11.964|INFO|CharacterScraper|Sandrone Constellation: 0
-2026-12-13 20:04:14.494|INFO|CharacterScraper|Sandrone Talents: {auto=10, skill=8, burst=9}
-2026-12-13 20:04:14.765|INFO|CharacterScraper|Scanned Sandrone successfully
-2026-12-13 20:04:16.324|INFO|CharacterScraper|Odette Level: 90
-2026-12-13 20:04:16.324|INFO|CharacterScraper|Odette Ascended: False
-2026-12-13 20:04:17.912|INFO|CharacterScraper|Odette Constellation: 0
-2026-12-13 20:04:20.388|INFO|CharacterScraper|Odette Talents: {auto=6, skill=10, burst=9}
-2026-12-13 20:04:20.655|INFO|CharacterScraper|Scanned Odette successfully
-2026-12-13 20:04:22.265|INFO|CharacterScraper|KukiShinobu Level: 90
-2026-12-13 20:04:22.265|INFO|CharacterScraper|KukiShinobu Ascended: False
-2026-12-13 20:04:26.256|INFO|CharacterScraper|KukiShinobu Constellation: 6
-2026-12-13 20:04:28.706|INFO|CharacterScraper|KukiShinobu Talents: {auto=10, skill=13, burst=13}
-2026-12-13 20:04:28.963|INFO|CharacterScraper|KukiShinobu constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:04:28.963|INFO|CharacterScraper|Scanned KukiShinobu successfully
-2026-12-13 20:04:30.634|INFO|CharacterScraper|Vesna Level: 90
-2026-12-13 20:04:30.634|INFO|CharacterScraper|Vesna Ascended: False
-2026-12-13 20:04:32.291|INFO|CharacterScraper|Vesna Constellation: 0
-2026-12-13 20:04:34.730|INFO|CharacterScraper|Vesna Talents: {auto=6, skill=9, burst=8}
-2026-12-13 20:04:34.985|INFO|CharacterScraper|Scanned Vesna successfully
-2026-12-13 20:04:36.588|INFO|CharacterScraper|Columbina Level: 90
-2026-12-13 20:04:36.588|INFO|CharacterScraper|Columbina Ascended: False
-2026-12-13 20:04:38.193|INFO|CharacterScraper|Columbina Constellation: 0
-2026-12-13 20:04:40.644|INFO|CharacterScraper|Columbina Talents: {auto=6, skill=8, burst=8}
-2026-12-13 20:04:40.906|INFO|CharacterScraper|Scanned Columbina successfully
-2026-12-13 20:04:42.433|INFO|CharacterScraper|Zibai Level: 80
-2026-12-13 20:04:42.433|INFO|CharacterScraper|Zibai Ascended: False
-2026-12-13 20:04:43.979|INFO|CharacterScraper|Zibai Constellation: 0
-2026-12-13 20:04:46.429|INFO|CharacterScraper|Zibai Talents: {auto=6, skill=8, burst=6}
-2026-12-13 20:04:46.692|INFO|CharacterScraper|Scanned Zibai successfully
-2026-12-13 20:04:48.270|INFO|CharacterScraper|Mitya Level: 70
-2026-12-13 20:04:48.270|INFO|CharacterScraper|Mitya Ascended: False
-2026-12-13 20:04:49.822|INFO|CharacterScraper|Mitya Constellation: 0
-2026-12-13 20:04:52.260|INFO|CharacterScraper|Mitya Talents: {auto=4, skill=6, burst=4}
-2026-12-13 20:04:52.526|INFO|CharacterScraper|Scanned Mitya successfully
-2026-12-13 20:04:54.060|INFO|CharacterScraper|Zhongli Level: 90
-2026-12-13 20:04:54.060|INFO|CharacterScraper|Zhongli Ascended: False
-2026-12-13 20:04:55.641|INFO|CharacterScraper|Zhongli Constellation: 0
-2026-12-13 20:04:58.017|INFO|CharacterScraper|Zhongli Talents: {auto=8, skill=10, burst=10}
-2026-12-13 20:04:58.273|INFO|CharacterScraper|Scanned Zhongli successfully
-2026-12-13 20:04:59.842|INFO|CharacterScraper|YumemizukiMizuki Level: 90
-2026-12-13 20:04:59.842|INFO|CharacterScraper|YumemizukiMizuki Ascended: False
-2026-12-13 20:05:02.308|INFO|CharacterScraper|YumemizukiMizuki Constellation: 2
-2026-12-13 20:05:04.688|INFO|CharacterScraper|YumemizukiMizuki Talents: {auto=7, skill=10, burst=9}
-2026-12-13 20:05:04.949|INFO|CharacterScraper|Scanned YumemizukiMizuki successfully
-2026-12-13 20:05:06.527|INFO|CharacterScraper|Xiao Level: 90
-2026-12-13 20:05:06.527|INFO|CharacterScraper|Xiao Ascended: False
-2026-12-13 20:05:08.592|INFO|CharacterScraper|Xiao Constellation: 1
-2026-12-13 20:05:10.960|INFO|CharacterScraper|Xiao Talents: {auto=10, skill=9, burst=10}
-2026-12-13 20:05:11.225|INFO|CharacterScraper|Scanned Xiao successfully
-2026-12-13 20:05:12.938|INFO|CharacterScraper|Skirk Level: 90
-2026-12-13 20:05:12.938|INFO|CharacterScraper|Skirk Ascended: False
-2026-12-13 20:05:14.510|INFO|CharacterScraper|Skirk Constellation: 0
-2026-12-13 20:05:16.893|INFO|CharacterScraper|Skirk Talents: {auto=10, skill=10, burst=10}
-2026-12-13 20:05:17.160|INFO|CharacterScraper|Scanned Skirk successfully
-2026-12-13 20:05:18.729|INFO|CharacterScraper|Wriothesley Level: 90
-2026-12-13 20:05:18.729|INFO|CharacterScraper|Wriothesley Ascended: False
-2026-12-13 20:05:20.828|INFO|CharacterScraper|Wriothesley Constellation: 1
-2026-12-13 20:05:23.230|INFO|CharacterScraper|Wriothesley Talents: {auto=10, skill=10, burst=10}
-2026-12-13 20:05:23.487|INFO|CharacterScraper|Scanned Wriothesley successfully
-2026-12-13 20:05:25.012|INFO|CharacterScraper|TravelerCryo Level: 90
-2026-12-13 20:05:25.012|INFO|CharacterScraper|TravelerCryo Ascended: False
-2026-12-13 20:05:28.801|INFO|CharacterScraper|TravelerCryo Constellation: 6
-2026-12-13 20:05:31.178|INFO|CharacterScraper|TravelerCryo Talents: {auto=10, skill=11, burst=12}
-2026-12-13 20:05:31.440|INFO|CharacterScraper|TravelerCryo constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:05:31.440|INFO|CharacterScraper|Scanned TravelerCryo successfully
-2026-12-13 20:05:32.983|INFO|CharacterScraper|KamisatoAyaka Level: 90
-2026-12-13 20:05:32.983|INFO|CharacterScraper|KamisatoAyaka Ascended: False
-2026-12-13 20:05:34.984|INFO|CharacterScraper|KamisatoAyaka Constellation: 1
-2026-12-13 20:05:37.366|INFO|CharacterScraper|KamisatoAyaka Talents: {auto=4, skill=5, burst=4}
-2026-12-13 20:05:37.617|INFO|CharacterScraper|Scanned KamisatoAyaka successfully
-2026-12-13 20:05:39.155|INFO|CharacterScraper|RaidenShogun Level: 90
-2026-12-13 20:05:39.155|INFO|CharacterScraper|RaidenShogun Ascended: False
-2026-12-13 20:05:40.686|INFO|CharacterScraper|RaidenShogun Constellation: 0
-2026-12-13 20:05:43.080|INFO|CharacterScraper|RaidenShogun Talents: {auto=10, skill=10, burst=10}
-2026-12-13 20:05:43.341|INFO|CharacterScraper|Scanned RaidenShogun successfully
-2026-12-13 20:05:44.870|INFO|CharacterScraper|Nefer Level: 90
-2026-12-13 20:05:44.870|INFO|CharacterScraper|Nefer Ascended: False
-2026-12-13 20:05:46.403|INFO|CharacterScraper|Nefer Constellation: 0
-2026-12-13 20:05:48.857|INFO|CharacterScraper|Nefer Talents: {auto=6, skill=10, burst=9}
-2026-12-13 20:05:49.111|INFO|CharacterScraper|Scanned Nefer successfully
-2026-12-13 20:05:50.700|INFO|CharacterScraper|Lauma Level: 90
-2026-12-13 20:05:50.700|INFO|CharacterScraper|Lauma Ascended: False
-2026-12-13 20:05:52.237|INFO|CharacterScraper|Lauma Constellation: 0
-2026-12-13 20:05:54.686|INFO|CharacterScraper|Lauma Talents: {auto=10, skill=10, burst=10}
-2026-12-13 20:05:54.952|INFO|CharacterScraper|Scanned Lauma successfully
-2026-12-13 20:05:56.529|INFO|CharacterScraper|Alhaitham Level: 90
-2026-12-13 20:05:56.529|INFO|CharacterScraper|Alhaitham Ascended: False
-2026-12-13 20:05:58.489|INFO|CharacterScraper|Alhaitham Constellation: 1
-2026-12-13 20:06:00.944|INFO|CharacterScraper|Alhaitham Talents: {auto=10, skill=10, burst=10}
-2026-12-13 20:06:01.197|INFO|CharacterScraper|Scanned Alhaitham successfully
-2026-12-13 20:06:03.468|INFO|CharacterScraper|Nahida Level: 90
-2026-12-13 20:06:03.468|INFO|CharacterScraper|Nahida Ascended: False
-2026-12-13 20:06:05.004|INFO|CharacterScraper|Nahida Constellation: 0
-2026-12-13 20:06:07.364|INFO|CharacterScraper|Nahida Talents: {auto=10, skill=10, burst=10}
-2026-12-13 20:06:07.628|INFO|CharacterScraper|Scanned Nahida successfully
-2026-12-13 20:06:09.186|INFO|CharacterScraper|Furina Level: 90
-2026-12-13 20:06:09.186|INFO|CharacterScraper|Furina Ascended: False
-2026-12-13 20:06:10.754|INFO|CharacterScraper|Furina Constellation: 0
-2026-12-13 20:06:13.119|INFO|CharacterScraper|Furina Talents: {auto=10, skill=10, burst=10}
-2026-12-13 20:06:13.379|INFO|CharacterScraper|Scanned Furina successfully
-2026-12-13 20:06:14.938|INFO|CharacterScraper|Neuvillette Level: 90
-2026-12-13 20:06:14.938|INFO|CharacterScraper|Neuvillette Ascended: False
-2026-12-13 20:06:16.472|INFO|CharacterScraper|Neuvillette Constellation: 0
-2026-12-13 20:06:18.880|INFO|CharacterScraper|Neuvillette Talents: {auto=10, skill=10, burst=10}
-2026-12-13 20:06:19.136|INFO|CharacterScraper|Scanned Neuvillette successfully
-2026-12-13 20:06:20.667|INFO|CharacterScraper|Yelan Level: 90
-2026-12-13 20:06:20.667|INFO|CharacterScraper|Yelan Ascended: False
-2026-12-13 20:06:22.189|INFO|CharacterScraper|Yelan Constellation: 0
-2026-12-13 20:06:24.589|INFO|CharacterScraper|Yelan Talents: {auto=6, skill=9, burst=10}
-2026-12-13 20:06:24.847|INFO|CharacterScraper|Scanned Yelan successfully
-2026-12-13 20:06:26.406|INFO|CharacterScraper|Durin Level: 90
-2026-12-13 20:06:26.406|INFO|CharacterScraper|Durin Ascended: False
-2026-12-13 20:06:27.956|INFO|CharacterScraper|Durin Constellation: 0
-2026-12-13 20:06:30.342|INFO|CharacterScraper|Durin Talents: {auto=6, skill=8, burst=10}
-2026-12-13 20:06:30.595|INFO|CharacterScraper|Scanned Durin successfully
-2026-12-13 20:06:32.125|INFO|CharacterScraper|Mavuika Level: 90
-2026-12-13 20:06:32.125|INFO|CharacterScraper|Mavuika Ascended: False
-2026-12-13 20:06:33.658|INFO|CharacterScraper|Mavuika Constellation: 0
-2026-12-13 20:06:36.044|INFO|CharacterScraper|Mavuika Talents: {auto=10, skill=10, burst=10}
-2026-12-13 20:06:36.303|INFO|CharacterScraper|Scanned Mavuika successfully
-2026-12-13 20:06:37.847|INFO|CharacterScraper|Dehya Level: 90
-2026-12-13 20:06:37.847|INFO|CharacterScraper|Dehya Ascended: False
-2026-12-13 20:06:40.258|INFO|CharacterScraper|Dehya Constellation: 2
-2026-12-13 20:06:42.642|INFO|CharacterScraper|Dehya Talents: {auto=6, skill=8, burst=8}
-2026-12-13 20:06:42.908|INFO|CharacterScraper|Scanned Dehya successfully
-2026-12-13 20:06:44.458|INFO|CharacterScraper|Yoimiya Level: 90
-2026-12-13 20:06:44.458|INFO|CharacterScraper|Yoimiya Ascended: False
-2026-12-13 20:06:46.440|INFO|CharacterScraper|Yoimiya Constellation: 1
-2026-12-13 20:06:48.784|INFO|CharacterScraper|Yoimiya Talents: {auto=6, skill=9, burst=8}
-2026-12-13 20:06:49.049|INFO|CharacterScraper|Scanned Yoimiya successfully
-2026-12-13 20:06:50.590|INFO|CharacterScraper|Noelle Level: 90
-2026-12-13 20:06:50.590|INFO|CharacterScraper|Noelle Ascended: False
-2026-12-13 20:06:54.385|INFO|CharacterScraper|Noelle Constellation: 5
-2026-12-13 20:06:56.708|INFO|CharacterScraper|Noelle Talents: {auto=6, skill=10, burst=11}
-2026-12-13 20:06:56.964|INFO|CharacterScraper|Noelle constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:06:56.964|INFO|CharacterScraper|Scanned Noelle successfully
-2026-12-13 20:06:58.541|INFO|CharacterScraper|Sucrose Level: 90
-2026-12-13 20:06:58.541|INFO|CharacterScraper|Sucrose Ascended: False
-2026-12-13 20:07:02.367|INFO|CharacterScraper|Sucrose Constellation: 6
-2026-12-13 20:07:04.823|INFO|CharacterScraper|Sucrose Talents: {auto=8, skill=10, burst=12}
-2026-12-13 20:07:05.088|INFO|CharacterScraper|Sucrose constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:07:05.088|INFO|CharacterScraper|Scanned Sucrose successfully
-2026-12-13 20:07:06.631|INFO|CharacterScraper|Kaeya Level: 90
-2026-12-13 20:07:06.631|INFO|CharacterScraper|Kaeya Ascended: False
-2026-12-13 20:07:09.958|INFO|CharacterScraper|Kaeya Constellation: 4
-2026-12-13 20:07:12.335|INFO|CharacterScraper|Kaeya Talents: {auto=5, skill=9, burst=9}
-2026-12-13 20:07:12.588|INFO|CharacterScraper|Kaeya constellation 3+, adjusting scanned skill level
-2026-12-13 20:07:12.588|INFO|CharacterScraper|Scanned Kaeya successfully
-2026-12-13 20:07:14.126|INFO|CharacterScraper|Alyosha Level: 90
-2026-12-13 20:07:14.126|INFO|CharacterScraper|Alyosha Ascended: False
-2026-12-13 20:07:17.921|INFO|CharacterScraper|Alyosha Constellation: 6
-2026-12-13 20:07:20.297|INFO|CharacterScraper|Alyosha Talents: {auto=8, skill=12, burst=11}
-2026-12-13 20:07:20.558|INFO|CharacterScraper|Alyosha constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:07:20.558|INFO|CharacterScraper|Scanned Alyosha successfully
-2026-12-13 20:07:22.104|INFO|CharacterScraper|Fischl Level: 90
-2026-12-13 20:07:22.104|INFO|CharacterScraper|Fischl Ascended: False
-2026-12-13 20:07:25.019|INFO|CharacterScraper|Fischl Constellation: 3
-2026-12-13 20:07:27.404|INFO|CharacterScraper|Fischl Talents: {auto=8, skill=12, burst=8}
-2026-12-13 20:07:27.664|INFO|CharacterScraper|Fischl constellation 3+, adjusting scanned skill level
-2026-12-13 20:07:27.664|INFO|CharacterScraper|Scanned Fischl successfully
-2026-12-13 20:07:29.206|INFO|CharacterScraper|Xingqiu Level: 90
-2026-12-13 20:07:29.206|INFO|CharacterScraper|Xingqiu Ascended: False
-2026-12-13 20:07:33.063|INFO|CharacterScraper|Xingqiu Constellation: 6
-2026-12-13 20:07:35.456|INFO|CharacterScraper|Xingqiu Talents: {auto=10, skill=13, burst=13}
-2026-12-13 20:07:35.706|INFO|CharacterScraper|Xingqiu constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:07:35.706|INFO|CharacterScraper|Scanned Xingqiu successfully
-2026-12-13 20:07:37.262|INFO|CharacterScraper|Bennett Level: 90
-2026-12-13 20:07:37.262|INFO|CharacterScraper|Bennett Ascended: False
-2026-12-13 20:07:41.026|INFO|CharacterScraper|Bennett Constellation: 6
-2026-12-13 20:07:43.397|INFO|CharacterScraper|Bennett Talents: {auto=8, skill=12, burst=13}
-2026-12-13 20:07:43.662|INFO|CharacterScraper|Bennett constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:07:43.662|INFO|CharacterScraper|Scanned Bennett successfully
-2026-12-13 20:07:45.233|INFO|CharacterScraper|Jean Level: 80
-2026-12-13 20:07:45.233|INFO|CharacterScraper|Jean Ascended: False
-2026-12-13 20:07:47.209|INFO|CharacterScraper|Jean Constellation: 1
-2026-12-13 20:07:49.617|INFO|CharacterScraper|Jean Talents: {auto=7, skill=8, burst=8}
-2026-12-13 20:07:49.884|INFO|CharacterScraper|Scanned Jean successfully
-2026-12-13 20:07:51.425|INFO|CharacterScraper|Cyno Level: 80
-2026-12-13 20:07:51.425|INFO|CharacterScraper|Cyno Ascended: False
-2026-12-13 20:07:52.975|INFO|CharacterScraper|Cyno Constellation: 0
-2026-12-13 20:07:55.406|INFO|CharacterScraper|Cyno Talents: {auto=6, skill=6, burst=6}
-2026-12-13 20:07:55.659|INFO|CharacterScraper|Scanned Cyno successfully
-2026-12-13 20:07:57.198|INFO|CharacterScraper|Mualani Level: 80
-2026-12-13 20:07:57.198|INFO|CharacterScraper|Mualani Ascended: False
-2026-12-13 20:07:58.728|INFO|CharacterScraper|Mualani Constellation: 0
-2026-12-13 20:08:01.120|INFO|CharacterScraper|Mualani Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:08:01.377|INFO|CharacterScraper|Scanned Mualani successfully
-2026-12-13 20:08:02.900|INFO|CharacterScraper|Arlecchino Level: 80
-2026-12-13 20:08:02.900|INFO|CharacterScraper|Arlecchino Ascended: False
-2026-12-13 20:08:04.444|INFO|CharacterScraper|Arlecchino Constellation: 0
-2026-12-13 20:08:06.817|INFO|CharacterScraper|Arlecchino Talents: {auto=6, skill=6, burst=6}
-2026-12-13 20:08:07.073|INFO|CharacterScraper|Scanned Arlecchino successfully
-2026-12-13 20:08:08.639|INFO|CharacterScraper|Kachina Level: 80
-2026-12-13 20:08:08.639|INFO|CharacterScraper|Kachina Ascended: False
-2026-12-13 20:08:12.441|INFO|CharacterScraper|Kachina Constellation: 6
-2026-12-13 20:08:14.800|INFO|CharacterScraper|Kachina Talents: {auto=4, skill=9, burst=8}
-2026-12-13 20:08:15.059|INFO|CharacterScraper|Kachina constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:08:15.059|INFO|CharacterScraper|Scanned Kachina successfully
-2026-12-13 20:08:16.605|INFO|CharacterScraper|Ningguang Level: 80
-2026-12-13 20:08:16.605|INFO|CharacterScraper|Ningguang Ascended: False
-2026-12-13 20:08:20.401|INFO|CharacterScraper|Ningguang Constellation: 5
-2026-12-13 20:08:22.758|INFO|CharacterScraper|Ningguang Talents: {auto=2, skill=5, burst=5}
-2026-12-13 20:08:23.020|INFO|CharacterScraper|Ningguang constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:08:23.020|INFO|CharacterScraper|Scanned Ningguang successfully
-2026-12-13 20:08:24.556|INFO|CharacterScraper|Ifa Level: 80
-2026-12-13 20:08:24.556|INFO|CharacterScraper|Ifa Ascended: False
-2026-12-13 20:08:28.312|INFO|CharacterScraper|Ifa Constellation: 5
-2026-12-13 20:08:30.711|INFO|CharacterScraper|Ifa Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:08:30.970|INFO|CharacterScraper|Ifa constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:08:30.970|INFO|CharacterScraper|Scanned Ifa successfully
-2026-12-13 20:08:32.513|INFO|CharacterScraper|Wanderer Level: 70
-2026-12-13 20:08:32.513|INFO|CharacterScraper|Wanderer Ascended: False
-2026-12-13 20:08:34.064|INFO|CharacterScraper|Wanderer Constellation: 0
-2026-12-13 20:08:36.456|INFO|CharacterScraper|Wanderer Talents: {auto=3, skill=5, burst=4}
-2026-12-13 20:08:36.711|INFO|CharacterScraper|Scanned Wanderer successfully
-2026-12-13 20:08:38.236|INFO|CharacterScraper|Qiqi Level: 70
-2026-12-13 20:08:38.236|INFO|CharacterScraper|Qiqi Ascended: False
-2026-12-13 20:08:40.213|INFO|CharacterScraper|Qiqi Constellation: 1
-2026-12-13 20:08:42.587|INFO|CharacterScraper|Qiqi Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:08:42.853|INFO|CharacterScraper|Scanned Qiqi successfully
-2026-12-13 20:08:44.386|INFO|CharacterScraper|Rosaria Level: 70
-2026-12-13 20:08:44.386|INFO|CharacterScraper|Rosaria Ascended: False
-2026-12-13 20:08:48.161|INFO|CharacterScraper|Rosaria Constellation: 6
-2026-12-13 20:08:50.522|INFO|CharacterScraper|Rosaria Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:08:50.783|INFO|CharacterScraper|Rosaria constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:08:50.783|INFO|CharacterScraper|Scanned Rosaria successfully
-2026-12-13 20:08:52.330|INFO|CharacterScraper|Diona Level: 70
-2026-12-13 20:08:52.330|INFO|CharacterScraper|Diona Ascended: False
-2026-12-13 20:08:56.087|INFO|CharacterScraper|Diona Constellation: 6
-2026-12-13 20:08:58.441|INFO|CharacterScraper|Diona Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:08:58.702|INFO|CharacterScraper|Diona constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:08:58.702|INFO|CharacterScraper|Scanned Diona successfully
-2026-12-13 20:09:00.240|INFO|CharacterScraper|Chongyun Level: 70
-2026-12-13 20:09:00.240|INFO|CharacterScraper|Chongyun Ascended: False
-2026-12-13 20:09:04.015|INFO|CharacterScraper|Chongyun Constellation: 6
-2026-12-13 20:09:06.405|INFO|CharacterScraper|Chongyun Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:09:06.669|INFO|CharacterScraper|Chongyun constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:09:06.669|INFO|CharacterScraper|Scanned Chongyun successfully
-2026-12-13 20:09:08.223|INFO|CharacterScraper|Beidou Level: 70
-2026-12-13 20:09:08.223|INFO|CharacterScraper|Beidou Ascended: False
-2026-12-13 20:09:11.995|INFO|CharacterScraper|Beidou Constellation: 6
-2026-12-13 20:09:14.365|INFO|CharacterScraper|Beidou Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:09:14.621|INFO|CharacterScraper|Beidou constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:09:14.621|INFO|CharacterScraper|Scanned Beidou successfully
-2026-12-13 20:09:16.200|INFO|CharacterScraper|Razor Level: 70
-2026-12-13 20:09:16.200|INFO|CharacterScraper|Razor Ascended: False
-2026-12-13 20:09:19.077|INFO|CharacterScraper|Razor Constellation: 3
-2026-12-13 20:09:21.429|INFO|CharacterScraper|Razor Talents: {auto=2, skill=2, burst=5}
-2026-12-13 20:09:21.682|INFO|CharacterScraper|Razor constellation 3+, adjusting scanned skill level
-2026-12-13 20:09:21.682|INFO|CharacterScraper|Scanned Razor successfully
-2026-12-13 20:09:23.230|INFO|CharacterScraper|Lisa Level: 70
-2026-12-13 20:09:23.230|INFO|CharacterScraper|Lisa Ascended: False
-2026-12-13 20:09:24.795|INFO|CharacterScraper|Lisa Constellation: 0
-2026-12-13 20:09:27.167|INFO|CharacterScraper|Lisa Talents: {auto=2, skill=3, burst=3}
-2026-12-13 20:09:27.429|INFO|CharacterScraper|Scanned Lisa successfully
-2026-12-13 20:09:28.997|INFO|CharacterScraper|Xiangling Level: 70
-2026-12-13 20:09:28.997|INFO|CharacterScraper|Xiangling Ascended: False
-2026-12-13 20:09:31.424|INFO|CharacterScraper|Xiangling Constellation: 2
-2026-12-13 20:09:33.789|INFO|CharacterScraper|Xiangling Talents: {auto=2, skill=3, burst=4}
-2026-12-13 20:09:34.053|INFO|CharacterScraper|Scanned Xiangling successfully
-2026-12-13 20:09:35.595|INFO|CharacterScraper|Varesa Level: 60
-2026-12-13 20:09:35.595|INFO|CharacterScraper|Varesa Ascended: False
-2026-12-13 20:09:37.127|INFO|CharacterScraper|Varesa Constellation: 0
-2026-12-13 20:09:39.499|INFO|CharacterScraper|Varesa Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:09:39.751|INFO|CharacterScraper|Scanned Varesa successfully
-2026-12-13 20:09:41.293|INFO|CharacterScraper|Tighnari Level: 60
-2026-12-13 20:09:41.293|INFO|CharacterScraper|Tighnari Ascended: False
-2026-12-13 20:09:43.723|INFO|CharacterScraper|Tighnari Constellation: 2
-2026-12-13 20:09:46.113|INFO|CharacterScraper|Tighnari Talents: {auto=2, skill=1, burst=1}
-2026-12-13 20:09:46.370|INFO|CharacterScraper|Scanned Tighnari successfully
-2026-12-13 20:09:47.897|INFO|CharacterScraper|Mona Level: 60
-2026-12-13 20:09:47.897|INFO|CharacterScraper|Mona Ascended: False
-2026-12-13 20:09:50.323|INFO|CharacterScraper|Mona Constellation: 2
-2026-12-13 20:09:52.683|INFO|CharacterScraper|Mona Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:09:52.936|INFO|CharacterScraper|Scanned Mona successfully
-2026-12-13 20:09:54.490|INFO|CharacterScraper|Diluc Level: 60
-2026-12-13 20:09:54.490|INFO|CharacterScraper|Diluc Ascended: False
-2026-12-13 20:09:56.887|INFO|CharacterScraper|Diluc Constellation: 2
-2026-12-13 20:09:59.248|INFO|CharacterScraper|Diluc Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:09:59.502|INFO|CharacterScraper|Scanned Diluc successfully
-2026-12-13 20:10:01.043|INFO|CharacterScraper|Illuga Level: 60
-2026-12-13 20:10:01.043|INFO|CharacterScraper|Illuga Ascended: False
-2026-12-13 20:10:02.572|INFO|CharacterScraper|Illuga Constellation: 0
-2026-12-13 20:10:04.954|INFO|CharacterScraper|Illuga Talents: {auto=2, skill=2, burst=2}
-2026-12-13 20:10:05.213|INFO|CharacterScraper|Scanned Illuga successfully
-2026-12-13 20:10:06.763|INFO|CharacterScraper|Jahoda Level: 60
-2026-12-13 20:10:06.763|INFO|CharacterScraper|Jahoda Ascended: False
-2026-12-13 20:10:09.203|INFO|CharacterScraper|Jahoda Constellation: 2
-2026-12-13 20:10:11.637|INFO|CharacterScraper|Jahoda Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:10:11.892|INFO|CharacterScraper|Scanned Jahoda successfully
-2026-12-13 20:10:13.440|INFO|CharacterScraper|LanYan Level: 60
-2026-12-13 20:10:13.440|INFO|CharacterScraper|LanYan Ascended: False
-2026-12-13 20:10:15.953|INFO|CharacterScraper|LanYan Constellation: 2
-2026-12-13 20:10:18.346|INFO|CharacterScraper|LanYan Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:10:18.602|INFO|CharacterScraper|Scanned LanYan successfully
-2026-12-13 20:10:20.308|INFO|CharacterScraper|Lynette Level: 60
-2026-12-13 20:10:20.308|INFO|CharacterScraper|Lynette Ascended: False
-2026-12-13 20:10:24.081|INFO|CharacterScraper|Lynette Constellation: 6
-2026-12-13 20:10:26.468|INFO|CharacterScraper|Lynette Talents: {auto=2, skill=5, burst=5}
-2026-12-13 20:10:26.723|INFO|CharacterScraper|Lynette constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:10:26.723|INFO|CharacterScraper|Scanned Lynette successfully
-2026-12-13 20:10:28.281|INFO|CharacterScraper|Faruzan Level: 60
-2026-12-13 20:10:28.281|INFO|CharacterScraper|Faruzan Ascended: False
-2026-12-13 20:10:32.075|INFO|CharacterScraper|Faruzan Constellation: 6
-2026-12-13 20:10:34.440|INFO|CharacterScraper|Faruzan Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:10:34.705|INFO|CharacterScraper|Faruzan constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:10:34.705|INFO|CharacterScraper|Scanned Faruzan successfully
-2026-12-13 20:10:36.229|INFO|CharacterScraper|Layla Level: 60
-2026-12-13 20:10:36.229|INFO|CharacterScraper|Layla Ascended: False
-2026-12-13 20:10:39.987|INFO|CharacterScraper|Layla Constellation: 5
-2026-12-13 20:10:42.412|INFO|CharacterScraper|Layla Talents: {auto=1, skill=4, burst=5}
-2026-12-13 20:10:42.665|INFO|CharacterScraper|Layla constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:10:42.665|INFO|CharacterScraper|Scanned Layla successfully
-2026-12-13 20:10:44.222|INFO|CharacterScraper|Kaveh Level: 60
-2026-12-13 20:10:44.222|INFO|CharacterScraper|Kaveh Ascended: False
-2026-12-13 20:10:47.070|INFO|CharacterScraper|Kaveh Constellation: 3
-2026-12-13 20:10:49.447|INFO|CharacterScraper|Kaveh Talents: {auto=1, skill=1, burst=4}
-2026-12-13 20:10:49.713|INFO|CharacterScraper|Kaveh constellation 3+, adjusting scanned skill level
-2026-12-13 20:10:49.714|INFO|CharacterScraper|Scanned Kaveh successfully
-2026-12-13 20:10:51.254|INFO|CharacterScraper|Yaoyao Level: 60
-2026-12-13 20:10:51.254|INFO|CharacterScraper|Yaoyao Ascended: False
-2026-12-13 20:10:54.099|INFO|CharacterScraper|Yaoyao Constellation: 3
-2026-12-13 20:10:56.474|INFO|CharacterScraper|Yaoyao Talents: {auto=1, skill=4, burst=1}
-2026-12-13 20:10:56.732|INFO|CharacterScraper|Yaoyao constellation 3+, adjusting scanned skill level
-2026-12-13 20:10:56.732|INFO|CharacterScraper|Scanned Yaoyao successfully
-2026-12-13 20:10:58.266|INFO|CharacterScraper|Collei Level: 60
-2026-12-13 20:10:58.266|INFO|CharacterScraper|Collei Ascended: False
-2026-12-13 20:11:02.044|INFO|CharacterScraper|Collei Constellation: 6
-2026-12-13 20:11:04.418|INFO|CharacterScraper|Collei Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:11:04.684|INFO|CharacterScraper|Collei constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:11:04.684|INFO|CharacterScraper|Scanned Collei successfully
-2026-12-13 20:11:06.216|INFO|CharacterScraper|Aino Level: 60
-2026-12-13 20:11:06.216|INFO|CharacterScraper|Aino Ascended: False
-2026-12-13 20:11:10.042|INFO|CharacterScraper|Aino Constellation: 6
-2026-12-13 20:11:12.420|INFO|CharacterScraper|Aino Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:11:12.686|INFO|CharacterScraper|Aino constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:11:12.686|INFO|CharacterScraper|Scanned Aino successfully
-2026-12-13 20:11:14.208|INFO|CharacterScraper|Candace Level: 60
-2026-12-13 20:11:14.208|INFO|CharacterScraper|Candace Ascended: False
-2026-12-13 20:11:18.134|INFO|CharacterScraper|Candace Constellation: 6
-2026-12-13 20:11:20.535|INFO|CharacterScraper|Candace Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:11:20.790|INFO|CharacterScraper|Candace constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:11:20.790|INFO|CharacterScraper|Scanned Candace successfully
-2026-12-13 20:11:22.356|INFO|CharacterScraper|Barbara Level: 60
-2026-12-13 20:11:22.356|INFO|CharacterScraper|Barbara Ascended: False
-2026-12-13 20:11:26.111|INFO|CharacterScraper|Barbara Constellation: 6
-2026-12-13 20:11:28.487|INFO|CharacterScraper|Barbara Talents: {auto=2, skill=5, burst=5}
-2026-12-13 20:11:28.747|INFO|CharacterScraper|Barbara constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:11:28.747|INFO|CharacterScraper|Scanned Barbara successfully
-2026-12-13 20:11:30.296|INFO|CharacterScraper|Gaming Level: 60
-2026-12-13 20:11:30.296|INFO|CharacterScraper|Gaming Ascended: False
-2026-12-13 20:11:33.175|INFO|CharacterScraper|Gaming Constellation: 3
-2026-12-13 20:11:35.542|INFO|CharacterScraper|Gaming Talents: {auto=1, skill=4, burst=1}
-2026-12-13 20:11:35.795|INFO|CharacterScraper|Gaming constellation 3+, adjusting scanned skill level
-2026-12-13 20:11:35.795|INFO|CharacterScraper|Scanned Gaming successfully
-2026-12-13 20:11:37.345|INFO|CharacterScraper|Chevreuse Level: 60
-2026-12-13 20:11:37.345|INFO|CharacterScraper|Chevreuse Ascended: False
-2026-12-13 20:11:39.324|INFO|CharacterScraper|Chevreuse Constellation: 1
-2026-12-13 20:11:41.714|INFO|CharacterScraper|Chevreuse Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:11:41.979|INFO|CharacterScraper|Scanned Chevreuse successfully
-2026-12-13 20:11:43.624|INFO|CharacterScraper|Thoma Level: 60
-2026-12-13 20:11:43.624|INFO|CharacterScraper|Thoma Ascended: False
-2026-12-13 20:11:45.176|INFO|CharacterScraper|Thoma Constellation: 0
-2026-12-13 20:11:47.533|INFO|CharacterScraper|Thoma Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:11:47.798|INFO|CharacterScraper|Scanned Thoma successfully
-2026-12-13 20:11:49.339|INFO|CharacterScraper|Yanfei Level: 60
-2026-12-13 20:11:49.339|INFO|CharacterScraper|Yanfei Ascended: False
-2026-12-13 20:11:52.189|INFO|CharacterScraper|Yanfei Constellation: 3
-2026-12-13 20:11:54.541|INFO|CharacterScraper|Yanfei Talents: {auto=4, skill=7, burst=4}
-2026-12-13 20:11:54.795|INFO|CharacterScraper|Yanfei constellation 3+, adjusting scanned skill level
-2026-12-13 20:11:54.795|INFO|CharacterScraper|Scanned Yanfei successfully
-2026-12-13 20:11:56.343|INFO|CharacterScraper|Xinyan Level: 60
-2026-12-13 20:11:56.343|INFO|CharacterScraper|Xinyan Ascended: False
-2026-12-13 20:12:00.087|INFO|CharacterScraper|Xinyan Constellation: 6
-2026-12-13 20:12:02.460|INFO|CharacterScraper|Xinyan Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:12:02.723|INFO|CharacterScraper|Xinyan constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:12:02.723|INFO|CharacterScraper|Scanned Xinyan successfully
-2026-12-13 20:12:04.263|INFO|CharacterScraper|Amber Level: 60
-2026-12-13 20:12:04.263|INFO|CharacterScraper|Amber Ascended: False
-2026-12-13 20:12:07.115|INFO|CharacterScraper|Amber Constellation: 3
-2026-12-13 20:12:09.450|INFO|CharacterScraper|Amber Talents: {auto=1, skill=1, burst=4}
-2026-12-13 20:12:09.708|INFO|CharacterScraper|Amber constellation 3+, adjusting scanned skill level
-2026-12-13 20:12:09.708|INFO|CharacterScraper|Scanned Amber successfully
-2026-12-13 20:12:11.234|INFO|CharacterScraper|Xilonen Level: 50
-2026-12-13 20:12:11.234|INFO|CharacterScraper|Xilonen Ascended: False
-2026-12-13 20:12:12.767|INFO|CharacterScraper|Xilonen Constellation: 0
-2026-12-13 20:12:15.150|INFO|CharacterScraper|Xilonen Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:12:15.414|INFO|CharacterScraper|Scanned Xilonen successfully
-2026-12-13 20:12:16.952|INFO|CharacterScraper|Keqing Level: 50
-2026-12-13 20:12:16.952|INFO|CharacterScraper|Keqing Ascended: False
-2026-12-13 20:12:18.538|INFO|CharacterScraper|Keqing Constellation: 0
-2026-12-13 20:12:20.912|INFO|CharacterScraper|Keqing Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:12:21.165|INFO|CharacterScraper|Scanned Keqing successfully
-2026-12-13 20:12:23.202|INFO|CharacterScraper|ShikanoinHeizou Level: 50
-2026-12-13 20:12:23.202|INFO|CharacterScraper|ShikanoinHeizou Ascended: False
-2026-12-13 20:12:26.979|INFO|CharacterScraper|ShikanoinHeizou Constellation: 6
-2026-12-13 20:12:29.354|INFO|CharacterScraper|ShikanoinHeizou Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:12:29.616|INFO|CharacterScraper|ShikanoinHeizou constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:12:29.616|INFO|CharacterScraper|Scanned ShikanoinHeizou successfully
-2026-12-13 20:12:31.495|INFO|CharacterScraper|Sayu Level: 50
-2026-12-13 20:12:31.495|INFO|CharacterScraper|Sayu Ascended: False
-2026-12-13 20:12:34.377|INFO|CharacterScraper|Sayu Constellation: 3
-2026-12-13 20:12:36.745|INFO|CharacterScraper|Sayu Talents: {auto=1, skill=1, burst=4}
-2026-12-13 20:12:37.006|INFO|CharacterScraper|Sayu constellation 3+, adjusting scanned skill level
-2026-12-13 20:12:37.006|INFO|CharacterScraper|Scanned Sayu successfully
-2026-12-13 20:12:38.545|INFO|CharacterScraper|Charlotte Level: 50
-2026-12-13 20:12:38.545|INFO|CharacterScraper|Charlotte Ascended: False
-2026-12-13 20:12:42.321|INFO|CharacterScraper|Charlotte Constellation: 6
-2026-12-13 20:12:44.734|INFO|CharacterScraper|Charlotte Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:12:44.987|INFO|CharacterScraper|Charlotte constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:12:44.987|INFO|CharacterScraper|Scanned Charlotte successfully
-2026-12-13 20:12:46.544|INFO|CharacterScraper|Freminet Level: 50
-2026-12-13 20:12:46.544|INFO|CharacterScraper|Freminet Ascended: False
-2026-12-13 20:12:50.368|INFO|CharacterScraper|Freminet Constellation: 5
-2026-12-13 20:12:52.745|INFO|CharacterScraper|Freminet Talents: {auto=4, skill=4, burst=1}
-2026-12-13 20:12:53.010|INFO|CharacterScraper|Freminet constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:12:53.011|INFO|CharacterScraper|Scanned Freminet successfully
-2026-12-13 20:12:54.532|INFO|CharacterScraper|Mika Level: 50
-2026-12-13 20:12:54.532|INFO|CharacterScraper|Mika Ascended: False
-2026-12-13 20:12:58.311|INFO|CharacterScraper|Mika Constellation: 6
-2026-12-13 20:13:00.686|INFO|CharacterScraper|Mika Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:13:00.948|INFO|CharacterScraper|Mika constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:13:00.948|INFO|CharacterScraper|Scanned Mika successfully
-2026-12-13 20:13:02.496|INFO|CharacterScraper|Valeriy Level: 50
-2026-12-13 20:13:02.496|INFO|CharacterScraper|Valeriy Ascended: False
-2026-12-13 20:13:04.510|INFO|CharacterScraper|Valeriy Constellation: 1
-2026-12-13 20:13:06.946|INFO|CharacterScraper|Valeriy Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:13:07.208|INFO|CharacterScraper|Scanned Valeriy successfully
-2026-12-13 20:13:08.845|INFO|CharacterScraper|KujouSara Level: 50
-2026-12-13 20:13:08.845|INFO|CharacterScraper|KujouSara Ascended: False
-2026-12-13 20:13:12.622|INFO|CharacterScraper|KujouSara Constellation: 6
-2026-12-13 20:13:15.041|INFO|CharacterScraper|KujouSara Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:13:15.306|INFO|CharacterScraper|KujouSara constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:13:15.306|INFO|CharacterScraper|Scanned KujouSara successfully
-2026-12-13 20:13:16.857|INFO|CharacterScraper|Kirara Level: 50
-2026-12-13 20:13:16.857|INFO|CharacterScraper|Kirara Ascended: False
-2026-12-13 20:13:18.874|INFO|CharacterScraper|Kirara Constellation: 1
-2026-12-13 20:13:21.260|INFO|CharacterScraper|Kirara Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:13:21.514|INFO|CharacterScraper|Scanned Kirara successfully
-2026-12-13 20:13:23.078|INFO|CharacterScraper|YunJin Level: 40
-2026-12-13 20:13:23.078|INFO|CharacterScraper|YunJin Ascended: False
-2026-12-13 20:13:25.920|INFO|CharacterScraper|YunJin Constellation: 3
-2026-12-13 20:13:28.307|INFO|CharacterScraper|YunJin Talents: {auto=1, skill=1, burst=4}
-2026-12-13 20:13:28.559|INFO|CharacterScraper|YunJin constellation 3+, adjusting scanned skill level
-2026-12-13 20:13:28.559|INFO|CharacterScraper|Scanned YunJin successfully
-2026-12-13 20:13:30.108|INFO|CharacterScraper|Gorou Level: 40
-2026-12-13 20:13:30.108|INFO|CharacterScraper|Gorou Ascended: False
-2026-12-13 20:13:33.400|INFO|CharacterScraper|Gorou Constellation: 4
-2026-12-13 20:13:35.780|INFO|CharacterScraper|Gorou Talents: {auto=1, skill=4, burst=1}
-2026-12-13 20:13:36.037|INFO|CharacterScraper|Gorou constellation 3+, adjusting scanned skill level
-2026-12-13 20:13:36.037|INFO|CharacterScraper|Scanned Gorou successfully
-2026-12-13 20:13:37.584|INFO|CharacterScraper|Iansan Level: 40
-2026-12-13 20:13:37.584|INFO|CharacterScraper|Iansan Ascended: False
-2026-12-13 20:13:40.461|INFO|CharacterScraper|Iansan Constellation: 3
-2026-12-13 20:13:42.832|INFO|CharacterScraper|Iansan Talents: {auto=1, skill=4, burst=1}
-2026-12-13 20:13:43.098|INFO|CharacterScraper|Iansan constellation 3+, adjusting scanned skill level
-2026-12-13 20:13:43.098|INFO|CharacterScraper|Scanned Iansan successfully
-2026-12-13 20:13:44.656|INFO|CharacterScraper|Sethos Level: 40
-2026-12-13 20:13:44.656|INFO|CharacterScraper|Sethos Ascended: False
-2026-12-13 20:13:46.213|INFO|CharacterScraper|Sethos Constellation: 0
-2026-12-13 20:13:48.604|INFO|CharacterScraper|Sethos Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:13:48.864|INFO|CharacterScraper|Scanned Sethos successfully
-2026-12-13 20:13:50.386|INFO|CharacterScraper|Dori Level: 40
-2026-12-13 20:13:50.386|INFO|CharacterScraper|Dori Ascended: False
-2026-12-13 20:13:54.158|INFO|CharacterScraper|Dori Constellation: 6
-2026-12-13 20:13:56.571|INFO|CharacterScraper|Dori Talents: {auto=1, skill=4, burst=4}
-2026-12-13 20:13:56.836|INFO|CharacterScraper|Dori constellation 5+, adjusting scanned skill and burst levels
-2026-12-13 20:13:56.836|INFO|CharacterScraper|Scanned Dori successfully
-2026-12-13 20:13:58.376|INFO|CharacterScraper|Dahlia Level: 40
-2026-12-13 20:13:58.376|INFO|CharacterScraper|Dahlia Ascended: False
-2026-12-13 20:14:00.807|INFO|CharacterScraper|Dahlia Constellation: 2
-2026-12-13 20:14:03.217|INFO|CharacterScraper|Dahlia Talents: {auto=1, skill=1, burst=1}
-2026-12-13 20:14:03.473|INFO|CharacterScraper|Scanned Dahlia successfully
-2026-12-13 20:14:04.967|INFO|CharacterScraper|Skipping Manekina: no constellation UI, returning partial data
-2026-12-13 20:14:04.967|INFO|CharacterScraper|Skipping special character Manekina (no constellation UI)
-2026-12-13 20:14:06.454|INFO|CharacterScraper|Skipping Manekin: no constellation UI, returning partial data
-2026-12-13 20:14:06.454|INFO|CharacterScraper|Skipping special character Manekin (no constellation UI)
-2026-12-13 20:14:07.967|INFO|CharacterScraper|Repeat character Sandrone detected. Finishing character scan...
-2026-12-13 20:14:09.983|INFO|InventoryKamera|Done scanning characters
-2026-12-13 20:14:09.996|INFO|InventoryKamera|Default weapon assigned to "TravelerCryo"
-2026-12-13 20:14:09.996|INFO|InventoryKamera|Scanning character development materials...
-2026-12-13 20:14:36.816|ERROR|UserInterface|Failed to parse quantity for FrostnightsGlory
-2026-12-13 20:14:37.314|ERROR|UserInterface|Failed to parse quantity for ColdCrackedShellshard
-2026-12-13 20:14:37.685|ERROR|UserInterface|Failed to parse quantity for BlazingPrismshell
-2026-12-13 20:14:51.583|INFO|InventoryKamera|Done scanning character development materials
-2026-12-13 20:14:51.583|INFO|InventoryKamera|Scanning materials...
-2026-12-13 20:16:40.369|INFO|InventoryKamera|Done scanning materials
-2026-12-13 20:16:40.385|INFO|MainForm|Data converted to GOOD
-2026-12-13 20:16:40.441|INFO|MainForm|Exported data
-2026-12-13 20:16:40.462|INFO|MainForm|Auto-copied JSON to C:\Users\nicob\Documents\GitHub\genshin-data\GenshinData
+2026-12-13 21:31:16.743|INFO|InventoryKamera|Kamera initialized
+2026-12-13 21:31:16.743|INFO|MainForm|Resolution: 1600x900
+2026-12-13 21:31:20.733|INFO|MainForm|Hotkey pressed
+2026-12-13 21:31:20.769|INFO|MainForm|Hotkey removed
+2026-12-13 21:32:04.442|INFO|MainForm|Starting scan
+2026-12-13 21:32:04.442|INFO|MainForm|Hotkey registered
+2026-12-13 21:32:04.442|INFO|MainForm|Scan settings: 
+	Game Version Data:			 7.2
+	Weapons:				 True
+	Artifacts:				 True
+	Characters:				 True
+	Dev Items:				 True
+	Materials:				 True
+	Min Weapon Rarity:		 1
+	Min Weapon Level:		 1
+	Equip Weapons:			 True
+	Min Artifact Rarity:	 1
+	Min Artifact Level:		 0
+	Equip Artifacts:		 True
+	Delay:					 0
+2026-12-13 21:32:04.519|INFO|InventoryKamera|Kamera initialized
+2026-12-13 21:32:04.519|INFO|MainForm|Resolution: 1600x900
+2026-12-13 21:32:04.519|INFO|InventoryKamera|Logging directory reset
+2026-12-13 21:32:05.091|INFO|GenshinProcesor|Internally set traveler custom name to nickke
+2026-12-13 21:32:05.117|INFO|GenshinProcesor|Internally set wanderer custom name to zefiro
+2026-12-13 21:32:05.117|INFO|GenshinProcesor|Internally set manekin custom name to bruce
+2026-12-13 21:32:05.117|INFO|GenshinProcesor|Internally set manekina custom name to saphire
+2026-12-13 21:32:05.117|INFO|InventoryKamera|Scanning weapons...
+2026-12-13 21:32:09.856|INFO|UserInterface|Parsed 194 weapons to scan
+2026-12-13 21:32:09.856|INFO|WeaponScraper|Found 194 for weapon count.
+2026-12-13 21:32:44.950|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:45.144|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:45.364|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:47.880|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:48.048|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:48.231|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:48.414|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:48.599|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:48.701|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:48.895|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:49.070|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:49.265|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:49.433|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:49.606|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:49.796|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:49.991|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:50.156|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:50.354|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:50.530|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:50.713|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:50.900|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:51.082|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:51.232|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:51.422|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:51.617|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:51.797|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:51.988|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:52.149|WARN|WeaponScraper|ScanRefinement OCR failed, defaulting refinement to 1
+2026-12-13 21:32:53.597|INFO|WeaponScraper|Stopping weapon scan based on scans queued (194 of 194)
+2026-12-13 21:32:55.615|INFO|InventoryKamera|Done scanning weapons
+2026-12-13 21:32:55.615|INFO|InventoryKamera|Scanning artifacts...
+2026-12-13 21:33:00.137|INFO|UserInterface|Parsed 2020 artifacts to scan
+2026-12-13 21:33:00.137|INFO|ArtifactScraper|Found 2020 for artifact count.
+2026-12-13 21:41:13.212|INFO|ArtifactScraper|Stopping artifact scan based on scans queued (2020 of 2020)
+2026-12-13 21:41:15.240|INFO|InventoryKamera|Done scanning artifacts
+2026-12-13 21:41:15.240|INFO|InventoryKamera|Scanning characters...
+2026-12-13 21:41:19.502|INFO|CharacterScraper|Sandrone Level: 90
+2026-12-13 21:41:19.502|INFO|CharacterScraper|Sandrone Ascended: False
+2026-12-13 21:41:21.055|INFO|CharacterScraper|Sandrone Constellation: 0
+2026-12-13 21:41:23.509|INFO|CharacterScraper|Sandrone Talents: {auto=10, skill=8, burst=9}
+2026-12-13 21:41:23.783|INFO|CharacterScraper|Scanned Sandrone successfully
+2026-12-13 21:41:25.367|INFO|CharacterScraper|Odette Level: 90
+2026-12-13 21:41:25.367|INFO|CharacterScraper|Odette Ascended: False
+2026-12-13 21:41:26.947|INFO|CharacterScraper|Odette Constellation: 0
+2026-12-13 21:41:29.370|INFO|CharacterScraper|Odette Talents: {auto=6, skill=10, burst=9}
+2026-12-13 21:41:29.636|INFO|CharacterScraper|Scanned Odette successfully
+2026-12-13 21:41:31.223|INFO|CharacterScraper|KukiShinobu Level: 90
+2026-12-13 21:41:31.223|INFO|CharacterScraper|KukiShinobu Ascended: False
+2026-12-13 21:41:34.999|INFO|CharacterScraper|KukiShinobu Constellation: 6
+2026-12-13 21:41:37.424|INFO|CharacterScraper|KukiShinobu Talents: {auto=10, skill=13, burst=13}
+2026-12-13 21:41:37.679|INFO|CharacterScraper|KukiShinobu constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:41:37.679|INFO|CharacterScraper|Scanned KukiShinobu successfully
+2026-12-13 21:41:39.237|INFO|CharacterScraper|Vesna Level: 90
+2026-12-13 21:41:39.237|INFO|CharacterScraper|Vesna Ascended: False
+2026-12-13 21:41:40.833|INFO|CharacterScraper|Vesna Constellation: 0
+2026-12-13 21:41:43.239|INFO|CharacterScraper|Vesna Talents: {auto=6, skill=9, burst=8}
+2026-12-13 21:41:43.499|INFO|CharacterScraper|Scanned Vesna successfully
+2026-12-13 21:41:45.035|INFO|CharacterScraper|Columbina Level: 90
+2026-12-13 21:41:45.035|INFO|CharacterScraper|Columbina Ascended: False
+2026-12-13 21:41:46.585|INFO|CharacterScraper|Columbina Constellation: 0
+2026-12-13 21:41:48.970|INFO|CharacterScraper|Columbina Talents: {auto=6, skill=8, burst=8}
+2026-12-13 21:41:49.223|INFO|CharacterScraper|Scanned Columbina successfully
+2026-12-13 21:41:50.785|INFO|CharacterScraper|Zibai Level: 80
+2026-12-13 21:41:50.785|INFO|CharacterScraper|Zibai Ascended: False
+2026-12-13 21:41:52.319|INFO|CharacterScraper|Zibai Constellation: 0
+2026-12-13 21:41:54.742|INFO|CharacterScraper|Zibai Talents: {auto=6, skill=8, burst=6}
+2026-12-13 21:41:54.998|INFO|CharacterScraper|Scanned Zibai successfully
+2026-12-13 21:41:56.520|INFO|CharacterScraper|Mitya Level: 70
+2026-12-13 21:41:56.520|INFO|CharacterScraper|Mitya Ascended: False
+2026-12-13 21:41:58.070|INFO|CharacterScraper|Mitya Constellation: 0
+2026-12-13 21:42:00.465|INFO|CharacterScraper|Mitya Talents: {auto=4, skill=6, burst=4}
+2026-12-13 21:42:00.724|INFO|CharacterScraper|Scanned Mitya successfully
+2026-12-13 21:42:02.273|INFO|CharacterScraper|Zhongli Level: 90
+2026-12-13 21:42:02.273|INFO|CharacterScraper|Zhongli Ascended: False
+2026-12-13 21:42:03.804|INFO|CharacterScraper|Zhongli Constellation: 0
+2026-12-13 21:42:06.159|INFO|CharacterScraper|Zhongli Talents: {auto=8, skill=10, burst=10}
+2026-12-13 21:42:06.426|INFO|CharacterScraper|Scanned Zhongli successfully
+2026-12-13 21:42:08.614|INFO|CharacterScraper|YumemizukiMizuki Level: 90
+2026-12-13 21:42:08.614|INFO|CharacterScraper|YumemizukiMizuki Ascended: False
+2026-12-13 21:42:11.017|INFO|CharacterScraper|YumemizukiMizuki Constellation: 2
+2026-12-13 21:42:13.435|INFO|CharacterScraper|YumemizukiMizuki Talents: {auto=7, skill=10, burst=9}
+2026-12-13 21:42:13.699|INFO|CharacterScraper|Scanned YumemizukiMizuki successfully
+2026-12-13 21:42:15.239|INFO|CharacterScraper|Xiao Level: 90
+2026-12-13 21:42:15.239|INFO|CharacterScraper|Xiao Ascended: False
+2026-12-13 21:42:17.218|INFO|CharacterScraper|Xiao Constellation: 1
+2026-12-13 21:42:19.654|INFO|CharacterScraper|Xiao Talents: {auto=10, skill=9, burst=10}
+2026-12-13 21:42:19.919|INFO|CharacterScraper|Scanned Xiao successfully
+2026-12-13 21:42:21.456|INFO|CharacterScraper|Skirk Level: 90
+2026-12-13 21:42:21.456|INFO|CharacterScraper|Skirk Ascended: False
+2026-12-13 21:42:22.984|INFO|CharacterScraper|Skirk Constellation: 0
+2026-12-13 21:42:25.386|INFO|CharacterScraper|Skirk Talents: {auto=10, skill=10, burst=10}
+2026-12-13 21:42:25.641|INFO|CharacterScraper|Scanned Skirk successfully
+2026-12-13 21:42:27.224|INFO|CharacterScraper|Wriothesley Level: 90
+2026-12-13 21:42:27.224|INFO|CharacterScraper|Wriothesley Ascended: False
+2026-12-13 21:42:29.187|INFO|CharacterScraper|Wriothesley Constellation: 1
+2026-12-13 21:42:31.560|INFO|CharacterScraper|Wriothesley Talents: {auto=10, skill=10, burst=10}
+2026-12-13 21:42:31.817|INFO|CharacterScraper|Scanned Wriothesley successfully
+2026-12-13 21:42:33.410|INFO|CharacterScraper|TravelerCryo Level: 90
+2026-12-13 21:42:33.410|INFO|CharacterScraper|TravelerCryo Ascended: False
+2026-12-13 21:42:37.213|INFO|CharacterScraper|TravelerCryo Constellation: 6
+2026-12-13 21:42:39.604|INFO|CharacterScraper|TravelerCryo Talents: {auto=10, skill=11, burst=12}
+2026-12-13 21:42:39.855|INFO|CharacterScraper|TravelerCryo constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:42:39.855|INFO|CharacterScraper|Scanned TravelerCryo successfully
+2026-12-13 21:42:41.419|INFO|CharacterScraper|KamisatoAyaka Level: 90
+2026-12-13 21:42:41.419|INFO|CharacterScraper|KamisatoAyaka Ascended: False
+2026-12-13 21:42:43.396|INFO|CharacterScraper|KamisatoAyaka Constellation: 1
+2026-12-13 21:42:45.813|INFO|CharacterScraper|KamisatoAyaka Talents: {auto=4, skill=5, burst=4}
+2026-12-13 21:42:46.070|INFO|CharacterScraper|Scanned KamisatoAyaka successfully
+2026-12-13 21:42:47.661|INFO|CharacterScraper|RaidenShogun Level: 90
+2026-12-13 21:42:47.661|INFO|CharacterScraper|RaidenShogun Ascended: False
+2026-12-13 21:42:49.198|INFO|CharacterScraper|RaidenShogun Constellation: 0
+2026-12-13 21:42:51.621|INFO|CharacterScraper|RaidenShogun Talents: {auto=10, skill=10, burst=10}
+2026-12-13 21:42:51.877|INFO|CharacterScraper|Scanned RaidenShogun successfully
+2026-12-13 21:42:53.417|INFO|CharacterScraper|Nefer Level: 90
+2026-12-13 21:42:53.417|INFO|CharacterScraper|Nefer Ascended: False
+2026-12-13 21:42:54.949|INFO|CharacterScraper|Nefer Constellation: 0
+2026-12-13 21:42:57.387|INFO|CharacterScraper|Nefer Talents: {auto=6, skill=10, burst=9}
+2026-12-13 21:42:57.653|INFO|CharacterScraper|Scanned Nefer successfully
+2026-12-13 21:42:59.206|INFO|CharacterScraper|Lauma Level: 90
+2026-12-13 21:42:59.206|INFO|CharacterScraper|Lauma Ascended: False
+2026-12-13 21:43:00.732|INFO|CharacterScraper|Lauma Constellation: 0
+2026-12-13 21:43:03.150|INFO|CharacterScraper|Lauma Talents: {auto=10, skill=10, burst=10}
+2026-12-13 21:43:03.411|INFO|CharacterScraper|Scanned Lauma successfully
+2026-12-13 21:43:04.956|INFO|CharacterScraper|Alhaitham Level: 90
+2026-12-13 21:43:04.956|INFO|CharacterScraper|Alhaitham Ascended: False
+2026-12-13 21:43:06.915|INFO|CharacterScraper|Alhaitham Constellation: 1
+2026-12-13 21:43:09.335|INFO|CharacterScraper|Alhaitham Talents: {auto=10, skill=10, burst=10}
+2026-12-13 21:43:09.591|INFO|CharacterScraper|Scanned Alhaitham successfully
+2026-12-13 21:43:11.135|INFO|CharacterScraper|Nahida Level: 90
+2026-12-13 21:43:11.135|INFO|CharacterScraper|Nahida Ascended: False
+2026-12-13 21:43:12.666|INFO|CharacterScraper|Nahida Constellation: 0
+2026-12-13 21:43:15.001|INFO|CharacterScraper|Nahida Talents: {auto=10, skill=10, burst=10}
+2026-12-13 21:43:15.256|INFO|CharacterScraper|Scanned Nahida successfully
+2026-12-13 21:43:16.802|INFO|CharacterScraper|Furina Level: 90
+2026-12-13 21:43:16.802|INFO|CharacterScraper|Furina Ascended: False
+2026-12-13 21:43:18.335|INFO|CharacterScraper|Furina Constellation: 0
+2026-12-13 21:43:20.700|INFO|CharacterScraper|Furina Talents: {auto=10, skill=10, burst=10}
+2026-12-13 21:43:20.956|INFO|CharacterScraper|Scanned Furina successfully
+2026-12-13 21:43:22.584|INFO|CharacterScraper|Neuvillette Level: 90
+2026-12-13 21:43:22.584|INFO|CharacterScraper|Neuvillette Ascended: False
+2026-12-13 21:43:24.120|INFO|CharacterScraper|Neuvillette Constellation: 0
+2026-12-13 21:43:26.503|INFO|CharacterScraper|Neuvillette Talents: {auto=10, skill=10, burst=10}
+2026-12-13 21:43:26.767|INFO|CharacterScraper|Scanned Neuvillette successfully
+2026-12-13 21:43:28.309|INFO|CharacterScraper|Yelan Level: 90
+2026-12-13 21:43:28.314|INFO|CharacterScraper|Yelan Ascended: False
+2026-12-13 21:43:29.819|INFO|CharacterScraper|Yelan Constellation: 0
+2026-12-13 21:43:32.210|INFO|CharacterScraper|Yelan Talents: {auto=6, skill=9, burst=10}
+2026-12-13 21:43:32.464|INFO|CharacterScraper|Scanned Yelan successfully
+2026-12-13 21:43:33.987|INFO|CharacterScraper|Durin Level: 90
+2026-12-13 21:43:33.987|INFO|CharacterScraper|Durin Ascended: False
+2026-12-13 21:43:35.537|INFO|CharacterScraper|Durin Constellation: 0
+2026-12-13 21:43:37.983|INFO|CharacterScraper|Durin Talents: {auto=6, skill=8, burst=10}
+2026-12-13 21:43:38.245|INFO|CharacterScraper|Scanned Durin successfully
+2026-12-13 21:43:39.823|INFO|CharacterScraper|Mavuika Level: 90
+2026-12-13 21:43:39.823|INFO|CharacterScraper|Mavuika Ascended: False
+2026-12-13 21:43:41.372|INFO|CharacterScraper|Mavuika Constellation: 0
+2026-12-13 21:43:43.751|INFO|CharacterScraper|Mavuika Talents: {auto=10, skill=10, burst=10}
+2026-12-13 21:43:44.016|INFO|CharacterScraper|Scanned Mavuika successfully
+2026-12-13 21:43:45.540|INFO|CharacterScraper|Dehya Level: 90
+2026-12-13 21:43:45.540|INFO|CharacterScraper|Dehya Ascended: False
+2026-12-13 21:43:48.007|INFO|CharacterScraper|Dehya Constellation: 2
+2026-12-13 21:43:50.390|INFO|CharacterScraper|Dehya Talents: {auto=6, skill=8, burst=8}
+2026-12-13 21:43:50.654|INFO|CharacterScraper|Scanned Dehya successfully
+2026-12-13 21:43:52.176|INFO|CharacterScraper|Yoimiya Level: 90
+2026-12-13 21:43:52.176|INFO|CharacterScraper|Yoimiya Ascended: False
+2026-12-13 21:43:54.153|INFO|CharacterScraper|Yoimiya Constellation: 1
+2026-12-13 21:43:56.515|INFO|CharacterScraper|Yoimiya Talents: {auto=6, skill=9, burst=8}
+2026-12-13 21:43:56.771|INFO|CharacterScraper|Scanned Yoimiya successfully
+2026-12-13 21:43:58.314|INFO|CharacterScraper|Noelle Level: 90
+2026-12-13 21:43:58.314|INFO|CharacterScraper|Noelle Ascended: False
+2026-12-13 21:44:02.098|INFO|CharacterScraper|Noelle Constellation: 5
+2026-12-13 21:44:04.487|INFO|CharacterScraper|Noelle Talents: {auto=6, skill=10, burst=11}
+2026-12-13 21:44:04.745|INFO|CharacterScraper|Noelle constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:44:04.745|INFO|CharacterScraper|Scanned Noelle successfully
+2026-12-13 21:44:06.303|INFO|CharacterScraper|Sucrose Level: 90
+2026-12-13 21:44:06.303|INFO|CharacterScraper|Sucrose Ascended: False
+2026-12-13 21:44:10.093|INFO|CharacterScraper|Sucrose Constellation: 6
+2026-12-13 21:44:12.507|INFO|CharacterScraper|Sucrose Talents: {auto=8, skill=10, burst=12}
+2026-12-13 21:44:12.768|INFO|CharacterScraper|Sucrose constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:44:12.768|INFO|CharacterScraper|Scanned Sucrose successfully
+2026-12-13 21:44:14.340|INFO|CharacterScraper|Kaeya Level: 90
+2026-12-13 21:44:14.340|INFO|CharacterScraper|Kaeya Ascended: False
+2026-12-13 21:44:17.657|INFO|CharacterScraper|Kaeya Constellation: 4
+2026-12-13 21:44:20.025|INFO|CharacterScraper|Kaeya Talents: {auto=5, skill=9, burst=9}
+2026-12-13 21:44:20.284|INFO|CharacterScraper|Kaeya constellation 3+, adjusting scanned skill level
+2026-12-13 21:44:20.284|INFO|CharacterScraper|Scanned Kaeya successfully
+2026-12-13 21:44:21.839|INFO|CharacterScraper|Alyosha Level: 90
+2026-12-13 21:44:21.839|INFO|CharacterScraper|Alyosha Ascended: False
+2026-12-13 21:44:25.669|INFO|CharacterScraper|Alyosha Constellation: 6
+2026-12-13 21:44:28.045|INFO|CharacterScraper|Alyosha Talents: {auto=8, skill=12, burst=11}
+2026-12-13 21:44:28.306|INFO|CharacterScraper|Alyosha constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:44:28.306|INFO|CharacterScraper|Scanned Alyosha successfully
+2026-12-13 21:44:29.870|INFO|CharacterScraper|Fischl Level: 90
+2026-12-13 21:44:29.870|INFO|CharacterScraper|Fischl Ascended: False
+2026-12-13 21:44:32.764|INFO|CharacterScraper|Fischl Constellation: 3
+2026-12-13 21:44:35.158|INFO|CharacterScraper|Fischl Talents: {auto=8, skill=12, burst=8}
+2026-12-13 21:44:35.412|INFO|CharacterScraper|Fischl constellation 3+, adjusting scanned skill level
+2026-12-13 21:44:35.412|INFO|CharacterScraper|Scanned Fischl successfully
+2026-12-13 21:44:36.975|INFO|CharacterScraper|Xingqiu Level: 90
+2026-12-13 21:44:36.975|INFO|CharacterScraper|Xingqiu Ascended: False
+2026-12-13 21:44:40.743|INFO|CharacterScraper|Xingqiu Constellation: 6
+2026-12-13 21:44:43.146|INFO|CharacterScraper|Xingqiu Talents: {auto=10, skill=13, burst=13}
+2026-12-13 21:44:43.399|INFO|CharacterScraper|Xingqiu constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:44:43.399|INFO|CharacterScraper|Scanned Xingqiu successfully
+2026-12-13 21:44:44.945|INFO|CharacterScraper|Bennett Level: 90
+2026-12-13 21:44:44.945|INFO|CharacterScraper|Bennett Ascended: False
+2026-12-13 21:44:48.689|INFO|CharacterScraper|Bennett Constellation: 6
+2026-12-13 21:44:51.064|INFO|CharacterScraper|Bennett Talents: {auto=8, skill=12, burst=13}
+2026-12-13 21:44:51.325|INFO|CharacterScraper|Bennett constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:44:51.325|INFO|CharacterScraper|Scanned Bennett successfully
+2026-12-13 21:44:52.865|INFO|CharacterScraper|Jean Level: 80
+2026-12-13 21:44:52.865|INFO|CharacterScraper|Jean Ascended: False
+2026-12-13 21:44:54.857|INFO|CharacterScraper|Jean Constellation: 1
+2026-12-13 21:44:57.229|INFO|CharacterScraper|Jean Talents: {auto=7, skill=8, burst=8}
+2026-12-13 21:44:57.487|INFO|CharacterScraper|Scanned Jean successfully
+2026-12-13 21:44:59.022|INFO|CharacterScraper|Cyno Level: 80
+2026-12-13 21:44:59.022|INFO|CharacterScraper|Cyno Ascended: False
+2026-12-13 21:45:00.572|INFO|CharacterScraper|Cyno Constellation: 0
+2026-12-13 21:45:02.976|INFO|CharacterScraper|Cyno Talents: {auto=6, skill=6, burst=6}
+2026-12-13 21:45:03.229|INFO|CharacterScraper|Scanned Cyno successfully
+2026-12-13 21:45:04.772|INFO|CharacterScraper|Mualani Level: 80
+2026-12-13 21:45:04.772|INFO|CharacterScraper|Mualani Ascended: False
+2026-12-13 21:45:06.323|INFO|CharacterScraper|Mualani Constellation: 0
+2026-12-13 21:45:08.715|INFO|CharacterScraper|Mualani Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:45:08.978|INFO|CharacterScraper|Scanned Mualani successfully
+2026-12-13 21:45:10.557|INFO|CharacterScraper|Arlecchino Level: 80
+2026-12-13 21:45:10.557|INFO|CharacterScraper|Arlecchino Ascended: False
+2026-12-13 21:45:12.090|INFO|CharacterScraper|Arlecchino Constellation: 0
+2026-12-13 21:45:14.463|INFO|CharacterScraper|Arlecchino Talents: {auto=6, skill=6, burst=6}
+2026-12-13 21:45:14.717|INFO|CharacterScraper|Scanned Arlecchino successfully
+2026-12-13 21:45:16.258|INFO|CharacterScraper|Kachina Level: 80
+2026-12-13 21:45:16.258|INFO|CharacterScraper|Kachina Ascended: False
+2026-12-13 21:45:19.986|INFO|CharacterScraper|Kachina Constellation: 6
+2026-12-13 21:45:22.359|INFO|CharacterScraper|Kachina Talents: {auto=4, skill=9, burst=8}
+2026-12-13 21:45:22.611|INFO|CharacterScraper|Kachina constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:45:22.611|INFO|CharacterScraper|Scanned Kachina successfully
+2026-12-13 21:45:24.174|INFO|CharacterScraper|Ningguang Level: 80
+2026-12-13 21:45:24.174|INFO|CharacterScraper|Ningguang Ascended: False
+2026-12-13 21:45:27.930|INFO|CharacterScraper|Ningguang Constellation: 5
+2026-12-13 21:45:30.312|INFO|CharacterScraper|Ningguang Talents: {auto=2, skill=5, burst=5}
+2026-12-13 21:45:30.564|INFO|CharacterScraper|Ningguang constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:45:30.565|INFO|CharacterScraper|Scanned Ningguang successfully
+2026-12-13 21:45:32.099|INFO|CharacterScraper|Ifa Level: 80
+2026-12-13 21:45:32.099|INFO|CharacterScraper|Ifa Ascended: False
+2026-12-13 21:45:35.875|INFO|CharacterScraper|Ifa Constellation: 5
+2026-12-13 21:45:38.297|INFO|CharacterScraper|Ifa Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:45:38.553|INFO|CharacterScraper|Ifa constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:45:38.553|INFO|CharacterScraper|Scanned Ifa successfully
+2026-12-13 21:45:40.097|INFO|CharacterScraper|Wanderer Level: 70
+2026-12-13 21:45:40.097|INFO|CharacterScraper|Wanderer Ascended: False
+2026-12-13 21:45:41.627|INFO|CharacterScraper|Wanderer Constellation: 0
+2026-12-13 21:45:44.021|INFO|CharacterScraper|Wanderer Talents: {auto=3, skill=5, burst=4}
+2026-12-13 21:45:44.274|INFO|CharacterScraper|Scanned Wanderer successfully
+2026-12-13 21:45:45.799|INFO|CharacterScraper|Qiqi Level: 70
+2026-12-13 21:45:45.799|INFO|CharacterScraper|Qiqi Ascended: False
+2026-12-13 21:45:47.762|INFO|CharacterScraper|Qiqi Constellation: 1
+2026-12-13 21:45:50.148|INFO|CharacterScraper|Qiqi Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:45:50.406|INFO|CharacterScraper|Scanned Qiqi successfully
+2026-12-13 21:45:51.944|INFO|CharacterScraper|Rosaria Level: 70
+2026-12-13 21:45:51.944|INFO|CharacterScraper|Rosaria Ascended: False
+2026-12-13 21:45:55.754|INFO|CharacterScraper|Rosaria Constellation: 6
+2026-12-13 21:45:58.116|INFO|CharacterScraper|Rosaria Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:45:58.380|INFO|CharacterScraper|Rosaria constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:45:58.380|INFO|CharacterScraper|Scanned Rosaria successfully
+2026-12-13 21:45:59.927|INFO|CharacterScraper|Diona Level: 70
+2026-12-13 21:45:59.927|INFO|CharacterScraper|Diona Ascended: False
+2026-12-13 21:46:03.700|INFO|CharacterScraper|Diona Constellation: 6
+2026-12-13 21:46:06.057|INFO|CharacterScraper|Diona Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:46:06.317|INFO|CharacterScraper|Diona constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:46:06.317|INFO|CharacterScraper|Scanned Diona successfully
+2026-12-13 21:46:07.850|INFO|CharacterScraper|Chongyun Level: 70
+2026-12-13 21:46:07.850|INFO|CharacterScraper|Chongyun Ascended: False
+2026-12-13 21:46:11.628|INFO|CharacterScraper|Chongyun Constellation: 6
+2026-12-13 21:46:14.020|INFO|CharacterScraper|Chongyun Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:46:14.277|INFO|CharacterScraper|Chongyun constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:46:14.277|INFO|CharacterScraper|Scanned Chongyun successfully
+2026-12-13 21:46:15.815|INFO|CharacterScraper|Beidou Level: 70
+2026-12-13 21:46:15.815|INFO|CharacterScraper|Beidou Ascended: False
+2026-12-13 21:46:19.606|INFO|CharacterScraper|Beidou Constellation: 6
+2026-12-13 21:46:21.945|INFO|CharacterScraper|Beidou Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:46:22.210|INFO|CharacterScraper|Beidou constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:46:22.210|INFO|CharacterScraper|Scanned Beidou successfully
+2026-12-13 21:46:23.759|INFO|CharacterScraper|Razor Level: 70
+2026-12-13 21:46:23.759|INFO|CharacterScraper|Razor Ascended: False
+2026-12-13 21:46:26.654|INFO|CharacterScraper|Razor Constellation: 3
+2026-12-13 21:46:28.995|INFO|CharacterScraper|Razor Talents: {auto=2, skill=2, burst=5}
+2026-12-13 21:46:29.247|INFO|CharacterScraper|Razor constellation 3+, adjusting scanned skill level
+2026-12-13 21:46:29.247|INFO|CharacterScraper|Scanned Razor successfully
+2026-12-13 21:46:30.772|INFO|CharacterScraper|Lisa Level: 70
+2026-12-13 21:46:30.772|INFO|CharacterScraper|Lisa Ascended: False
+2026-12-13 21:46:32.357|INFO|CharacterScraper|Lisa Constellation: 0
+2026-12-13 21:46:34.711|INFO|CharacterScraper|Lisa Talents: {auto=2, skill=3, burst=3}
+2026-12-13 21:46:34.974|INFO|CharacterScraper|Scanned Lisa successfully
+2026-12-13 21:46:36.523|INFO|CharacterScraper|Xiangling Level: 70
+2026-12-13 21:46:36.523|INFO|CharacterScraper|Xiangling Ascended: False
+2026-12-13 21:46:38.940|INFO|CharacterScraper|Xiangling Constellation: 2
+2026-12-13 21:46:41.286|INFO|CharacterScraper|Xiangling Talents: {auto=2, skill=3, burst=4}
+2026-12-13 21:46:41.549|INFO|CharacterScraper|Scanned Xiangling successfully
+2026-12-13 21:46:43.128|INFO|CharacterScraper|Varesa Level: 60
+2026-12-13 21:46:43.128|INFO|CharacterScraper|Varesa Ascended: False
+2026-12-13 21:46:44.671|INFO|CharacterScraper|Varesa Constellation: 0
+2026-12-13 21:46:47.047|INFO|CharacterScraper|Varesa Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:46:47.299|INFO|CharacterScraper|Scanned Varesa successfully
+2026-12-13 21:46:48.863|INFO|CharacterScraper|Tighnari Level: 60
+2026-12-13 21:46:48.863|INFO|CharacterScraper|Tighnari Ascended: False
+2026-12-13 21:46:51.272|INFO|CharacterScraper|Tighnari Constellation: 2
+2026-12-13 21:46:53.663|INFO|CharacterScraper|Tighnari Talents: {auto=2, skill=1, burst=1}
+2026-12-13 21:46:53.924|INFO|CharacterScraper|Scanned Tighnari successfully
+2026-12-13 21:46:55.476|INFO|CharacterScraper|Mona Level: 60
+2026-12-13 21:46:55.476|INFO|CharacterScraper|Mona Ascended: False
+2026-12-13 21:46:57.902|INFO|CharacterScraper|Mona Constellation: 2
+2026-12-13 21:47:00.266|INFO|CharacterScraper|Mona Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:47:00.524|INFO|CharacterScraper|Scanned Mona successfully
+2026-12-13 21:47:02.051|INFO|CharacterScraper|Diluc Level: 60
+2026-12-13 21:47:02.051|INFO|CharacterScraper|Diluc Ascended: False
+2026-12-13 21:47:04.485|INFO|CharacterScraper|Diluc Constellation: 2
+2026-12-13 21:47:06.846|INFO|CharacterScraper|Diluc Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:47:07.112|INFO|CharacterScraper|Scanned Diluc successfully
+2026-12-13 21:47:08.818|INFO|CharacterScraper|Illuga Level: 60
+2026-12-13 21:47:08.818|INFO|CharacterScraper|Illuga Ascended: False
+2026-12-13 21:47:10.351|INFO|CharacterScraper|Illuga Constellation: 0
+2026-12-13 21:47:12.733|INFO|CharacterScraper|Illuga Talents: {auto=2, skill=2, burst=2}
+2026-12-13 21:47:12.992|INFO|CharacterScraper|Scanned Illuga successfully
+2026-12-13 21:47:14.538|INFO|CharacterScraper|Jahoda Level: 60
+2026-12-13 21:47:14.538|INFO|CharacterScraper|Jahoda Ascended: False
+2026-12-13 21:47:16.985|INFO|CharacterScraper|Jahoda Constellation: 2
+2026-12-13 21:47:19.446|INFO|CharacterScraper|Jahoda Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:47:19.712|INFO|CharacterScraper|Scanned Jahoda successfully
+2026-12-13 21:47:21.255|INFO|CharacterScraper|LanYan Level: 60
+2026-12-13 21:47:21.255|INFO|CharacterScraper|LanYan Ascended: False
+2026-12-13 21:47:23.667|INFO|CharacterScraper|LanYan Constellation: 2
+2026-12-13 21:47:26.057|INFO|CharacterScraper|LanYan Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:47:26.310|INFO|CharacterScraper|Scanned LanYan successfully
+2026-12-13 21:47:27.868|INFO|CharacterScraper|Lynette Level: 60
+2026-12-13 21:47:27.868|INFO|CharacterScraper|Lynette Ascended: False
+2026-12-13 21:47:31.627|INFO|CharacterScraper|Lynette Constellation: 6
+2026-12-13 21:47:34.052|INFO|CharacterScraper|Lynette Talents: {auto=2, skill=5, burst=5}
+2026-12-13 21:47:34.318|INFO|CharacterScraper|Lynette constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:47:34.318|INFO|CharacterScraper|Scanned Lynette successfully
+2026-12-13 21:47:35.882|INFO|CharacterScraper|Faruzan Level: 60
+2026-12-13 21:47:35.882|INFO|CharacterScraper|Faruzan Ascended: False
+2026-12-13 21:47:39.671|INFO|CharacterScraper|Faruzan Constellation: 6
+2026-12-13 21:47:42.049|INFO|CharacterScraper|Faruzan Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:47:42.308|INFO|CharacterScraper|Faruzan constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:47:42.308|INFO|CharacterScraper|Scanned Faruzan successfully
+2026-12-13 21:47:43.847|INFO|CharacterScraper|Layla Level: 60
+2026-12-13 21:47:43.847|INFO|CharacterScraper|Layla Ascended: False
+2026-12-13 21:47:47.666|INFO|CharacterScraper|Layla Constellation: 5
+2026-12-13 21:47:50.043|INFO|CharacterScraper|Layla Talents: {auto=1, skill=4, burst=5}
+2026-12-13 21:47:50.296|INFO|CharacterScraper|Layla constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:47:50.296|INFO|CharacterScraper|Scanned Layla successfully
+2026-12-13 21:47:52.018|INFO|CharacterScraper|Kaveh Level: 60
+2026-12-13 21:47:52.018|INFO|CharacterScraper|Kaveh Ascended: False
+2026-12-13 21:47:54.898|INFO|CharacterScraper|Kaveh Constellation: 3
+2026-12-13 21:47:57.285|INFO|CharacterScraper|Kaveh Talents: {auto=1, skill=1, burst=4}
+2026-12-13 21:47:57.544|INFO|CharacterScraper|Kaveh constellation 3+, adjusting scanned skill level
+2026-12-13 21:47:57.544|INFO|CharacterScraper|Scanned Kaveh successfully
+2026-12-13 21:47:59.087|INFO|CharacterScraper|Yaoyao Level: 60
+2026-12-13 21:47:59.087|INFO|CharacterScraper|Yaoyao Ascended: False
+2026-12-13 21:48:01.913|INFO|CharacterScraper|Yaoyao Constellation: 3
+2026-12-13 21:48:04.287|INFO|CharacterScraper|Yaoyao Talents: {auto=1, skill=4, burst=1}
+2026-12-13 21:48:04.543|INFO|CharacterScraper|Yaoyao constellation 3+, adjusting scanned skill level
+2026-12-13 21:48:04.543|INFO|CharacterScraper|Scanned Yaoyao successfully
+2026-12-13 21:48:06.066|INFO|CharacterScraper|Collei Level: 60
+2026-12-13 21:48:06.066|INFO|CharacterScraper|Collei Ascended: False
+2026-12-13 21:48:09.839|INFO|CharacterScraper|Collei Constellation: 6
+2026-12-13 21:48:12.217|INFO|CharacterScraper|Collei Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:48:12.480|INFO|CharacterScraper|Collei constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:48:12.480|INFO|CharacterScraper|Scanned Collei successfully
+2026-12-13 21:48:14.023|INFO|CharacterScraper|Aino Level: 60
+2026-12-13 21:48:14.023|INFO|CharacterScraper|Aino Ascended: False
+2026-12-13 21:48:17.784|INFO|CharacterScraper|Aino Constellation: 6
+2026-12-13 21:48:20.149|INFO|CharacterScraper|Aino Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:48:20.409|INFO|CharacterScraper|Aino constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:48:20.409|INFO|CharacterScraper|Scanned Aino successfully
+2026-12-13 21:48:21.974|INFO|CharacterScraper|Candace Level: 60
+2026-12-13 21:48:21.974|INFO|CharacterScraper|Candace Ascended: False
+2026-12-13 21:48:25.779|INFO|CharacterScraper|Candace Constellation: 6
+2026-12-13 21:48:28.233|INFO|CharacterScraper|Candace Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:48:28.498|INFO|CharacterScraper|Candace constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:48:28.498|INFO|CharacterScraper|Scanned Candace successfully
+2026-12-13 21:48:30.049|INFO|CharacterScraper|Barbara Level: 60
+2026-12-13 21:48:30.049|INFO|CharacterScraper|Barbara Ascended: False
+2026-12-13 21:48:33.840|INFO|CharacterScraper|Barbara Constellation: 6
+2026-12-13 21:48:36.213|INFO|CharacterScraper|Barbara Talents: {auto=2, skill=5, burst=5}
+2026-12-13 21:48:36.479|INFO|CharacterScraper|Barbara constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:48:36.479|INFO|CharacterScraper|Scanned Barbara successfully
+2026-12-13 21:48:38.039|INFO|CharacterScraper|Gaming Level: 60
+2026-12-13 21:48:38.039|INFO|CharacterScraper|Gaming Ascended: False
+2026-12-13 21:48:40.920|INFO|CharacterScraper|Gaming Constellation: 3
+2026-12-13 21:48:43.302|INFO|CharacterScraper|Gaming Talents: {auto=1, skill=4, burst=1}
+2026-12-13 21:48:43.556|INFO|CharacterScraper|Gaming constellation 3+, adjusting scanned skill level
+2026-12-13 21:48:43.556|INFO|CharacterScraper|Scanned Gaming successfully
+2026-12-13 21:48:45.105|INFO|CharacterScraper|Chevreuse Level: 60
+2026-12-13 21:48:45.105|INFO|CharacterScraper|Chevreuse Ascended: False
+2026-12-13 21:48:47.070|INFO|CharacterScraper|Chevreuse Constellation: 1
+2026-12-13 21:48:49.487|INFO|CharacterScraper|Chevreuse Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:48:49.753|INFO|CharacterScraper|Scanned Chevreuse successfully
+2026-12-13 21:48:51.272|INFO|CharacterScraper|Thoma Level: 60
+2026-12-13 21:48:51.272|INFO|CharacterScraper|Thoma Ascended: False
+2026-12-13 21:48:52.790|INFO|CharacterScraper|Thoma Constellation: 0
+2026-12-13 21:48:55.171|INFO|CharacterScraper|Thoma Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:48:55.437|INFO|CharacterScraper|Scanned Thoma successfully
+2026-12-13 21:48:56.973|INFO|CharacterScraper|Yanfei Level: 60
+2026-12-13 21:48:56.973|INFO|CharacterScraper|Yanfei Ascended: False
+2026-12-13 21:48:59.837|INFO|CharacterScraper|Yanfei Constellation: 3
+2026-12-13 21:49:02.203|INFO|CharacterScraper|Yanfei Talents: {auto=4, skill=7, burst=4}
+2026-12-13 21:49:02.469|INFO|CharacterScraper|Yanfei constellation 3+, adjusting scanned skill level
+2026-12-13 21:49:02.469|INFO|CharacterScraper|Scanned Yanfei successfully
+2026-12-13 21:49:03.988|INFO|CharacterScraper|Xinyan Level: 60
+2026-12-13 21:49:03.988|INFO|CharacterScraper|Xinyan Ascended: False
+2026-12-13 21:49:07.683|INFO|CharacterScraper|Xinyan Constellation: 6
+2026-12-13 21:49:10.028|INFO|CharacterScraper|Xinyan Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:49:10.291|INFO|CharacterScraper|Xinyan constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:49:10.291|INFO|CharacterScraper|Scanned Xinyan successfully
+2026-12-13 21:49:11.833|INFO|CharacterScraper|Amber Level: 60
+2026-12-13 21:49:11.833|INFO|CharacterScraper|Amber Ascended: False
+2026-12-13 21:49:14.698|INFO|CharacterScraper|Amber Constellation: 3
+2026-12-13 21:49:17.028|INFO|CharacterScraper|Amber Talents: {auto=1, skill=1, burst=4}
+2026-12-13 21:49:17.284|INFO|CharacterScraper|Amber constellation 3+, adjusting scanned skill level
+2026-12-13 21:49:17.284|INFO|CharacterScraper|Scanned Amber successfully
+2026-12-13 21:49:18.831|INFO|CharacterScraper|Xilonen Level: 50
+2026-12-13 21:49:18.831|INFO|CharacterScraper|Xilonen Ascended: False
+2026-12-13 21:49:20.363|INFO|CharacterScraper|Xilonen Constellation: 0
+2026-12-13 21:49:22.742|INFO|CharacterScraper|Xilonen Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:49:23.007|INFO|CharacterScraper|Scanned Xilonen successfully
+2026-12-13 21:49:24.568|INFO|CharacterScraper|Keqing Level: 50
+2026-12-13 21:49:24.568|INFO|CharacterScraper|Keqing Ascended: False
+2026-12-13 21:49:26.114|INFO|CharacterScraper|Keqing Constellation: 0
+2026-12-13 21:49:28.490|INFO|CharacterScraper|Keqing Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:49:28.755|INFO|CharacterScraper|Scanned Keqing successfully
+2026-12-13 21:49:30.315|INFO|CharacterScraper|ShikanoinHeizou Level: 50
+2026-12-13 21:49:30.315|INFO|CharacterScraper|ShikanoinHeizou Ascended: False
+2026-12-13 21:49:34.078|INFO|CharacterScraper|ShikanoinHeizou Constellation: 6
+2026-12-13 21:49:36.507|INFO|CharacterScraper|ShikanoinHeizou Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:49:36.768|INFO|CharacterScraper|ShikanoinHeizou constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:49:36.768|INFO|CharacterScraper|Scanned ShikanoinHeizou successfully
+2026-12-13 21:49:38.333|INFO|CharacterScraper|Sayu Level: 50
+2026-12-13 21:49:38.333|INFO|CharacterScraper|Sayu Ascended: False
+2026-12-13 21:49:41.226|INFO|CharacterScraper|Sayu Constellation: 3
+2026-12-13 21:49:43.643|INFO|CharacterScraper|Sayu Talents: {auto=1, skill=1, burst=4}
+2026-12-13 21:49:43.906|INFO|CharacterScraper|Sayu constellation 3+, adjusting scanned skill level
+2026-12-13 21:49:43.906|INFO|CharacterScraper|Scanned Sayu successfully
+2026-12-13 21:49:45.444|INFO|CharacterScraper|Charlotte Level: 50
+2026-12-13 21:49:45.444|INFO|CharacterScraper|Charlotte Ascended: False
+2026-12-13 21:49:49.203|INFO|CharacterScraper|Charlotte Constellation: 6
+2026-12-13 21:49:51.599|INFO|CharacterScraper|Charlotte Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:49:51.860|INFO|CharacterScraper|Charlotte constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:49:51.860|INFO|CharacterScraper|Scanned Charlotte successfully
+2026-12-13 21:49:53.409|INFO|CharacterScraper|Freminet Level: 50
+2026-12-13 21:49:53.409|INFO|CharacterScraper|Freminet Ascended: False
+2026-12-13 21:49:57.196|INFO|CharacterScraper|Freminet Constellation: 5
+2026-12-13 21:49:59.594|INFO|CharacterScraper|Freminet Talents: {auto=4, skill=4, burst=1}
+2026-12-13 21:49:59.849|INFO|CharacterScraper|Freminet constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:49:59.849|INFO|CharacterScraper|Scanned Freminet successfully
+2026-12-13 21:50:01.382|INFO|CharacterScraper|Mika Level: 50
+2026-12-13 21:50:01.382|INFO|CharacterScraper|Mika Ascended: False
+2026-12-13 21:50:05.142|INFO|CharacterScraper|Mika Constellation: 6
+2026-12-13 21:50:07.517|INFO|CharacterScraper|Mika Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:50:07.781|INFO|CharacterScraper|Mika constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:50:07.781|INFO|CharacterScraper|Scanned Mika successfully
+2026-12-13 21:50:09.348|INFO|CharacterScraper|Valeriy Level: 50
+2026-12-13 21:50:09.348|INFO|CharacterScraper|Valeriy Ascended: False
+2026-12-13 21:50:11.341|INFO|CharacterScraper|Valeriy Constellation: 1
+2026-12-13 21:50:13.743|INFO|CharacterScraper|Valeriy Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:50:13.997|INFO|CharacterScraper|Scanned Valeriy successfully
+2026-12-13 21:50:15.542|INFO|CharacterScraper|KujouSara Level: 50
+2026-12-13 21:50:15.542|INFO|CharacterScraper|KujouSara Ascended: False
+2026-12-13 21:50:19.402|INFO|CharacterScraper|KujouSara Constellation: 6
+2026-12-13 21:50:21.754|INFO|CharacterScraper|KujouSara Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:50:22.011|INFO|CharacterScraper|KujouSara constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:50:22.011|INFO|CharacterScraper|Scanned KujouSara successfully
+2026-12-13 21:50:23.539|INFO|CharacterScraper|Kirara Level: 50
+2026-12-13 21:50:23.539|INFO|CharacterScraper|Kirara Ascended: False
+2026-12-13 21:50:25.535|INFO|CharacterScraper|Kirara Constellation: 1
+2026-12-13 21:50:27.912|INFO|CharacterScraper|Kirara Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:50:28.176|INFO|CharacterScraper|Scanned Kirara successfully
+2026-12-13 21:50:29.737|INFO|CharacterScraper|YunJin Level: 40
+2026-12-13 21:50:29.737|INFO|CharacterScraper|YunJin Ascended: False
+2026-12-13 21:50:32.583|INFO|CharacterScraper|YunJin Constellation: 3
+2026-12-13 21:50:34.969|INFO|CharacterScraper|YunJin Talents: {auto=1, skill=1, burst=4}
+2026-12-13 21:50:35.225|INFO|CharacterScraper|YunJin constellation 3+, adjusting scanned skill level
+2026-12-13 21:50:35.225|INFO|CharacterScraper|Scanned YunJin successfully
+2026-12-13 21:50:37.332|INFO|CharacterScraper|Gorou Level: 40
+2026-12-13 21:50:37.332|INFO|CharacterScraper|Gorou Ascended: False
+2026-12-13 21:50:40.679|INFO|CharacterScraper|Gorou Constellation: 4
+2026-12-13 21:50:43.081|INFO|CharacterScraper|Gorou Talents: {auto=1, skill=4, burst=1}
+2026-12-13 21:50:43.342|INFO|CharacterScraper|Gorou constellation 3+, adjusting scanned skill level
+2026-12-13 21:50:43.342|INFO|CharacterScraper|Scanned Gorou successfully
+2026-12-13 21:50:44.880|INFO|CharacterScraper|Iansan Level: 40
+2026-12-13 21:50:44.880|INFO|CharacterScraper|Iansan Ascended: False
+2026-12-13 21:50:47.761|INFO|CharacterScraper|Iansan Constellation: 3
+2026-12-13 21:50:50.173|INFO|CharacterScraper|Iansan Talents: {auto=1, skill=4, burst=1}
+2026-12-13 21:50:50.432|INFO|CharacterScraper|Iansan constellation 3+, adjusting scanned skill level
+2026-12-13 21:50:50.432|INFO|CharacterScraper|Scanned Iansan successfully
+2026-12-13 21:50:51.993|INFO|CharacterScraper|Sethos Level: 40
+2026-12-13 21:50:51.993|INFO|CharacterScraper|Sethos Ascended: False
+2026-12-13 21:50:53.526|INFO|CharacterScraper|Sethos Constellation: 0
+2026-12-13 21:50:55.920|INFO|CharacterScraper|Sethos Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:50:56.173|INFO|CharacterScraper|Scanned Sethos successfully
+2026-12-13 21:50:57.696|INFO|CharacterScraper|Dori Level: 40
+2026-12-13 21:50:57.696|INFO|CharacterScraper|Dori Ascended: False
+2026-12-13 21:51:01.489|INFO|CharacterScraper|Dori Constellation: 6
+2026-12-13 21:51:03.918|INFO|CharacterScraper|Dori Talents: {auto=1, skill=4, burst=4}
+2026-12-13 21:51:04.177|INFO|CharacterScraper|Dori constellation 5+, adjusting scanned skill and burst levels
+2026-12-13 21:51:04.177|INFO|CharacterScraper|Scanned Dori successfully
+2026-12-13 21:51:05.771|INFO|CharacterScraper|Dahlia Level: 40
+2026-12-13 21:51:05.771|INFO|CharacterScraper|Dahlia Ascended: False
+2026-12-13 21:51:08.220|INFO|CharacterScraper|Dahlia Constellation: 2
+2026-12-13 21:51:10.629|INFO|CharacterScraper|Dahlia Talents: {auto=1, skill=1, burst=1}
+2026-12-13 21:51:10.888|INFO|CharacterScraper|Scanned Dahlia successfully
+2026-12-13 21:51:12.398|INFO|CharacterScraper|Skipping Manekina: no constellation UI, returning partial data
+2026-12-13 21:51:12.398|INFO|CharacterScraper|Skipping special character Manekina (no constellation UI)
+2026-12-13 21:51:13.914|INFO|CharacterScraper|Skipping Manekin: no constellation UI, returning partial data
+2026-12-13 21:51:13.914|INFO|CharacterScraper|Skipping special character Manekin (no constellation UI)
+2026-12-13 21:51:15.444|INFO|CharacterScraper|Repeat character Sandrone detected. Finishing character scan...
+2026-12-13 21:51:17.479|INFO|InventoryKamera|Done scanning characters
+2026-12-13 21:51:17.486|INFO|InventoryKamera|Default weapon assigned to "TravelerCryo"
+2026-12-13 21:51:17.486|INFO|InventoryKamera|Scanning character development materials...
+2026-12-13 21:52:42.363|ERROR|UserInterface|Failed to parse quantity for DenialAndJudgment
+2026-12-13 21:53:39.771|ERROR|UserInterface|Failed to parse quantity for TeachingsOfVagrancy
+2026-12-13 21:54:24.625|INFO|InventoryKamera|Done scanning character development materials
+2026-12-13 21:54:24.625|INFO|InventoryKamera|Scanning materials...
+2026-12-13 21:56:18.575|INFO|InventoryKamera|Done scanning materials
+2026-12-13 21:56:18.594|INFO|MainForm|Data converted to GOOD
+2026-12-13 21:56:18.633|INFO|MainForm|Exported data
+2026-12-13 21:56:18.671|INFO|MainForm|Auto-copied JSON to C:\Users\nicob\Documents\GitHub\genshin-data\GenshinData

@@ -2,27 +2,27 @@
   "setKey": "GladiatorsFinale",
   "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "heal_",
+  "mainStatKey": "critRate_",
   "level": 0,
   "substats": [
     {
-      "key": "def",
-      "value": 23.0
+      "key": "atk",
+      "value": 16.0
     },
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "hp_",
+      "value": 4.1
     },
     {
       "key": "enerRech_",
-      "value": 6.5
+      "value": 4.5
     },
     {
-      "key": "critRate_",
-      "value": 2.7
+      "key": "critDMG_",
+      "value": 7.8
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 1802
 }

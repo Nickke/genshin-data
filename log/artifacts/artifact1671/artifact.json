@@ -6,23 +6,23 @@
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 5.8
-    },
-    {
       "key": "def",
-      "value": 23.0
+      "value": 19.0
     },
     {
-      "key": "hp",
-      "value": 269.0
+      "key": "critRate_",
+      "value": 3.9
     },
     {
       "key": "enerRech_",
       "value": 4.5
+    },
+    {
+      "key": "hp_",
+      "value": 4.1
     }
   ],
-  "location": "",
-  "lock": false,
+  "location": "Freminet",
+  "lock": true,
   "id": 1671
 }

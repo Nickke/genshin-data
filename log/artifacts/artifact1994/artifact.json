@@ -1,17 +1,13 @@
 {
-  "setKey": "GladiatorsFinale",
-  "slotKey": "flower",
+  "setKey": "PrayersForDestiny",
+  "slotKey": "circlet",
   "rarity": 4,
-  "mainStatKey": "hp",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 3970.0
-    },
-    {
-      "key": "critRate_",
-      "value": 2.8
+      "key": "hp_",
+      "value": 3.7
     }
   ],
   "location": "",

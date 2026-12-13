@@ -7,22 +7,22 @@
   "substats": [
     {
       "key": "critDMG_",
-      "value": 5.4
+      "value": 6.2
     },
     {
-      "key": "critRate_",
-      "value": 3.9
+      "key": "atk_",
+      "value": 4.1
     },
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "def",
+      "value": 19.0
     },
     {
-      "key": "hp_",
-      "value": 4.7
+      "key": "def_",
+      "value": 5.1
     }
   ],
-  "location": "KamisatoAyaka",
+  "location": "Kaeya",
   "lock": true,
   "id": 1955
 }

@@ -1,19 +1,10 @@
 {
   "setKey": "AubadeOfMorningstarAndMoon",
-  "slotKey": "plume",
+  "slotKey": "flower",
   "rarity": 4,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
-  "substats": [
-    {
-      "key": "",
-      "value": 470.0
-    },
-    {
-      "key": "enerRech_",
-      "value": 3.6
-    }
-  ],
+  "substats": [],
   "location": "",
   "lock": false,
   "id": 1987

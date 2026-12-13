@@ -1,16 +1,20 @@
 {
-  "setKey": "Berserker",
-  "slotKey": "sands",
+  "setKey": "Instructor",
+  "slotKey": "plume",
   "rarity": 3,
-  "mainStatKey": "enerRech_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 3.2
+      "key": "atk_",
+      "value": 2.8
+    },
+    {
+      "key": "critDMG_",
+      "value": 4.7
     }
   ],
-  "location": "Gorou",
+  "location": "",
   "lock": false,
   "id": 2013
 }

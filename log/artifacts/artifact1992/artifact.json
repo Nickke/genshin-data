@@ -1,16 +1,16 @@
 {
-  "setKey": "PrayersForDestiny",
+  "setKey": "ScrollOfTheHeroOfCinderCity",
   "slotKey": "circlet",
   "rarity": 4,
   "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 3.7
+      "key": "",
+      "value": 137.0
     }
   ],
-  "location": "",
+  "location": "Kachina",
   "lock": false,
   "id": 1992
 }

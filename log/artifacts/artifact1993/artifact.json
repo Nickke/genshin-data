@@ -1,17 +1,17 @@
 {
-  "setKey": "WanderersTroupe",
+  "setKey": "PrayersForDestiny",
   "slotKey": "circlet",
   "rarity": 4,
   "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 0.7
+      "key": "",
+      "value": 470.0
     },
     {
-      "key": "hp",
-      "value": 215.0
+      "key": "def",
+      "value": 13.0
     }
   ],
   "location": "",

@@ -1,16 +1,16 @@
 {
-  "setKey": "Berserker",
-  "slotKey": "flower",
+  "setKey": "TheExile",
+  "slotKey": "sands",
   "rarity": 3,
-  "mainStatKey": "hp",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "critDMG_",
-      "value": 3.3
+      "key": "hp",
+      "value": 115.0
     }
   ],
-  "location": "YunJin",
+  "location": "",
   "lock": false,
   "id": 2010
 }

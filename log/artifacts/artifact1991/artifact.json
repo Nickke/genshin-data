@@ -1,16 +1,16 @@
 {
-  "setKey": "ScrollOfTheHeroOfCinderCity",
+  "setKey": "AubadeOfMorningstarAndMoon",
   "slotKey": "circlet",
   "rarity": 4,
-  "mainStatKey": "def_",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "",
+      "key": "eleMas",
       "value": 137.0
     }
   ],
-  "location": "Kachina",
+  "location": "",
   "lock": false,
   "id": 1991
 }

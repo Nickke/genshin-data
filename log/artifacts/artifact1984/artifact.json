@@ -6,11 +6,11 @@
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 970.0
+      "key": "enerRech_",
+      "value": 41.7
     },
     {
-      "key": "atk_",
+      "key": "hp_",
       "value": 3.3
     }
   ],

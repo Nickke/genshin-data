@@ -6,8 +6,12 @@
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 307.0
+      "key": "",
+      "value": 970.0
+    },
+    {
+      "key": "atk_",
+      "value": 3.3
     }
   ],
   "location": "",

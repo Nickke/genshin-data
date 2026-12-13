@@ -2,7 +2,7 @@
   "setKey": "GladiatorsFinale",
   "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
@@ -10,19 +10,19 @@
       "value": 2.7
     },
     {
-      "key": "enerRech_",
+      "key": "atk_",
       "value": 5.8
     },
     {
       "key": "def",
-      "value": 21.0
+      "value": 19.0
     },
     {
-      "key": "def_",
-      "value": 5.1
+      "key": "critDMG_",
+      "value": 7.0
     }
   ],
-  "location": "",
+  "location": "Diluc",
   "lock": true,
   "id": 1657
 }

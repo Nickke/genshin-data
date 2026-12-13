@@ -1,17 +1,13 @@
 {
-  "setKey": "Instructor",
-  "slotKey": "plume",
+  "setKey": "Adventurer",
+  "slotKey": "circlet",
   "rarity": 3,
-  "mainStatKey": "atk",
+  "mainStatKey": "heal_",
   "level": 0,
   "substats": [
     {
-      "key": "atk_",
-      "value": 2.8
-    },
-    {
-      "key": "critDMG_",
-      "value": 4.7
+      "key": "def_",
+      "value": 3.1
     }
   ],
   "location": "",

@@ -2,11 +2,11 @@
   "setKey": "AubadeOfMorningstarAndMoon",
   "slotKey": "circlet",
   "rarity": 4,
-  "mainStatKey": "hp_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
+      "key": "",
       "value": 137.0
     }
   ],

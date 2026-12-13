@@ -7,19 +7,19 @@
   "substats": [
     {
       "key": "eleMas",
-      "value": 19.0
-    },
-    {
-      "key": "atk_",
-      "value": 4.7
-    },
-    {
-      "key": "def_",
-      "value": 5.1
+      "value": 16.0
     },
     {
       "key": "critRate_",
-      "value": 3.5
+      "value": 2.7
+    },
+    {
+      "key": "def_",
+      "value": 6.6
+    },
+    {
+      "key": "hp_",
+      "value": 4.1
     }
   ],
   "location": "",

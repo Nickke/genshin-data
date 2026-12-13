@@ -2,27 +2,27 @@
   "setKey": "GladiatorsFinale",
   "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "atk",
-      "value": 19.0
+      "key": "def",
+      "value": 23.0
     },
     {
-      "key": "critRate_",
-      "value": 3.9
+      "key": "hp",
+      "value": 209.0
     },
     {
-      "key": "def_",
-      "value": 7.3
+      "key": "enerRech_",
+      "value": 5.2
     },
     {
-      "key": "eleMas",
-      "value": 19.0
+      "key": "hp_",
+      "value": 4.1
     }
   ],
-  "location": "Noelle",
+  "location": "",
   "lock": false,
   "id": 1765
 }

@@ -2,24 +2,24 @@
   "setKey": "MaidenBeloved",
   "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "anemo_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 5.8
+      "key": "eleMas",
+      "value": 21.0
     },
     {
       "key": "hp",
-      "value": 269.0
+      "value": 299.0
     },
     {
-      "key": "def",
-      "value": 19.0
+      "key": "critRate_",
+      "value": 3.9
     },
     {
-      "key": "atk_",
-      "value": 4.7
+      "key": "enerRech_",
+      "value": 6.5
     }
   ],
   "location": "",

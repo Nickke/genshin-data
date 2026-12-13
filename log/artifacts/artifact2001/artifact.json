@@ -1,15 +1,10 @@
 {
-  "setKey": "LuckyDog",
-  "slotKey": "flower",
-  "rarity": 3,
-  "mainStatKey": "hp",
+  "setKey": "Berserker",
+  "slotKey": "goblet",
+  "rarity": 4,
+  "mainStatKey": "cryo_dmg_",
   "level": 0,
-  "substats": [
-    {
-      "key": "hp_",
-      "value": 3.2
-    }
-  ],
+  "substats": [],
   "location": "",
   "lock": false,
   "id": 2001

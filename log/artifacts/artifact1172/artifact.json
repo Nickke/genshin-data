@@ -6,20 +6,20 @@
   "level": 0,
   "substats": [
     {
-      "key": "def_",
-      "value": 6.6
-    },
-    {
-      "key": "atk_",
-      "value": 5.3
+      "key": "hp",
+      "value": 209.0
     },
     {
       "key": "hp_",
-      "value": 5.3
+      "value": 5.8
     },
     {
-      "key": "hp",
-      "value": 209.0
+      "key": "enerRech_",
+      "value": 6.5
+    },
+    {
+      "key": "def",
+      "value": 16.0
     }
   ],
   "location": "",

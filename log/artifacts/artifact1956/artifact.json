@@ -6,23 +6,23 @@
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 23.0
-    },
-    {
-      "key": "atk_",
-      "value": 4.1
+      "key": "critDMG_",
+      "value": 5.4
     },
     {
       "key": "critRate_",
-      "value": 2.7
+      "value": 3.9
     },
     {
-      "key": "critDMG_",
-      "value": 5.4
+      "key": "eleMas",
+      "value": 21.0
+    },
+    {
+      "key": "hp_",
+      "value": 4.7
     }
   ],
-  "location": "Freminet",
+  "location": "KamisatoAyaka",
   "lock": true,
   "id": 1956
 }

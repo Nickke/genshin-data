@@ -1,10 +1,19 @@
 {
-  "setKey": "Berserker",
+  "setKey": "GladiatorsFinale",
   "slotKey": "goblet",
   "rarity": 4,
-  "mainStatKey": "cryo_dmg_",
+  "mainStatKey": "hp_",
   "level": 0,
-  "substats": [],
+  "substats": [
+    {
+      "key": "heal_",
+      "value": 10.1
+    },
+    {
+      "key": "critDMG_",
+      "value": 4.4
+    }
+  ],
   "location": "",
   "lock": false,
   "id": 1998

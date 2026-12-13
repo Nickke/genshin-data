@@ -1,13 +1,17 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "goblet",
+  "slotKey": "flower",
   "rarity": 4,
-  "mainStatKey": "anemo_dmg_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 4.7
+      "key": "",
+      "value": 3970.0
+    },
+    {
+      "key": "critRate_",
+      "value": 2.8
     }
   ],
   "location": "",

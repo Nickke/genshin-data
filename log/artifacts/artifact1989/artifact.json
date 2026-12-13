@@ -1,13 +1,13 @@
 {
   "setKey": "AubadeOfMorningstarAndMoon",
-  "slotKey": "circlet",
+  "slotKey": "plume",
   "rarity": 4,
-  "mainStatKey": "def_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
       "key": "",
-      "value": 137.0
+      "value": 9970.0
     }
   ],
   "location": "",

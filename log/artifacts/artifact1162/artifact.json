@@ -6,19 +6,19 @@
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 299.0
-    },
-    {
-      "key": "hp_",
-      "value": 5.3
-    },
-    {
       "key": "def",
-      "value": 23.0
+      "value": 19.0
+    },
+    {
+      "key": "hp",
+      "value": 239.0
     },
     {
       "key": "enerRech_",
+      "value": 5.8
+    },
+    {
+      "key": "hp_",
       "value": 5.8
     }
   ],

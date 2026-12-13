@@ -23,6 +23,6 @@
     }
   ],
   "location": "Qiqi",
-  "lock": false,
+  "lock": true,
   "id": 905
 }

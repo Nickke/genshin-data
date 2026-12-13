@@ -10,16 +10,16 @@
       "value": 18.0
     },
     {
-      "key": "atk_",
-      "value": 4.1
+      "key": "enerRech_",
+      "value": 5.8
     },
     {
-      "key": "hp",
-      "value": 299.0
+      "key": "def",
+      "value": 23.0
     },
     {
       "key": "eleMas",
-      "value": 21.0
+      "value": 16.0
     }
   ],
   "location": "",

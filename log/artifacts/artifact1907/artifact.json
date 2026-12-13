@@ -6,12 +6,12 @@
   "level": 0,
   "substats": [
     {
-      "key": "critRate_",
-      "value": 3.9
-    },
-    {
       "key": "def",
       "value": 21.0
+    },
+    {
+      "key": "hp_",
+      "value": 5.8
     },
     {
       "key": "def_",
@@ -19,7 +19,7 @@
     },
     {
       "key": "hp",
-      "value": 269.0
+      "value": 239.0
     }
   ],
   "location": "",

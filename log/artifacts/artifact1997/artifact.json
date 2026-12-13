@@ -1,17 +1,13 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "circlet",
+  "slotKey": "flower",
   "rarity": 4,
-  "mainStatKey": "hp_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
       "key": "",
-      "value": 19.0
-    },
-    {
-      "key": "atk",
-      "value": 11.0
+      "value": 117.0
     }
   ],
   "location": "",
