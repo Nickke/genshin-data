@@ -1,8 +1,8 @@
 {
-  "setKey": "NoblesseOblige",
-  "slotKey": "sands",
+  "setKey": "HeartOfDepth",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "critRate_",
   "level": 0,
   "substats": [
     {
@@ -11,18 +11,18 @@
     },
     {
       "key": "hp_",
-      "value": 5.8
+      "value": 4.7
     },
     {
-      "key": "hp",
-      "value": 299.0
+      "key": "eleMas",
+      "value": 23.0
     },
     {
       "key": "atk",
       "value": 14.0
     }
   ],
-  "location": "",
+  "location": "Lisa",
   "lock": true,
   "id": 942
 }

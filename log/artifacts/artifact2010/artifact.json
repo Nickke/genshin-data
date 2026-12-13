@@ -1,16 +1,16 @@
 {
-  "setKey": "Scholar",
-  "slotKey": "sands",
+  "setKey": "Berserker",
+  "slotKey": "flower",
   "rarity": 3,
-  "mainStatKey": "def_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 2.7
+      "key": "critDMG_",
+      "value": 3.3
     }
   ],
-  "location": "",
+  "location": "YunJin",
   "lock": false,
   "id": 2010
 }

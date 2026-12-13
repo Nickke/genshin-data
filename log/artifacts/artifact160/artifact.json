@@ -1,28 +1,28 @@
 {
-  "setKey": "GladiatorsFinale",
+  "setKey": "ViridescentVenerer",
   "slotKey": "plume",
   "rarity": 5,
   "mainStatKey": "atk",
   "level": 20,
   "substats": [
     {
-      "key": "atk_",
-      "value": 9.9
-    },
-    {
-      "key": "hp_",
-      "value": 5.8
-    },
-    {
-      "key": "critRate_",
-      "value": 10.5
+      "key": "def",
+      "value": 60.0
     },
     {
       "key": "eleMas",
-      "value": 40.0
+      "value": 44.0
+    },
+    {
+      "key": "critRate_",
+      "value": 6.2
+    },
+    {
+      "key": "atk_",
+      "value": 4.7
     }
   ],
-  "location": "",
+  "location": "Sucrose",
   "lock": true,
   "id": 160
 }

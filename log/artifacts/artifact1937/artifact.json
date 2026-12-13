@@ -1,16 +1,28 @@
 {
-  "setKey": "GladiatorsFinale",
-  "slotKey": "goblet",
-  "rarity": 4,
-  "mainStatKey": "hp_",
+  "setKey": "MaidenBeloved",
+  "slotKey": "circlet",
+  "rarity": 5,
+  "mainStatKey": "critRate_",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 117.0
+      "key": "enerRech_",
+      "value": 5.2
+    },
+    {
+      "key": "atk",
+      "value": 19.0
+    },
+    {
+      "key": "def",
+      "value": 19.0
+    },
+    {
+      "key": "hp",
+      "value": 209.0
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 1937
 }

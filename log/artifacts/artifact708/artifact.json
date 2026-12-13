@@ -1,5 +1,5 @@
 {
-  "setKey": "EmblemOfSeveredFate",
+  "setKey": "DeepwoodMemories",
   "slotKey": "flower",
   "rarity": 5,
   "mainStatKey": "hp",
@@ -7,22 +7,22 @@
   "substats": [
     {
       "key": "def",
-      "value": 21.0
-    },
-    {
-      "key": "def_",
-      "value": 5.8
-    },
-    {
-      "key": "critRate_",
-      "value": 3.9
+      "value": 23.0
     },
     {
       "key": "enerRech_",
       "value": 4.5
+    },
+    {
+      "key": "atk",
+      "value": 18.0
+    },
+    {
+      "key": "atk_",
+      "value": 5.3
     }
   ],
-  "location": "Xiangling",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 708
 }

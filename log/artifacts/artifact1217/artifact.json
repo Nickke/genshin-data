@@ -1,28 +1,28 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "goblet",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
+      "key": "atk",
+      "value": 19.0
+    },
+    {
       "key": "critRate_",
-      "value": 3.1
+      "value": 3.5
+    },
+    {
+      "key": "def",
+      "value": 19.0
     },
     {
       "key": "hp",
-      "value": 209.0
-    },
-    {
-      "key": "atk_",
-      "value": 5.3
-    },
-    {
-      "key": "def_",
-      "value": 5.1
+      "value": 299.0
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 1217
 }

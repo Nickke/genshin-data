@@ -1,13 +1,17 @@
 {
-  "setKey": "Berserker",
+  "setKey": "WanderersTroupe",
   "slotKey": "circlet",
   "rarity": 4,
-  "mainStatKey": "def_",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 137.0
+      "key": "enerRech_",
+      "value": 0.7
+    },
+    {
+      "key": "hp",
+      "value": 215.0
     }
   ],
   "location": "",

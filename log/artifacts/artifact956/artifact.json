@@ -1,28 +1,28 @@
 {
-  "setKey": "NoblesseOblige",
-  "slotKey": "goblet",
+  "setKey": "BloodstainedChivalry",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "def_",
-      "value": 5.8
-    },
-    {
-      "key": "def",
+      "key": "eleMas",
       "value": 19.0
     },
     {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "def",
+      "value": 16.0
     },
     {
-      "key": "hp",
-      "value": 299.0
+      "key": "atk",
+      "value": 19.0
+    },
+    {
+      "key": "hp_",
+      "value": 5.8
     }
   ],
-  "location": "Alyosha",
+  "location": "",
   "lock": false,
   "id": 956
 }

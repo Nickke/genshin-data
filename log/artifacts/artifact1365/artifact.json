@@ -1,28 +1,28 @@
 {
-  "setKey": "ViridescentVenerer",
-  "slotKey": "sands",
+  "setKey": "WanderersTroupe",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "critDMG_",
   "level": 0,
   "substats": [
     {
+      "key": "atk",
+      "value": 18.0
+    },
+    {
+      "key": "hp",
+      "value": 239.0
+    },
+    {
       "key": "eleMas",
-      "value": 19.0
+      "value": 23.0
     },
     {
       "key": "def_",
-      "value": 7.3
-    },
-    {
-      "key": "enerRech_",
-      "value": 6.5
-    },
-    {
-      "key": "atk",
-      "value": 16.0
+      "value": 6.6
     }
   ],
-  "location": "",
-  "lock": false,
+  "location": "Tighnari",
+  "lock": true,
   "id": 1365
 }

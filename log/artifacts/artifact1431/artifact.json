@@ -1,25 +1,25 @@
 {
-  "setKey": "GladiatorsFinale",
-  "slotKey": "flower",
+  "setKey": "ViridescentVenerer",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 5.8
+      "key": "eleMas",
+      "value": 19.0
     },
     {
       "key": "def_",
-      "value": 5.8
+      "value": 7.3
     },
     {
-      "key": "def",
-      "value": 19.0
+      "key": "enerRech_",
+      "value": 6.5
     },
     {
       "key": "atk",
-      "value": 19.0
+      "value": 16.0
     }
   ],
   "location": "",

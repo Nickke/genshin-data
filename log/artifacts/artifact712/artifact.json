@@ -1,28 +1,28 @@
 {
-  "setKey": "EmblemOfSeveredFate",
-  "slotKey": "flower",
+  "setKey": "DeepwoodMemories",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "def_",
-      "value": 5.8
+      "key": "hp_",
+      "value": 4.1
     },
     {
-      "key": "eleMas",
+      "key": "def",
       "value": 19.0
     },
     {
-      "key": "atk",
-      "value": 14.0
+      "key": "hp",
+      "value": 269.0
     },
     {
-      "key": "critDMG_",
-      "value": 5.4
+      "key": "eleMas",
+      "value": 21.0
     }
   ],
-  "location": "Diona",
+  "location": "",
   "lock": false,
   "id": 712
 }

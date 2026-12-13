@@ -1,28 +1,28 @@
 {
-  "setKey": "EmblemOfSeveredFate",
-  "slotKey": "plume",
+  "setKey": "VermillionHereafter",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "eleMas",
   "level": 0,
   "substats": [
     {
-      "key": "atk_",
-      "value": 5.8
+      "key": "critRate_",
+      "value": 3.1
     },
     {
       "key": "critDMG_",
-      "value": 6.2
+      "value": 7.0
+    },
+    {
+      "key": "hp",
+      "value": 209.0
     },
     {
       "key": "def",
-      "value": 19.0
-    },
-    {
-      "key": "enerRech_",
-      "value": 4.5
+      "value": 21.0
     }
   ],
-  "location": "Rosaria",
+  "location": "Mitya",
   "lock": true,
   "id": 731
 }

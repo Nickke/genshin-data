@@ -1,28 +1,28 @@
 {
-  "setKey": "EmblemOfSeveredFate",
-  "slotKey": "flower",
+  "setKey": "DeepwoodMemories",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 4.1
+      "key": "def_",
+      "value": 5.1
     },
     {
-      "key": "atk_",
-      "value": 4.7
+      "key": "enerRech_",
+      "value": 4.5
     },
     {
-      "key": "atk",
-      "value": 16.0
-    },
-    {
-      "key": "eleMas",
+      "key": "def",
       "value": 19.0
+    },
+    {
+      "key": "hp_",
+      "value": 5.3
     }
   ],
-  "location": "Rosaria",
+  "location": "Kaveh",
   "lock": false,
   "id": 714
 }

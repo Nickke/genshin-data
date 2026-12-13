@@ -1,13 +1,17 @@
 {
-  "setKey": "Berserker",
-  "slotKey": "sands",
+  "setKey": "AubadeOfMorningstarAndMoon",
+  "slotKey": "plume",
   "rarity": 4,
-  "mainStatKey": "enerRech_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
       "key": "",
-      "value": 9970.0
+      "value": 470.0
+    },
+    {
+      "key": "enerRech_",
+      "value": 3.6
     }
   ],
   "location": "",

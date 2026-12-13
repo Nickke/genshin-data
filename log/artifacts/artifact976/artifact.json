@@ -1,28 +1,28 @@
 {
-  "setKey": "WanderersTroupe",
-  "slotKey": "flower",
+  "setKey": "BloodstainedChivalry",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "cryo_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "critDMG_",
-      "value": 7.0
-    },
-    {
       "key": "enerRech_",
-      "value": 6.5
+      "value": 5.8
     },
     {
-      "key": "def_",
-      "value": 6.6
+      "key": "eleMas",
+      "value": 21.0
+    },
+    {
+      "key": "hp",
+      "value": 269.0
     },
     {
       "key": "atk_",
-      "value": 4.7
+      "value": 5.3
     }
   ],
-  "location": "ShikanoinHeizou",
+  "location": "",
   "lock": true,
   "id": 976
 }

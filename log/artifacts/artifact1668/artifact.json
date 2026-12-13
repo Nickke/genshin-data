@@ -1,28 +1,28 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "goblet",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "dendro_dmg_",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "def_",
-      "value": 6.6
+      "key": "critRate_",
+      "value": 3.5
     },
     {
-      "key": "def",
-      "value": 23.0
-    },
-    {
-      "key": "hp_",
-      "value": 5.3
+      "key": "atk",
+      "value": 14.0
     },
     {
       "key": "enerRech_",
-      "value": 5.8
+      "value": 5.2
+    },
+    {
+      "key": "eleMas",
+      "value": 16.0
     }
   ],
-  "location": "",
+  "location": "Razor",
   "lock": true,
   "id": 1668
 }

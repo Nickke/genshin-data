@@ -1,28 +1,28 @@
 {
-  "setKey": "GildedDreams",
-  "slotKey": "flower",
+  "setKey": "GoldenTroupe",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
+      "key": "hp",
+      "value": 239.0
+    },
+    {
       "key": "enerRech_",
-      "value": 5.2
+      "value": 6.5
     },
     {
-      "key": "critRate_",
-      "value": 3.5
+      "key": "hp_",
+      "value": 5.3
     },
     {
-      "key": "eleMas",
-      "value": 16.0
-    },
-    {
-      "key": "atk",
-      "value": 19.0
+      "key": "critDMG_",
+      "value": 7.0
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 636
 }

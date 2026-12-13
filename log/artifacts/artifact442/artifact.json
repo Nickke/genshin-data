@@ -1,13 +1,17 @@
 {
-  "setKey": "LongNightsOath",
-  "slotKey": "goblet",
+  "setKey": "NightOfTheSkysUnveiling",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "pyro_dmg_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
       "key": "def",
-      "value": 19.0
+      "value": 16.0
+    },
+    {
+      "key": "atk_",
+      "value": 5.3
     },
     {
       "key": "eleMas",
@@ -15,14 +19,10 @@
     },
     {
       "key": "enerRech_",
-      "value": 6.5
-    },
-    {
-      "key": "critRate_",
-      "value": 3.5
+      "value": 5.8
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 442
 }

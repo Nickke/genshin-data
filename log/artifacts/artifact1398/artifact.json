@@ -1,28 +1,28 @@
 {
-  "setKey": "GladiatorsFinale",
-  "slotKey": "flower",
+  "setKey": "WanderersTroupe",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "heal_",
   "level": 0,
   "substats": [
     {
       "key": "atk_",
-      "value": 5.3
+      "value": 4.1
     },
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "hp_",
+      "value": 5.8
     },
     {
-      "key": "critDMG_",
-      "value": 7.0
+      "key": "critRate_",
+      "value": 3.5
     },
     {
-      "key": "def_",
-      "value": 7.3
+      "key": "atk",
+      "value": 19.0
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 1398
 }

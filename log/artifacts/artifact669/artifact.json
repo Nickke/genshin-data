@@ -1,21 +1,21 @@
 {
-  "setKey": "DeepwoodMemories",
+  "setKey": "DesertPavilionChronicle",
   "slotKey": "flower",
   "rarity": 5,
   "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
+      "key": "critDMG_",
+      "value": 5.4
+    },
+    {
       "key": "atk",
-      "value": 19.0
-    },
-    {
-      "key": "enerRech_",
-      "value": 5.2
-    },
-    {
-      "key": "eleMas",
       "value": 16.0
+    },
+    {
+      "key": "atk_",
+      "value": 4.7
     },
     {
       "key": "hp_",
@@ -23,6 +23,6 @@
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 669
 }

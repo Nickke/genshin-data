@@ -1,28 +1,28 @@
 {
-  "setKey": "EmblemOfSeveredFate",
-  "slotKey": "plume",
+  "setKey": "EchoesOfAnOffering",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hydro_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 5.8
+      "key": "critDMG_",
+      "value": 7.0
     },
     {
       "key": "eleMas",
       "value": 23.0
     },
     {
-      "key": "hp_",
-      "value": 5.3
+      "key": "hp",
+      "value": 239.0
     },
     {
-      "key": "critDMG_",
-      "value": 5.4
+      "key": "def_",
+      "value": 6.6
     }
   ],
-  "location": "Lisa",
+  "location": "",
   "lock": true,
   "id": 728
 }

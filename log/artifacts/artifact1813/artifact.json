@@ -1,28 +1,28 @@
 {
-  "setKey": "MaidenBeloved",
-  "slotKey": "flower",
+  "setKey": "GladiatorsFinale",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "critRate_",
   "level": 0,
   "substats": [
     {
       "key": "atk",
-      "value": 18.0
-    },
-    {
-      "key": "def",
       "value": 19.0
     },
     {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "hp",
+      "value": 209.0
     },
     {
-      "key": "def_",
-      "value": 5.1
+      "key": "atk_",
+      "value": 4.7
+    },
+    {
+      "key": "def",
+      "value": 23.0
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 1813
 }

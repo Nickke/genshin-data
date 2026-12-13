@@ -1,13 +1,13 @@
 {
-  "setKey": "Scholar",
-  "slotKey": "sands",
+  "setKey": "Berserker",
+  "slotKey": "plume",
   "rarity": 3,
-  "mainStatKey": "atk_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 129.0
+      "key": "hp_",
+      "value": 3.5
     }
   ],
   "location": "",

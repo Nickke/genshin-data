@@ -1,28 +1,28 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "plume",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "critRate_",
-      "value": 3.9
+      "key": "eleMas",
+      "value": 21.0
     },
     {
-      "key": "def",
-      "value": 23.0
+      "key": "critDMG_",
+      "value": 7.8
     },
     {
-      "key": "def_",
-      "value": 6.6
+      "key": "atk",
+      "value": 16.0
     },
     {
-      "key": "atk_",
-      "value": 4.7
+      "key": "enerRech_",
+      "value": 6.5
     }
   ],
-  "location": "Xinyan",
+  "location": "",
   "lock": true,
   "id": 1063
 }

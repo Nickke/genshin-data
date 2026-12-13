@@ -1,21 +1,21 @@
 {
-  "setKey": "ADayCarvedFromRisingWinds",
-  "slotKey": "goblet",
+  "setKey": "CelestialGift",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "physical_dmg_",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "critDMG_",
+      "value": 7.8
     },
     {
       "key": "atk",
       "value": 18.0
     },
     {
-      "key": "hp_",
-      "value": 4.1
+      "key": "hp",
+      "value": 209.0
     },
     {
       "key": "eleMas",
@@ -23,6 +23,6 @@
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 321
 }

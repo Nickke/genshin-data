@@ -1,28 +1,28 @@
 {
-  "setKey": "DeepwoodMemories",
-  "slotKey": "flower",
+  "setKey": "DesertPavilionChronicle",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "atk",
-      "value": 18.0
+      "key": "critDMG_",
+      "value": 6.2
     },
     {
-      "key": "hp_",
-      "value": 4.1
+      "key": "critRate_",
+      "value": 3.9
     },
     {
-      "key": "def",
-      "value": 16.0
+      "key": "eleMas",
+      "value": 23.0
     },
     {
-      "key": "atk_",
+      "key": "def_",
       "value": 5.8
     }
   ],
-  "location": "",
-  "lock": false,
+  "location": "Yanfei",
+  "lock": true,
   "id": 670
 }

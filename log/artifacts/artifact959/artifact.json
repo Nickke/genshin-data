@@ -1,25 +1,25 @@
 {
-  "setKey": "NoblesseOblige",
-  "slotKey": "circlet",
+  "setKey": "BloodstainedChivalry",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "eleMas",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "atk_",
-      "value": 4.7
-    },
-    {
-      "key": "enerRech_",
-      "value": 5.2
-    },
-    {
-      "key": "hp",
-      "value": 209.0
-    },
-    {
       "key": "def_",
-      "value": 5.8
+      "value": 6.6
+    },
+    {
+      "key": "atk",
+      "value": 19.0
+    },
+    {
+      "key": "atk_",
+      "value": 5.3
+    },
+    {
+      "key": "def",
+      "value": 19.0
     }
   ],
   "location": "",

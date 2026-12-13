@@ -1,25 +1,25 @@
 {
-  "setKey": "CelestialGift",
-  "slotKey": "sands",
+  "setKey": "DisenchantmentInDeepShadow",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 23.0
+      "key": "hp",
+      "value": 299.0
     },
     {
-      "key": "critRate_",
-      "value": 3.5
-    },
-    {
-      "key": "hp_",
+      "key": "def_",
       "value": 5.8
     },
     {
-      "key": "atk",
-      "value": 14.0
+      "key": "critRate_",
+      "value": 3.9
+    },
+    {
+      "key": "atk_",
+      "value": 5.3
     }
   ],
   "location": "",

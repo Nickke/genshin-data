@@ -1,28 +1,28 @@
 {
-  "setKey": "ScrollOfTheHeroOfCinderCity",
-  "slotKey": "flower",
+  "setKey": "ObsidianCodex",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "enerRech_",
   "level": 0,
   "substats": [
     {
-      "key": "atk",
-      "value": 16.0
-    },
-    {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "hp_",
+      "value": 4.1
     },
     {
       "key": "def",
+      "value": 23.0
+    },
+    {
+      "key": "eleMas",
       "value": 16.0
     },
     {
-      "key": "atk_",
-      "value": 4.1
+      "key": "hp",
+      "value": 269.0
     }
   ],
-  "location": "Kachina",
+  "location": "",
   "lock": false,
   "id": 520
 }

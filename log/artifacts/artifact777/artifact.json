@@ -1,28 +1,28 @@
 {
   "setKey": "EmblemOfSeveredFate",
-  "slotKey": "circlet",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 5.2
-    },
-    {
       "key": "hp",
-      "value": 239.0
-    },
-    {
-      "key": "critRate_",
-      "value": 3.9
+      "value": 209.0
     },
     {
       "key": "def",
       "value": 19.0
+    },
+    {
+      "key": "hp_",
+      "value": 5.3
+    },
+    {
+      "key": "atk",
+      "value": 14.0
     }
   ],
-  "location": "",
-  "lock": true,
+  "location": "Thoma",
+  "lock": false,
   "id": 777
 }

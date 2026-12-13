@@ -1,28 +1,28 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "circlet",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "critRate_",
+  "mainStatKey": "atk_",
   "level": 20,
   "substats": [
     {
-      "key": "def",
-      "value": 35.0
-    },
-    {
-      "key": "atk_",
-      "value": 4.7
-    },
-    {
-      "key": "hp",
-      "value": 926.0
+      "key": "def_",
+      "value": 20.4
     },
     {
       "key": "critDMG_",
-      "value": 14.0
+      "value": 7.0
+    },
+    {
+      "key": "enerRech_",
+      "value": 9.1
+    },
+    {
+      "key": "hp_",
+      "value": 9.3
     }
   ],
-  "location": "RaidenShogun",
-  "lock": false,
+  "location": "",
+  "lock": true,
   "id": 169
 }

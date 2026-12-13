@@ -1,25 +1,25 @@
 {
   "setKey": "NoblesseOblige",
-  "slotKey": "plume",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 20,
   "substats": [
     {
-      "key": "hp",
-      "value": 299.0
+      "key": "enerRech_",
+      "value": 11.0
     },
     {
       "key": "hp_",
-      "value": 11.1
+      "value": 14.0
     },
     {
-      "key": "atk_",
-      "value": 13.4
+      "key": "def_",
+      "value": 12.4
     },
     {
-      "key": "eleMas",
-      "value": 68.0
+      "key": "atk",
+      "value": 19.0
     }
   ],
   "location": "Bennett",

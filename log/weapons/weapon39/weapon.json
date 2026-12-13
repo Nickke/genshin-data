@@ -1,9 +1,9 @@
 {
-  "key": "Rust",
-  "level": 50,
-  "ascension": 2,
-  "refinement": 4,
-  "location": "Yoimiya",
+  "key": "MissiveWindspear",
+  "level": 60,
+  "ascension": 3,
+  "refinement": 5,
+  "location": "Cyno",
   "lock": false,
   "id": 39
 }

@@ -1,10 +1,27 @@
 {
-  "setKey": "Instructor",
-  "slotKey": "circlet",
-  "rarity": 4,
-  "mainStatKey": "eleMas",
+  "setKey": "BlizzardStrayer",
+  "slotKey": "goblet",
+  "rarity": 5,
+  "mainStatKey": "atk_",
   "level": 0,
-  "substats": [],
+  "substats": [
+    {
+      "key": "hp_",
+      "value": 4.1
+    },
+    {
+      "key": "hp",
+      "value": 269.0
+    },
+    {
+      "key": "critDMG_",
+      "value": 5.4
+    },
+    {
+      "key": "def",
+      "value": 21.0
+    }
+  ],
   "location": "",
   "lock": false,
   "id": 1979

@@ -1,13 +1,25 @@
 {
-  "setKey": "BloodstainedChivalry",
-  "slotKey": "flower",
-  "rarity": 4,
-  "mainStatKey": "hp",
+  "setKey": "MaidenBeloved",
+  "slotKey": "sands",
+  "rarity": 5,
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 9970.0
+      "key": "critDMG_",
+      "value": 6.2
+    },
+    {
+      "key": "critRate_",
+      "value": 3.5
+    },
+    {
+      "key": "atk",
+      "value": 14.0
+    },
+    {
+      "key": "def",
+      "value": 19.0
     }
   ],
   "location": "",

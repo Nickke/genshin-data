@@ -1,16 +1,28 @@
 {
-  "setKey": "GladiatorsFinale",
-  "slotKey": "sands",
-  "rarity": 4,
-  "mainStatKey": "hp_",
+  "setKey": "MaidenBeloved",
+  "slotKey": "circlet",
+  "rarity": 5,
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
+      "key": "def",
+      "value": 23.0
+    },
+    {
+      "key": "eleMas",
+      "value": 16.0
+    },
+    {
+      "key": "critRate_",
+      "value": 3.5
+    },
+    {
       "key": "enerRech_",
-      "value": 30.7
+      "value": 4.5
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 1934
 }

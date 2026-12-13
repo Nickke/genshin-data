@@ -1,25 +1,25 @@
 {
-  "setKey": "EmblemOfSeveredFate",
-  "slotKey": "plume",
+  "setKey": "DeepwoodMemories",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 209.0
-    },
-    {
-      "key": "atk_",
-      "value": 5.8
-    },
-    {
       "key": "enerRech_",
-      "value": 5.2
+      "value": 5.8
     },
     {
       "key": "critRate_",
       "value": 3.5
+    },
+    {
+      "key": "def",
+      "value": 23.0
+    },
+    {
+      "key": "atk_",
+      "value": 5.8
     }
   ],
   "location": "",

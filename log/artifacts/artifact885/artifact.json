@@ -1,28 +1,28 @@
 {
-  "setKey": "HeartOfDepth",
-  "slotKey": "sands",
+  "setKey": "ShimenawasReminiscence",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "cryo_dmg_",
   "level": 0,
   "substats": [
     {
       "key": "atk",
-      "value": 14.0
+      "value": 16.0
     },
     {
-      "key": "hp",
-      "value": 209.0
-    },
-    {
-      "key": "atk_",
+      "key": "def_",
       "value": 5.8
     },
     {
-      "key": "def",
-      "value": 23.0
+      "key": "eleMas",
+      "value": 16.0
+    },
+    {
+      "key": "atk_",
+      "value": 4.7
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 885
 }

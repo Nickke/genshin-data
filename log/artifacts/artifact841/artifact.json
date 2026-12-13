@@ -1,28 +1,28 @@
 {
   "setKey": "ShimenawasReminiscence",
-  "slotKey": "goblet",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hydro_dmg_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 5.3
+      "key": "def_",
+      "value": 6.6
     },
     {
-      "key": "atk_",
-      "value": 4.7
-    },
-    {
-      "key": "critDMG_",
-      "value": 5.4
-    },
-    {
-      "key": "atk",
+      "key": "def",
       "value": 16.0
+    },
+    {
+      "key": "critRate_",
+      "value": 2.7
+    },
+    {
+      "key": "hp",
+      "value": 269.0
     }
   ],
-  "location": "Mualani",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 841
 }

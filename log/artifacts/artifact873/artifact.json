@@ -1,8 +1,8 @@
 {
-  "setKey": "HeartOfDepth",
-  "slotKey": "flower",
+  "setKey": "ShimenawasReminiscence",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "physical_dmg_",
   "level": 0,
   "substats": [
     {
@@ -10,12 +10,12 @@
       "value": 21.0
     },
     {
-      "key": "atk",
-      "value": 19.0
+      "key": "def_",
+      "value": 5.1
     },
     {
-      "key": "hp_",
-      "value": 4.7
+      "key": "atk_",
+      "value": 5.8
     },
     {
       "key": "enerRech_",
@@ -23,6 +23,6 @@
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 873
 }

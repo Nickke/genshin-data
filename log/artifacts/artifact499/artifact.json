@@ -1,25 +1,25 @@
 {
   "setKey": "ObsidianCodex",
-  "slotKey": "goblet",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "def_",
-      "value": 6.6
+      "key": "def",
+      "value": 23.0
     },
     {
-      "key": "atk_",
+      "key": "critRate_",
+      "value": 3.5
+    },
+    {
+      "key": "enerRech_",
       "value": 5.8
     },
     {
-      "key": "def",
-      "value": 19.0
-    },
-    {
-      "key": "hp",
-      "value": 299.0
+      "key": "hp_",
+      "value": 4.1
     }
   ],
   "location": "",

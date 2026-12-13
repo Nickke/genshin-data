@@ -1,21 +1,21 @@
 {
-  "setKey": "GildedDreams",
-  "slotKey": "sands",
+  "setKey": "MarechausseeHunter",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "atk_",
-      "value": 5.8
-    },
-    {
-      "key": "eleMas",
-      "value": 23.0
+      "key": "hp",
+      "value": 269.0
     },
     {
       "key": "def",
-      "value": 19.0
+      "value": 21.0
+    },
+    {
+      "key": "hp_",
+      "value": 4.1
     },
     {
       "key": "enerRech_",
@@ -23,6 +23,6 @@
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 647
 }

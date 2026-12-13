@@ -1,28 +1,28 @@
 {
-  "setKey": "WanderersTroupe",
-  "slotKey": "flower",
+  "setKey": "BloodstainedChivalry",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 5.8
+      "key": "critRate_",
+      "value": 3.9
+    },
+    {
+      "key": "def",
+      "value": 16.0
     },
     {
       "key": "eleMas",
-      "value": 19.0
-    },
-    {
-      "key": "atk_",
-      "value": 5.8
+      "value": 21.0
     },
     {
       "key": "atk",
-      "value": 14.0
+      "value": 18.0
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 971
 }

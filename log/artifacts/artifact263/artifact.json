@@ -1,5 +1,5 @@
 {
-  "setKey": "DisenchantmentInDeepShadow",
+  "setKey": "ScarletProof",
   "slotKey": "sands",
   "rarity": 5,
   "mainStatKey": "atk_",
@@ -7,19 +7,19 @@
   "substats": [
     {
       "key": "hp",
-      "value": 209.0
-    },
-    {
-      "key": "def_",
-      "value": 7.3
+      "value": 269.0
     },
     {
       "key": "atk",
+      "value": 18.0
+    },
+    {
+      "key": "def",
       "value": 19.0
     },
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "enerRech_",
+      "value": 6.5
     }
   ],
   "location": "",

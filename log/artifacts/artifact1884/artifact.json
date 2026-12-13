@@ -1,28 +1,28 @@
 {
-  "setKey": "BlizzardStrayer",
-  "slotKey": "plume",
+  "setKey": "MaidenBeloved",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 209.0
+      "key": "atk",
+      "value": 19.0
     },
     {
       "key": "atk_",
-      "value": 5.3
+      "value": 4.1
     },
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "critDMG_",
+      "value": 7.0
     },
     {
-      "key": "def_",
-      "value": 6.6
+      "key": "critRate_",
+      "value": 3.9
     }
   ],
-  "location": "Chongyun",
-  "lock": false,
+  "location": "",
+  "lock": true,
   "id": 1884
 }

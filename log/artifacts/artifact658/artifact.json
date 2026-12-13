@@ -1,25 +1,25 @@
 {
-  "setKey": "GildedDreams",
+  "setKey": "MarechausseeHunter",
   "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
-    {
-      "key": "def",
-      "value": 23.0
-    },
     {
       "key": "atk",
       "value": 14.0
     },
     {
       "key": "critRate_",
-      "value": 3.1
+      "value": 3.9
     },
     {
-      "key": "def_",
-      "value": 7.3
+      "key": "atk_",
+      "value": 4.1
+    },
+    {
+      "key": "hp",
+      "value": 239.0
     }
   ],
   "location": "",

@@ -1,11 +1,28 @@
 {
-  "setKey": "Instructor",
-  "slotKey": "sands",
-  "rarity": 4,
-  "mainStatKey": "atk_",
+  "setKey": "BlizzardStrayer",
+  "slotKey": "goblet",
+  "rarity": 5,
+  "mainStatKey": "physical_dmg_",
   "level": 0,
-  "substats": [],
-  "location": "",
+  "substats": [
+    {
+      "key": "atk",
+      "value": 14.0
+    },
+    {
+      "key": "critRate_",
+      "value": 3.9
+    },
+    {
+      "key": "eleMas",
+      "value": 19.0
+    },
+    {
+      "key": "def",
+      "value": 19.0
+    }
+  ],
+  "location": "Freminet",
   "lock": false,
   "id": 1973
 }

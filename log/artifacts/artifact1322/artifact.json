@@ -1,25 +1,25 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "circlet",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "heal_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
-    {
-      "key": "atk",
-      "value": 14.0
-    },
-    {
-      "key": "critRate_",
-      "value": 3.5
-    },
     {
       "key": "hp",
       "value": 209.0
     },
     {
-      "key": "def",
+      "key": "atk",
       "value": 16.0
+    },
+    {
+      "key": "eleMas",
+      "value": 21.0
+    },
+    {
+      "key": "def",
+      "value": 21.0
     }
   ],
   "location": "",

@@ -1,28 +1,28 @@
 {
-  "setKey": "BlizzardStrayer",
-  "slotKey": "plume",
+  "setKey": "GladiatorsFinale",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "critDMG_",
-      "value": 6.2
+      "key": "def_",
+      "value": 5.8
     },
     {
-      "key": "atk_",
-      "value": 4.1
+      "key": "eleMas",
+      "value": 21.0
     },
     {
       "key": "def",
       "value": 19.0
     },
     {
-      "key": "def_",
-      "value": 5.1
+      "key": "critDMG_",
+      "value": 6.2
     }
   ],
-  "location": "Kaeya",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 1876
 }

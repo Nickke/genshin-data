@@ -1,28 +1,28 @@
 {
   "setKey": "EmblemOfSeveredFate",
-  "slotKey": "goblet",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
+      "key": "def",
+      "value": 23.0
+    },
+    {
+      "key": "eleMas",
+      "value": 16.0
+    },
+    {
       "key": "hp_",
-      "value": 4.7
+      "value": 5.8
     },
     {
-      "key": "critDMG_",
-      "value": 7.0
-    },
-    {
-      "key": "hp",
-      "value": 299.0
-    },
-    {
-      "key": "atk",
-      "value": 18.0
+      "key": "critRate_",
+      "value": 3.9
     }
   ],
-  "location": "KujouSara",
-  "lock": true,
+  "location": "Candace",
+  "lock": false,
   "id": 750
 }

@@ -2,27 +2,27 @@
   "setKey": "WanderersTroupe",
   "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "critRate_",
   "level": 0,
   "substats": [
     {
       "key": "def",
-      "value": 19.0
-    },
-    {
-      "key": "eleMas",
       "value": 21.0
     },
     {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "hp",
+      "value": 209.0
     },
     {
       "key": "def_",
-      "value": 5.1
+      "value": 7.3
+    },
+    {
+      "key": "enerRech_",
+      "value": 4.5
     }
   ],
-  "location": "",
-  "lock": false,
+  "location": "Beidou",
+  "lock": true,
   "id": 1341
 }

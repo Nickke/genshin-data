@@ -1,25 +1,25 @@
 {
-  "setKey": "ADayCarvedFromRisingWinds",
-  "slotKey": "sands",
+  "setKey": "CelestialGift",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 19.0
+      "key": "enerRech_",
+      "value": 5.2
     },
     {
-      "key": "atk",
-      "value": 19.0
+      "key": "critRate_",
+      "value": 3.5
     },
     {
-      "key": "def",
-      "value": 21.0
+      "key": "hp_",
+      "value": 4.1
     },
     {
-      "key": "atk_",
-      "value": 5.3
+      "key": "hp",
+      "value": 239.0
     }
   ],
   "location": "",

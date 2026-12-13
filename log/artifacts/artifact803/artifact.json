@@ -1,28 +1,28 @@
 {
-  "setKey": "ShimenawasReminiscence",
-  "slotKey": "plume",
+  "setKey": "EmblemOfSeveredFate",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "anemo_dmg_",
   "level": 0,
   "substats": [
     {
+      "key": "enerRech_",
+      "value": 5.2
+    },
+    {
+      "key": "critRate_",
+      "value": 2.7
+    },
+    {
       "key": "hp",
-      "value": 209.0
+      "value": 299.0
     },
     {
-      "key": "critDMG_",
-      "value": 5.4
-    },
-    {
-      "key": "eleMas",
-      "value": 23.0
-    },
-    {
-      "key": "atk_",
-      "value": 4.7
+      "key": "hp_",
+      "value": 5.8
     }
   ],
-  "location": "",
+  "location": "Faruzan",
   "lock": true,
   "id": 803
 }

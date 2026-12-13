@@ -1,25 +1,25 @@
 {
-  "setKey": "BlizzardStrayer",
-  "slotKey": "plume",
+  "setKey": "GladiatorsFinale",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
+    {
+      "key": "atk",
+      "value": 18.0
+    },
     {
       "key": "enerRech_",
       "value": 5.2
     },
     {
       "key": "eleMas",
-      "value": 23.0
+      "value": 19.0
     },
     {
-      "key": "atk_",
-      "value": 5.3
-    },
-    {
-      "key": "hp",
-      "value": 269.0
+      "key": "def_",
+      "value": 5.8
     }
   ],
   "location": "",

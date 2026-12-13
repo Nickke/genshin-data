@@ -1,25 +1,25 @@
 {
-  "setKey": "MarechausseeHunter",
-  "slotKey": "plume",
+  "setKey": "UnfinishedReverie",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 299.0
-    },
-    {
-      "key": "def",
-      "value": 16.0
-    },
-    {
-      "key": "hp_",
+      "key": "def_",
       "value": 5.8
     },
     {
-      "key": "critDMG_",
-      "value": 5.4
+      "key": "hp_",
+      "value": 5.3
+    },
+    {
+      "key": "atk",
+      "value": 18.0
+    },
+    {
+      "key": "critRate_",
+      "value": 3.5
     }
   ],
   "location": "",

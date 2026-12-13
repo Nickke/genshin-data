@@ -1,28 +1,28 @@
 {
-  "setKey": "NightOfTheSkysUnveiling",
-  "slotKey": "plume",
+  "setKey": "SilkenMoonsSerenade",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "enerRech_",
   "level": 0,
   "substats": [
     {
-      "key": "critRate_",
-      "value": 3.5
+      "key": "atk",
+      "value": 18.0
     },
     {
-      "key": "hp",
-      "value": 299.0
+      "key": "atk_",
+      "value": 5.8
     },
     {
       "key": "def_",
-      "value": 6.6
+      "value": 7.3
     },
     {
-      "key": "enerRech_",
-      "value": 5.2
+      "key": "eleMas",
+      "value": 16.0
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 402
 }

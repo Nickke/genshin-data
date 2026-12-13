@@ -1,25 +1,25 @@
 {
-  "setKey": "CelestialGift",
-  "slotKey": "goblet",
+  "setKey": "DisenchantmentInDeepShadow",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
       "key": "eleMas",
-      "value": 16.0
+      "value": 21.0
     },
     {
-      "key": "atk",
-      "value": 18.0
+      "key": "critDMG_",
+      "value": 7.0
+    },
+    {
+      "key": "hp_",
+      "value": 5.8
     },
     {
       "key": "enerRech_",
       "value": 5.8
-    },
-    {
-      "key": "critRate_",
-      "value": 3.9
     }
   ],
   "location": "",

@@ -1,28 +1,28 @@
 {
-  "setKey": "ViridescentVenerer",
-  "slotKey": "flower",
+  "setKey": "WanderersTroupe",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "hydro_dmg_",
   "level": 20,
   "substats": [
     {
-      "key": "def_",
-      "value": 14.6
-    },
-    {
-      "key": "atk_",
-      "value": 8.7
-    },
-    {
-      "key": "atk",
-      "value": 33.0
-    },
-    {
       "key": "def",
-      "value": 37.0
+      "value": 39.0
+    },
+    {
+      "key": "critDMG_",
+      "value": 17.1
+    },
+    {
+      "key": "hp_",
+      "value": 13.4
+    },
+    {
+      "key": "hp",
+      "value": 209.0
     }
   ],
-  "location": "Sucrose",
+  "location": "Neuvillette",
   "lock": true,
   "id": 154
 }

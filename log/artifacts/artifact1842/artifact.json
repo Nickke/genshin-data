@@ -1,21 +1,21 @@
 {
-  "setKey": "MaidenBeloved",
-  "slotKey": "goblet",
+  "setKey": "GladiatorsFinale",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "dendro_dmg_",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "critDMG_",
-      "value": 7.8
+      "key": "hp",
+      "value": 269.0
     },
     {
-      "key": "def_",
-      "value": 6.6
+      "key": "eleMas",
+      "value": 23.0
     },
     {
-      "key": "def",
-      "value": 19.0
+      "key": "critRate_",
+      "value": 3.9
     },
     {
       "key": "atk",
@@ -23,6 +23,6 @@
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 1842
 }

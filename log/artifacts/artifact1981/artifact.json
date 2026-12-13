@@ -1,16 +1,28 @@
 {
-  "setKey": "Instructor",
+  "setKey": "BlizzardStrayer",
   "slotKey": "circlet",
-  "rarity": 4,
+  "rarity": 5,
   "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 137.0
+      "key": "critDMG_",
+      "value": 6.2
+    },
+    {
+      "key": "critRate_",
+      "value": 3.9
+    },
+    {
+      "key": "atk",
+      "value": 18.0
+    },
+    {
+      "key": "hp",
+      "value": 209.0
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 1981
 }

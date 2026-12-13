@@ -1,28 +1,28 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "plume",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 19.0
+      "key": "atk",
+      "value": 16.0
+    },
+    {
+      "key": "hp_",
+      "value": 4.7
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.8
     },
     {
       "key": "def",
       "value": 21.0
-    },
-    {
-      "key": "critRate_",
-      "value": 3.5
-    },
-    {
-      "key": "hp",
-      "value": 269.0
     }
   ],
-  "location": "Tighnari",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 1095
 }

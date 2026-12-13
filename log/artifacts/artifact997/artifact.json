@@ -1,25 +1,25 @@
 {
-  "setKey": "WanderersTroupe",
-  "slotKey": "flower",
+  "setKey": "NoblesseOblige",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "dendro_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 5.8
+      "key": "hp",
+      "value": 299.0
     },
     {
-      "key": "eleMas",
-      "value": 19.0
+      "key": "def",
+      "value": 23.0
     },
     {
-      "key": "atk_",
-      "value": 4.7
+      "key": "hp_",
+      "value": 5.3
     },
     {
-      "key": "atk",
-      "value": 19.0
+      "key": "critDMG_",
+      "value": 7.0
     }
   ],
   "location": "",

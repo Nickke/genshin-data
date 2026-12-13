@@ -1,13 +1,25 @@
 {
-  "setKey": "Scholar",
-  "slotKey": "plume",
-  "rarity": 4,
-  "mainStatKey": "atk",
+  "setKey": "Lavawalker",
+  "slotKey": "flower",
+  "rarity": 5,
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 8570.0
+      "key": "critRate_",
+      "value": 3.5
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.8
+    },
+    {
+      "key": "eleMas",
+      "value": 21.0
+    },
+    {
+      "key": "def_",
+      "value": 7.3
     }
   ],
   "location": "",

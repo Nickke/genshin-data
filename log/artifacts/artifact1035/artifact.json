@@ -6,23 +6,23 @@
   "level": 0,
   "substats": [
     {
-      "key": "atk_",
-      "value": 4.1
-    },
-    {
-      "key": "def",
+      "key": "eleMas",
       "value": 19.0
     },
     {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "critRate_",
+      "value": 3.1
     },
     {
-      "key": "def_",
-      "value": 5.1
+      "key": "hp_",
+      "value": 5.3
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.2
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 1035
 }

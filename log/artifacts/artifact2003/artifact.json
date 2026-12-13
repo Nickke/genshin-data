@@ -1,17 +1,13 @@
 {
-  "setKey": "Scholar",
-  "slotKey": "plume",
+  "setKey": "Adventurer",
+  "slotKey": "circlet",
   "rarity": 3,
-  "mainStatKey": "atk",
+  "mainStatKey": "heal_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 3.9
-    },
-    {
-      "key": "hp",
-      "value": 129.0
+      "key": "def_",
+      "value": 3.1
     }
   ],
   "location": "",

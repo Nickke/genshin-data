@@ -1,5 +1,5 @@
 {
-  "setKey": "GoldenTroupe",
+  "setKey": "ScrollOfTheHeroOfCinderCity",
   "slotKey": "circlet",
   "rarity": 5,
   "mainStatKey": "critDMG_",
@@ -7,19 +7,19 @@
   "substats": [
     {
       "key": "def",
-      "value": 21.0
-    },
-    {
-      "key": "atk_",
-      "value": 5.8
-    },
-    {
-      "key": "eleMas",
       "value": 16.0
     },
     {
+      "key": "critRate_",
+      "value": 2.7
+    },
+    {
       "key": "atk",
-      "value": 18.0
+      "value": 16.0
+    },
+    {
+      "key": "atk_",
+      "value": 5.3
     }
   ],
   "location": "",

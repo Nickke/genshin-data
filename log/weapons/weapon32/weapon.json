@@ -1,9 +1,9 @@
 {
-  "key": "TheViridescentHunt",
-  "level": 70,
-  "ascension": 4,
-  "refinement": 1,
-  "location": "",
+  "key": "FavoniusSword",
+  "level": 90,
+  "ascension": 6,
+  "refinement": 3,
+  "location": "Bennett",
   "lock": false,
   "id": 32
 }

@@ -1,28 +1,28 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "plume",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "critRate_",
-      "value": 3.5
+      "key": "def_",
+      "value": 5.1
     },
     {
-      "key": "atk_",
-      "value": 4.7
+      "key": "hp_",
+      "value": 5.3
     },
     {
-      "key": "enerRech_",
-      "value": 5.2
+      "key": "def",
+      "value": 23.0
     },
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "atk",
+      "value": 16.0
     }
   ],
-  "location": "Lynette",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 1494
 }

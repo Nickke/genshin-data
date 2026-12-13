@@ -1,25 +1,25 @@
 {
-  "setKey": "DeepwoodMemories",
-  "slotKey": "goblet",
+  "setKey": "GildedDreams",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "def_",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "hp",
+      "value": 299.0
+    },
+    {
+      "key": "def",
+      "value": 23.0
     },
     {
       "key": "atk",
-      "value": 16.0
+      "value": 18.0
     },
     {
-      "key": "hp",
-      "value": 269.0
-    },
-    {
-      "key": "hp_",
-      "value": 5.8
+      "key": "atk_",
+      "value": 4.7
     }
   ],
   "location": "",

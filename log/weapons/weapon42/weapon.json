@@ -1,9 +1,9 @@
 {
-  "key": "FavoniusSword",
-  "level": 39,
-  "ascension": 1,
-  "refinement": 3,
-  "location": "Jean",
+  "key": "Rust",
+  "level": 50,
+  "ascension": 2,
+  "refinement": 4,
+  "location": "Yoimiya",
   "lock": false,
   "id": 42
 }

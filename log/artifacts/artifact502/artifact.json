@@ -1,21 +1,21 @@
 {
   "setKey": "ObsidianCodex",
-  "slotKey": "circlet",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
+    {
+      "key": "atk_",
+      "value": 4.7
+    },
     {
       "key": "def_",
       "value": 5.8
     },
     {
       "key": "eleMas",
-      "value": 16.0
-    },
-    {
-      "key": "atk",
-      "value": 14.0
+      "value": 23.0
     },
     {
       "key": "def",

@@ -1,8 +1,8 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "circlet",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "critDMG_",
+  "mainStatKey": "geo_dmg_",
   "level": 0,
   "substats": [
     {
@@ -10,16 +10,16 @@
       "value": 16.0
     },
     {
-      "key": "def",
-      "value": 19.0
-    },
-    {
       "key": "hp",
       "value": 239.0
     },
     {
-      "key": "atk",
-      "value": 19.0
+      "key": "hp_",
+      "value": 5.3
+    },
+    {
+      "key": "def_",
+      "value": 5.8
     }
   ],
   "location": "",

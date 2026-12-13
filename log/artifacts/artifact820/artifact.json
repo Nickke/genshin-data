@@ -1,8 +1,8 @@
 {
-  "setKey": "ShimenawasReminiscence",
-  "slotKey": "plume",
+  "setKey": "EmblemOfSeveredFate",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
@@ -10,19 +10,19 @@
       "value": 21.0
     },
     {
-      "key": "atk_",
-      "value": 5.3
+      "key": "def",
+      "value": 16.0
     },
     {
-      "key": "hp_",
-      "value": 5.3
+      "key": "critRate_",
+      "value": 3.5
     },
     {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "def_",
+      "value": 5.8
     }
   ],
-  "location": "",
+  "location": "Faruzan",
   "lock": false,
   "id": 820
 }

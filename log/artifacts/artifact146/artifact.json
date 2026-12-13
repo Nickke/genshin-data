@@ -1,24 +1,28 @@
 {
   "setKey": "NoblesseOblige",
-  "slotKey": "goblet",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk",
   "level": 20,
   "substats": [
     {
       "key": "hp",
-      "value": 747.0
+      "value": 508.0
     },
     {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "atk_",
+      "value": 16.3
     },
     {
-      "key": "def",
-      "value": 16.0
+      "key": "critRate_",
+      "value": 7.4
+    },
+    {
+      "key": "eleMas",
+      "value": 21.0
     }
   ],
-  "location": "Bennett",
+  "location": "Alyosha",
   "lock": false,
   "id": 146
 }

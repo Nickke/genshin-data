@@ -7,22 +7,22 @@
   "substats": [
     {
       "key": "def_",
-      "value": 5.1
+      "value": 6.6
+    },
+    {
+      "key": "eleMas",
+      "value": 21.0
     },
     {
       "key": "critRate_",
-      "value": 3.5
+      "value": 3.1
     },
     {
-      "key": "def",
-      "value": 23.0
-    },
-    {
-      "key": "atk",
-      "value": 16.0
+      "key": "hp_",
+      "value": 4.7
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 1036
 }

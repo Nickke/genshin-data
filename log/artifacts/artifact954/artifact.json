@@ -1,28 +1,28 @@
 {
-  "setKey": "NoblesseOblige",
-  "slotKey": "goblet",
+  "setKey": "BloodstainedChivalry",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "def_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
+      "key": "def",
+      "value": 23.0
+    },
+    {
+      "key": "atk_",
       "value": 5.8
     },
     {
-      "key": "def",
-      "value": 21.0
+      "key": "atk",
+      "value": 14.0
     },
     {
       "key": "critDMG_",
-      "value": 6.2
-    },
-    {
-      "key": "atk",
-      "value": 18.0
+      "value": 7.0
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 954
 }

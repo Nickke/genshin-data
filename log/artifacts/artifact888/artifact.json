@@ -1,28 +1,28 @@
 {
-  "setKey": "HeartOfDepth",
-  "slotKey": "sands",
+  "setKey": "ShimenawasReminiscence",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "eleMas",
+  "mainStatKey": "dendro_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "def",
+      "key": "atk",
       "value": 16.0
     },
     {
       "key": "hp",
-      "value": 269.0
+      "value": 209.0
     },
     {
-      "key": "enerRech_",
-      "value": 5.8
+      "key": "def",
+      "value": 19.0
     },
     {
-      "key": "critRate_",
-      "value": 3.1
+      "key": "atk_",
+      "value": 4.1
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 888
 }

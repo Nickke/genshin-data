@@ -1,13 +1,13 @@
 {
-  "setKey": "Berserker",
-  "slotKey": "goblet",
+  "setKey": "AubadeOfMorningstarAndMoon",
+  "slotKey": "circlet",
   "rarity": 4,
-  "mainStatKey": "cryo_dmg_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 17.0
+      "key": "",
+      "value": 137.0
     }
   ],
   "location": "",

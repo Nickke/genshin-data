@@ -1,8 +1,8 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "circlet",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
@@ -10,16 +10,16 @@
       "value": 14.0
     },
     {
-      "key": "def",
-      "value": 19.0
-    },
-    {
       "key": "eleMas",
-      "value": 23.0
+      "value": 21.0
     },
     {
-      "key": "hp",
-      "value": 269.0
+      "key": "hp_",
+      "value": 5.8
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.2
     }
   ],
   "location": "",

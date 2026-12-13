@@ -1,25 +1,25 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "sands",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
       "key": "hp",
-      "value": 209.0
-    },
-    {
-      "key": "atk",
-      "value": 14.0
+      "value": 299.0
     },
     {
       "key": "critRate_",
-      "value": 2.7
+      "value": 3.1
+    },
+    {
+      "key": "def",
+      "value": 16.0
     },
     {
       "key": "eleMas",
-      "value": 21.0
+      "value": 16.0
     }
   ],
   "location": "",

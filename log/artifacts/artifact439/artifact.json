@@ -1,28 +1,28 @@
 {
-  "setKey": "LongNightsOath",
+  "setKey": "NightOfTheSkysUnveiling",
   "slotKey": "plume",
   "rarity": 5,
   "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "def",
-      "value": 19.0
+      "key": "atk_",
+      "value": 5.3
     },
     {
-      "key": "hp_",
-      "value": 4.7
+      "key": "def_",
+      "value": 6.6
     },
     {
       "key": "critRate_",
       "value": 3.9
     },
     {
-      "key": "hp",
-      "value": 209.0
+      "key": "eleMas",
+      "value": 23.0
     }
   ],
-  "location": "",
+  "location": "Zibai",
   "lock": false,
   "id": 439
 }

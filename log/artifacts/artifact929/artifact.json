@@ -1,25 +1,25 @@
 {
-  "setKey": "BloodstainedChivalry",
-  "slotKey": "sands",
+  "setKey": "HeartOfDepth",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "dendro_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "critRate_",
-      "value": 3.9
+      "key": "atk",
+      "value": 18.0
     },
     {
-      "key": "def",
-      "value": 16.0
+      "key": "hp_",
+      "value": 5.8
+    },
+    {
+      "key": "hp",
+      "value": 239.0
     },
     {
       "key": "eleMas",
-      "value": 21.0
-    },
-    {
-      "key": "atk",
-      "value": 18.0
+      "value": 16.0
     }
   ],
   "location": "",

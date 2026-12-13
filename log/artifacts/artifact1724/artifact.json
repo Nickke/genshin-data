@@ -2,27 +2,27 @@
   "setKey": "GladiatorsFinale",
   "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "def_",
+  "mainStatKey": "physical_dmg_",
   "level": 0,
   "substats": [
+    {
+      "key": "atk_",
+      "value": 5.8
+    },
     {
       "key": "def",
       "value": 16.0
     },
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "hp",
+      "value": 239.0
     },
     {
-      "key": "atk",
-      "value": 19.0
-    },
-    {
-      "key": "critDMG_",
-      "value": 7.0
+      "key": "hp_",
+      "value": 5.8
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 1724
 }

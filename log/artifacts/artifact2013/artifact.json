@@ -1,16 +1,16 @@
 {
-  "setKey": "Scholar",
+  "setKey": "Berserker",
   "slotKey": "sands",
   "rarity": 3,
-  "mainStatKey": "def_",
+  "mainStatKey": "enerRech_",
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 143.0
+      "key": "hp_",
+      "value": 3.2
     }
   ],
-  "location": "",
+  "location": "Gorou",
   "lock": false,
   "id": 2013
 }

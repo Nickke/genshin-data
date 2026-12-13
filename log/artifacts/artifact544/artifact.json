@@ -1,25 +1,25 @@
 {
-  "setKey": "ScrollOfTheHeroOfCinderCity",
-  "slotKey": "sands",
+  "setKey": "ObsidianCodex",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 19.0
-    },
-    {
-      "key": "atk_",
-      "value": 4.7
+      "key": "hp",
+      "value": 239.0
     },
     {
       "key": "def",
-      "value": 21.0
+      "value": 19.0
     },
     {
       "key": "def_",
-      "value": 7.3
+      "value": 5.8
+    },
+    {
+      "key": "eleMas",
+      "value": 21.0
     }
   ],
   "location": "",

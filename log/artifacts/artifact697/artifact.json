@@ -1,28 +1,28 @@
 {
-  "setKey": "OceanHuedClam",
-  "slotKey": "flower",
+  "setKey": "GildedDreams",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "def",
+      "value": 16.0
     },
     {
       "key": "atk",
-      "value": 19.0
+      "value": 16.0
     },
     {
-      "key": "hp_",
-      "value": 5.3
+      "key": "critRate_",
+      "value": 3.9
     },
     {
-      "key": "atk_",
-      "value": 4.1
+      "key": "enerRech_",
+      "value": 6.5
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 697
 }

@@ -1,17 +1,25 @@
 {
-  "setKey": "Gambler",
-  "slotKey": "circlet",
-  "rarity": 4,
-  "mainStatKey": "atk_",
+  "setKey": "BlizzardStrayer",
+  "slotKey": "sands",
+  "rarity": 5,
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 137.0
+      "key": "atk",
+      "value": 14.0
     },
     {
-      "key": "hp",
-      "value": 191.0
+      "key": "atk_",
+      "value": 5.8
+    },
+    {
+      "key": "eleMas",
+      "value": 16.0
+    },
+    {
+      "key": "hp_",
+      "value": 5.3
     }
   ],
   "location": "",

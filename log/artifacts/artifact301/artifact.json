@@ -1,13 +1,13 @@
 {
-  "setKey": "ADayCarvedFromRisingWinds",
-  "slotKey": "flower",
+  "setKey": "DisenchantmentInDeepShadow",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "eleMas",
   "level": 0,
   "substats": [
     {
-      "key": "atk",
-      "value": 16.0
+      "key": "atk_",
+      "value": 5.8
     },
     {
       "key": "def_",
@@ -15,11 +15,11 @@
     },
     {
       "key": "def",
-      "value": 19.0
+      "value": 21.0
     },
     {
-      "key": "atk_",
-      "value": 4.1
+      "key": "hp",
+      "value": 239.0
     }
   ],
   "location": "",

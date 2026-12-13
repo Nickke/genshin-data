@@ -1,28 +1,28 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "goblet",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "eleMas",
+  "mainStatKey": "atk",
   "level": 20,
   "substats": [
     {
-      "key": "def_",
-      "value": 19.7
+      "key": "def",
+      "value": 69.0
     },
     {
       "key": "enerRech_",
-      "value": 11.7
+      "value": 12.3
     },
     {
-      "key": "def",
-      "value": 19.0
+      "key": "eleMas",
+      "value": 58.0
     },
     {
-      "key": "hp",
-      "value": 478.0
+      "key": "critRate_",
+      "value": 3.1
     }
   ],
-  "location": "Lauma",
+  "location": "",
   "lock": false,
   "id": 151
 }

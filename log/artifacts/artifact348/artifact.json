@@ -1,25 +1,25 @@
 {
-  "setKey": "AubadeOfMorningstarAndMoon",
+  "setKey": "ADayCarvedFromRisingWinds",
   "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hydro_dmg_",
+  "mainStatKey": "electro_dmg_",
   "level": 0,
   "substats": [
-    {
-      "key": "hp",
-      "value": 239.0
-    },
-    {
-      "key": "eleMas",
-      "value": 21.0
-    },
     {
       "key": "critDMG_",
       "value": 5.4
     },
     {
-      "key": "hp_",
-      "value": 4.7
+      "key": "critRate_",
+      "value": 2.7
+    },
+    {
+      "key": "hp",
+      "value": 269.0
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.2
     }
   ],
   "location": "",

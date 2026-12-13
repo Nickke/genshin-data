@@ -1,28 +1,28 @@
 {
-  "setKey": "GoldenTroupe",
-  "slotKey": "plume",
+  "setKey": "ScrollOfTheHeroOfCinderCity",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "geo_dmg_",
   "level": 0,
   "substats": [
     {
       "key": "hp_",
-      "value": 5.3
+      "value": 4.7
     },
     {
-      "key": "def",
-      "value": 23.0
+      "key": "atk_",
+      "value": 5.8
     },
     {
-      "key": "hp",
-      "value": 209.0
+      "key": "critRate_",
+      "value": 2.7
     },
     {
-      "key": "enerRech_",
-      "value": 5.2
+      "key": "atk",
+      "value": 14.0
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 583
 }

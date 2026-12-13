@@ -1,13 +1,17 @@
 {
-  "setKey": "Berserker",
-  "slotKey": "circlet",
+  "setKey": "GladiatorsFinale",
+  "slotKey": "flower",
   "rarity": 4,
-  "mainStatKey": "atk_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
       "key": "",
-      "value": 1.0
+      "value": 3970.0
+    },
+    {
+      "key": "critRate_",
+      "value": 2.8
     }
   ],
   "location": "",

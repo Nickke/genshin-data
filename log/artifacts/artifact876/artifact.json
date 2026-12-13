@@ -1,28 +1,28 @@
 {
-  "setKey": "HeartOfDepth",
-  "slotKey": "plume",
+  "setKey": "ShimenawasReminiscence",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hydro_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 4.5
+      "key": "hp_",
+      "value": 5.3
     },
     {
-      "key": "def_",
-      "value": 5.8
+      "key": "atk_",
+      "value": 4.7
     },
     {
-      "key": "def",
-      "value": 19.0
+      "key": "critDMG_",
+      "value": 5.4
     },
     {
-      "key": "critRate_",
-      "value": 3.5
+      "key": "atk",
+      "value": 16.0
     }
   ],
-  "location": "",
-  "lock": false,
+  "location": "Mualani",
+  "lock": true,
   "id": 876
 }

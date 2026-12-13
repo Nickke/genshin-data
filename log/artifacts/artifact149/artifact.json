@@ -1,28 +1,28 @@
 {
-  "setKey": "WanderersTroupe",
-  "slotKey": "sands",
+  "setKey": "NoblesseOblige",
+  "slotKey": "goblet",
   "rarity": 5,
   "mainStatKey": "atk_",
   "level": 20,
   "substats": [
     {
-      "key": "hp_",
-      "value": 8.2
+      "key": "def_",
+      "value": 17.5
+    },
+    {
+      "key": "def",
+      "value": 19.0
+    },
+    {
+      "key": "enerRech_",
+      "value": 17.5
     },
     {
       "key": "hp",
-      "value": 239.0
-    },
-    {
-      "key": "atk",
-      "value": 70.0
-    },
-    {
-      "key": "critRate_",
-      "value": 3.1
+      "value": 299.0
     }
   ],
-  "location": "KamisatoAyaka",
-  "lock": true,
+  "location": "Alyosha",
+  "lock": false,
   "id": 149
 }

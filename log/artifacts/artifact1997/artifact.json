@@ -1,13 +1,17 @@
 {
-  "setKey": "TravelingDoctor",
-  "slotKey": "goblet",
-  "rarity": 3,
-  "mainStatKey": "electro_dmg_",
+  "setKey": "GladiatorsFinale",
+  "slotKey": "circlet",
+  "rarity": 4,
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 115.0
+      "key": "",
+      "value": 19.0
+    },
+    {
+      "key": "atk",
+      "value": 11.0
     }
   ],
   "location": "",

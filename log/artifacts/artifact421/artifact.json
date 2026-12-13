@@ -1,25 +1,25 @@
 {
-  "setKey": "NightOfTheSkysUnveiling",
-  "slotKey": "sands",
+  "setKey": "SilkenMoonsSerenade",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
       "key": "enerRech_",
-      "value": 4.5
-    },
-    {
-      "key": "critDMG_",
-      "value": 7.8
-    },
-    {
-      "key": "def_",
-      "value": 7.3
+      "value": 6.5
     },
     {
       "key": "def",
-      "value": 23.0
+      "value": 19.0
+    },
+    {
+      "key": "eleMas",
+      "value": 16.0
+    },
+    {
+      "key": "atk_",
+      "value": 5.3
     }
   ],
   "location": "",

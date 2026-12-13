@@ -1,16 +1,28 @@
 {
-  "setKey": "NoblesseOblige",
-  "slotKey": "flower",
-  "rarity": 4,
-  "mainStatKey": "hp",
+  "setKey": "MaidenBeloved",
+  "slotKey": "sands",
+  "rarity": 5,
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 970.0
+      "key": "critDMG_",
+      "value": 5.4
+    },
+    {
+      "key": "hp",
+      "value": 269.0
+    },
+    {
+      "key": "def",
+      "value": 23.0
+    },
+    {
+      "key": "eleMas",
+      "value": 23.0
     }
   ],
-  "location": "Alyosha",
+  "location": "",
   "lock": false,
   "id": 1918
 }

@@ -1,13 +1,25 @@
 {
-  "setKey": "NoblesseOblige",
-  "slotKey": "flower",
-  "rarity": 4,
-  "mainStatKey": "hp",
+  "setKey": "MaidenBeloved",
+  "slotKey": "sands",
+  "rarity": 5,
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 137.0
+      "key": "def",
+      "value": 23.0
+    },
+    {
+      "key": "eleMas",
+      "value": 19.0
+    },
+    {
+      "key": "hp",
+      "value": 209.0
+    },
+    {
+      "key": "atk",
+      "value": 16.0
     }
   ],
   "location": "",

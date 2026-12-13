@@ -1,25 +1,25 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "circlet",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "critDMG_",
+  "mainStatKey": "physical_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 16.0
-    },
-    {
       "key": "hp_",
-      "value": 4.7
+      "value": 5.3
     },
     {
-      "key": "def",
-      "value": 23.0
+      "key": "hp",
+      "value": 239.0
     },
     {
-      "key": "def_",
-      "value": 5.8
+      "key": "critRate_",
+      "value": 3.9
+    },
+    {
+      "key": "enerRech_",
+      "value": 6.5
     }
   ],
   "location": "",

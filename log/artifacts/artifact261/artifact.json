@@ -1,17 +1,13 @@
 {
-  "setKey": "DisenchantmentInDeepShadow",
-  "slotKey": "plume",
+  "setKey": "ScarletProof",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
       "key": "hp",
-      "value": 299.0
-    },
-    {
-      "key": "def_",
-      "value": 5.8
+      "value": 209.0
     },
     {
       "key": "critRate_",
@@ -19,7 +15,11 @@
     },
     {
       "key": "atk_",
-      "value": 5.3
+      "value": 4.7
+    },
+    {
+      "key": "enerRech_",
+      "value": 6.5
     }
   ],
   "location": "",

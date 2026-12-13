@@ -1,25 +1,25 @@
 {
-  "setKey": "ViridescentVenerer",
+  "setKey": "WanderersTroupe",
   "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 16.0
-    },
-    {
-      "key": "atk",
-      "value": 19.0
+      "key": "def_",
+      "value": 7.3
     },
     {
       "key": "enerRech_",
       "value": 5.8
     },
     {
+      "key": "def",
+      "value": 19.0
+    },
+    {
       "key": "critDMG_",
-      "value": 7.0
+      "value": 5.4
     }
   ],
   "location": "",

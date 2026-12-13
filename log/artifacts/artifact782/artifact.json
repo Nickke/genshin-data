@@ -1,28 +1,28 @@
 {
   "setKey": "EmblemOfSeveredFate",
-  "slotKey": "circlet",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
+      "key": "hp_",
+      "value": 5.3
+    },
+    {
       "key": "def",
-      "value": 19.0
-    },
-    {
-      "key": "atk_",
-      "value": 5.8
-    },
-    {
-      "key": "hp",
-      "value": 209.0
-    },
-    {
-      "key": "atk",
       "value": 16.0
+    },
+    {
+      "key": "critRate_",
+      "value": 3.9
+    },
+    {
+      "key": "eleMas",
+      "value": 21.0
     }
   ],
-  "location": "Candace",
+  "location": "YunJin",
   "lock": false,
   "id": 782
 }

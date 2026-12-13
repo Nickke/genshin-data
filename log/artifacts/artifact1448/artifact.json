@@ -1,25 +1,25 @@
 {
-  "setKey": "GladiatorsFinale",
-  "slotKey": "flower",
+  "setKey": "ViridescentVenerer",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "def",
-      "value": 16.0
+      "key": "atk",
+      "value": 19.0
     },
     {
-      "key": "critRate_",
-      "value": 2.7
-    },
-    {
-      "key": "hp_",
+      "key": "atk_",
       "value": 5.3
     },
     {
-      "key": "atk",
-      "value": 14.0
+      "key": "enerRech_",
+      "value": 4.5
+    },
+    {
+      "key": "critRate_",
+      "value": 3.9
     }
   ],
   "location": "",

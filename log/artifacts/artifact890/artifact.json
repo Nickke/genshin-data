@@ -1,28 +1,28 @@
 {
-  "setKey": "HeartOfDepth",
-  "slotKey": "sands",
+  "setKey": "ShimenawasReminiscence",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "hydro_dmg_",
   "level": 0,
   "substats": [
     {
+      "key": "atk_",
+      "value": 5.3
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.8
+    },
+    {
       "key": "def_",
-      "value": 7.3
+      "value": 6.6
     },
     {
-      "key": "hp",
-      "value": 209.0
-    },
-    {
-      "key": "critDMG_",
-      "value": 5.4
-    },
-    {
-      "key": "atk",
-      "value": 14.0
+      "key": "critRate_",
+      "value": 2.7
     }
   ],
-  "location": "",
-  "lock": false,
+  "location": "Mona",
+  "lock": true,
   "id": 890
 }

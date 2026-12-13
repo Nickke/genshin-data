@@ -1,28 +1,28 @@
 {
-  "setKey": "ScrollOfTheHeroOfCinderCity",
-  "slotKey": "plume",
+  "setKey": "ObsidianCodex",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "electro_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "def",
-      "value": 19.0
+      "key": "atk",
+      "value": 14.0
     },
     {
-      "key": "hp_",
-      "value": 5.3
+      "key": "hp",
+      "value": 269.0
     },
     {
-      "key": "critDMG_",
-      "value": 6.2
+      "key": "enerRech_",
+      "value": 6.5
     },
     {
-      "key": "def_",
-      "value": 7.3
+      "key": "eleMas",
+      "value": 21.0
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 529
 }

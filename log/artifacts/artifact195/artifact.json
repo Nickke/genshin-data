@@ -1,28 +1,28 @@
 {
-  "setKey": "GladiatorsFinale",
-  "slotKey": "circlet",
-  "rarity": 5,
-  "mainStatKey": "critDMG_",
-  "level": 8,
+  "setKey": "TravelingDoctor",
+  "slotKey": "goblet",
+  "rarity": 3,
+  "mainStatKey": "electro_dmg_",
+  "level": 12,
   "substats": [
     {
-      "key": "atk",
-      "value": 19.0
+      "key": "eleMas",
+      "value": 14.0
     },
     {
-      "key": "hp_",
-      "value": 4.7
+      "key": "hp",
+      "value": 129.0
     },
     {
       "key": "atk_",
-      "value": 8.7
+      "value": 3.5
     },
     {
-      "key": "def_",
-      "value": 5.8
+      "key": "hp_",
+      "value": 2.5
     }
   ],
-  "location": "Arlecchino",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 195
 }

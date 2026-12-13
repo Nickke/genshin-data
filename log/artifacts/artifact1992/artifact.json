@@ -1,17 +1,13 @@
 {
-  "setKey": "Berserker",
+  "setKey": "PrayersForDestiny",
   "slotKey": "circlet",
   "rarity": 4,
   "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 30.7
-    },
-    {
-      "key": "hp",
-      "value": 167.0
+      "key": "hp_",
+      "value": 3.7
     }
   ],
   "location": "",

@@ -1,28 +1,28 @@
 {
-  "setKey": "GoldenTroupe",
+  "setKey": "ScrollOfTheHeroOfCinderCity",
   "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hydro_dmg_",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "hp",
+      "value": 269.0
+    },
+    {
+      "key": "def_",
+      "value": 5.8
     },
     {
       "key": "critDMG_",
       "value": 7.8
     },
     {
-      "key": "def",
-      "value": 21.0
-    },
-    {
       "key": "atk_",
-      "value": 4.1
+      "value": 5.8
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 593
 }

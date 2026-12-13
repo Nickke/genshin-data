@@ -1,8 +1,8 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "sands",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
@@ -10,19 +10,19 @@
       "value": 7.0
     },
     {
-      "key": "enerRech_",
-      "value": 5.2
+      "key": "eleMas",
+      "value": 21.0
     },
     {
-      "key": "critRate_",
-      "value": 3.1
+      "key": "hp",
+      "value": 209.0
     },
     {
       "key": "hp_",
       "value": 4.1
     }
   ],
-  "location": "Arlecchino",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 1596
 }

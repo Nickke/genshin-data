@@ -1,13 +1,13 @@
 {
-  "setKey": "Scholar",
-  "slotKey": "plume",
+  "setKey": "TheExile",
+  "slotKey": "flower",
   "rarity": 3,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 100.0
+      "key": "hp_",
+      "value": 3.2
     }
   ],
   "location": "",

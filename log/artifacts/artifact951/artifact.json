@@ -1,28 +1,28 @@
 {
-  "setKey": "NoblesseOblige",
-  "slotKey": "goblet",
+  "setKey": "BloodstainedChivalry",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "electro_dmg_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 4.1
-    },
-    {
-      "key": "critRate_",
-      "value": 3.1
-    },
-    {
-      "key": "def",
+      "key": "atk",
       "value": 16.0
+    },
+    {
+      "key": "critDMG_",
+      "value": 5.4
+    },
+    {
+      "key": "atk_",
+      "value": 4.7
     },
     {
       "key": "eleMas",
       "value": 16.0
     }
   ],
-  "location": "Dori",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 951
 }

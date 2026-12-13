@@ -1,28 +1,28 @@
 {
-  "setKey": "DesertPavilionChronicle",
-  "slotKey": "sands",
+  "setKey": "GoldenTroupe",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
+      "key": "enerRech_",
+      "value": 5.2
+    },
+    {
+      "key": "atk_",
+      "value": 4.7
+    },
+    {
+      "key": "hp",
+      "value": 209.0
+    },
+    {
       "key": "critDMG_",
-      "value": 6.2
-    },
-    {
-      "key": "critRate_",
-      "value": 3.9
-    },
-    {
-      "key": "eleMas",
-      "value": 23.0
-    },
-    {
-      "key": "def_",
-      "value": 5.8
+      "value": 7.8
     }
   ],
-  "location": "Yanfei",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 635
 }

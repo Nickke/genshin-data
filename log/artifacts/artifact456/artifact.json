@@ -1,25 +1,25 @@
 {
-  "setKey": "ObsidianCodex",
-  "slotKey": "flower",
+  "setKey": "NightOfTheSkysUnveiling",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "def_",
-      "value": 5.8
+      "key": "enerRech_",
+      "value": 4.5
     },
     {
-      "key": "hp_",
-      "value": 4.7
+      "key": "critDMG_",
+      "value": 7.8
+    },
+    {
+      "key": "def_",
+      "value": 7.3
     },
     {
       "key": "def",
-      "value": 16.0
-    },
-    {
-      "key": "enerRech_",
-      "value": 4.5
+      "value": 23.0
     }
   ],
   "location": "",

@@ -1,28 +1,28 @@
 {
-  "setKey": "ShimenawasReminiscence",
-  "slotKey": "plume",
+  "setKey": "EmblemOfSeveredFate",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "hp",
+      "value": 269.0
     },
     {
-      "key": "hp_",
+      "key": "atk",
+      "value": 18.0
+    },
+    {
+      "key": "atk_",
       "value": 4.1
     },
     {
-      "key": "enerRech_",
-      "value": 5.8
-    },
-    {
-      "key": "critRate_",
-      "value": 2.7
+      "key": "def",
+      "value": 19.0
     }
   ],
-  "location": "",
+  "location": "Chevreuse",
   "lock": false,
   "id": 807
 }

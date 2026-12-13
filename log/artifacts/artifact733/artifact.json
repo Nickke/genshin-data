@@ -1,5 +1,5 @@
 {
-  "setKey": "EmblemOfSeveredFate",
+  "setKey": "HuskOfOpulentDreams",
   "slotKey": "plume",
   "rarity": 5,
   "mainStatKey": "atk",
@@ -7,22 +7,22 @@
   "substats": [
     {
       "key": "enerRech_",
-      "value": 5.2
-    },
-    {
-      "key": "def_",
-      "value": 7.3
+      "value": 4.5
     },
     {
       "key": "hp",
       "value": 209.0
     },
     {
-      "key": "eleMas",
-      "value": 23.0
+      "key": "critRate_",
+      "value": 3.1
+    },
+    {
+      "key": "atk_",
+      "value": 5.8
     }
   ],
-  "location": "Mona",
-  "lock": false,
+  "location": "",
+  "lock": true,
   "id": 733
 }

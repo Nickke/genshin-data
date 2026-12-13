@@ -1,28 +1,28 @@
 {
-  "setKey": "ViridescentVenerer",
-  "slotKey": "plume",
+  "setKey": "WanderersTroupe",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "eleMas",
   "level": 20,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 65.0
+      "key": "def_",
+      "value": 19.7
     },
     {
-      "key": "hp",
-      "value": 538.0
+      "key": "enerRech_",
+      "value": 11.7
     },
     {
       "key": "def",
-      "value": 21.0
+      "value": 19.0
     },
     {
-      "key": "critRate_",
-      "value": 7.4
+      "key": "hp",
+      "value": 478.0
     }
   ],
-  "location": "YumemizukiMizuki",
+  "location": "Lauma",
   "lock": false,
   "id": 155
 }

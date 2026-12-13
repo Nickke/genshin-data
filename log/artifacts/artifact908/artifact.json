@@ -1,28 +1,28 @@
 {
   "setKey": "HeartOfDepth",
-  "slotKey": "circlet",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "critRate_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "atk",
-      "value": 14.0
-    },
-    {
-      "key": "enerRech_",
-      "value": 6.5
-    },
-    {
       "key": "def",
-      "value": 23.0
+      "value": 21.0
+    },
+    {
+      "key": "atk",
+      "value": 19.0
     },
     {
       "key": "hp_",
-      "value": 4.1
+      "value": 4.7
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.2
     }
   ],
-  "location": "Rosaria",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 908
 }

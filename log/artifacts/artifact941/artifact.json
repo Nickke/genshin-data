@@ -1,28 +1,28 @@
 {
-  "setKey": "NoblesseOblige",
-  "slotKey": "sands",
+  "setKey": "HeartOfDepth",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "enerRech_",
+  "mainStatKey": "critDMG_",
   "level": 0,
   "substats": [
+    {
+      "key": "hp",
+      "value": 209.0
+    },
     {
       "key": "eleMas",
       "value": 23.0
     },
     {
-      "key": "critDMG_",
-      "value": 7.8
+      "key": "critRate_",
+      "value": 3.1
     },
     {
-      "key": "def",
-      "value": 16.0
-    },
-    {
-      "key": "hp_",
+      "key": "atk_",
       "value": 5.3
     }
   ],
-  "location": "",
-  "lock": false,
+  "location": "Cyno",
+  "lock": true,
   "id": 941
 }

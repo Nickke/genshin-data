@@ -1,25 +1,25 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "goblet",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 4.5
+      "key": "critRate_",
+      "value": 3.5
     },
     {
-      "key": "critDMG_",
-      "value": 5.4
+      "key": "atk_",
+      "value": 4.1
     },
     {
       "key": "hp_",
-      "value": 4.7
+      "value": 5.3
     },
     {
-      "key": "def",
-      "value": 21.0
+      "key": "critDMG_",
+      "value": 7.8
     }
   ],
   "location": "",

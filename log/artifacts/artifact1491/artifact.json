@@ -1,25 +1,25 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "plume",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
       "key": "atk_",
-      "value": 5.8
-    },
-    {
-      "key": "def",
-      "value": 19.0
-    },
-    {
-      "key": "enerRech_",
-      "value": 5.8
+      "value": 4.1
     },
     {
       "key": "critRate_",
-      "value": 3.5
+      "value": 3.9
+    },
+    {
+      "key": "critDMG_",
+      "value": 6.2
+    },
+    {
+      "key": "enerRech_",
+      "value": 4.5
     }
   ],
   "location": "",

@@ -1,28 +1,28 @@
 {
-  "setKey": "SilkenMoonsSerenade",
-  "slotKey": "circlet",
+  "setKey": "AubadeOfMorningstarAndMoon",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "anemo_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "critDMG_",
-      "value": 7.8
-    },
-    {
-      "key": "hp_",
-      "value": 4.1
+      "key": "eleMas",
+      "value": 23.0
     },
     {
       "key": "def_",
-      "value": 5.1
+      "value": 7.3
     },
     {
-      "key": "critRate_",
-      "value": 3.5
+      "key": "atk_",
+      "value": 4.7
+    },
+    {
+      "key": "hp",
+      "value": 209.0
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 380
 }

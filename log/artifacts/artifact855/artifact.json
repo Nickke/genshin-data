@@ -1,28 +1,28 @@
 {
   "setKey": "ShimenawasReminiscence",
-  "slotKey": "goblet",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hydro_dmg_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
+    {
+      "key": "eleMas",
+      "value": 21.0
+    },
     {
       "key": "atk_",
       "value": 5.3
     },
     {
+      "key": "hp_",
+      "value": 5.3
+    },
+    {
       "key": "enerRech_",
-      "value": 5.8
-    },
-    {
-      "key": "def_",
-      "value": 6.6
-    },
-    {
-      "key": "critRate_",
-      "value": 2.7
+      "value": 6.5
     }
   ],
-  "location": "Mona",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 855
 }

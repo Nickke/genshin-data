@@ -1,28 +1,28 @@
 {
-  "setKey": "DeepwoodMemories",
-  "slotKey": "flower",
+  "setKey": "VourukashasGlow",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "atk_",
-      "value": 5.3
+      "key": "hp",
+      "value": 239.0
     },
     {
-      "key": "critRate_",
-      "value": 3.1
+      "key": "eleMas",
+      "value": 16.0
+    },
+    {
+      "key": "hp_",
+      "value": 4.7
     },
     {
       "key": "enerRech_",
-      "value": 5.2
-    },
-    {
-      "key": "critDMG_",
-      "value": 5.4
+      "value": 6.5
     }
   ],
-  "location": "Kaveh",
+  "location": "",
   "lock": false,
   "id": 665
 }

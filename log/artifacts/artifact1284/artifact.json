@@ -1,28 +1,28 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "circlet",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "critDMG_",
+  "mainStatKey": "anemo_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "def",
-      "value": 19.0
+      "key": "critRate_",
+      "value": 3.5
     },
     {
-      "key": "hp_",
-      "value": 5.3
-    },
-    {
-      "key": "def_",
-      "value": 6.6
+      "key": "hp",
+      "value": 239.0
     },
     {
       "key": "atk_",
-      "value": 5.8
+      "value": 4.7
+    },
+    {
+      "key": "def",
+      "value": 23.0
     }
   ],
-  "location": "Amber",
+  "location": "",
   "lock": true,
   "id": 1284
 }

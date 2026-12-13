@@ -1,28 +1,28 @@
 {
   "setKey": "EmblemOfSeveredFate",
-  "slotKey": "circlet",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "heal_",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "def",
-      "value": 23.0
-    },
-    {
-      "key": "hp",
-      "value": 209.0
+      "key": "eleMas",
+      "value": 16.0
     },
     {
       "key": "atk",
       "value": 18.0
     },
     {
-      "key": "eleMas",
+      "key": "enerRech_",
+      "value": 6.5
+    },
+    {
+      "key": "def",
       "value": 23.0
     }
   ],
-  "location": "Yaoyao",
+  "location": "Barbara",
   "lock": false,
   "id": 781
 }

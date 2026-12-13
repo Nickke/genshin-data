@@ -1,16 +1,28 @@
 {
-  "setKey": "WanderersTroupe",
+  "setKey": "MaidenBeloved",
   "slotKey": "circlet",
-  "rarity": 4,
-  "mainStatKey": "atk_",
+  "rarity": 5,
+  "mainStatKey": "critDMG_",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 11.0
+      "key": "def_",
+      "value": 7.3
+    },
+    {
+      "key": "enerRech_",
+      "value": 4.5
+    },
+    {
+      "key": "hp",
+      "value": 269.0
+    },
+    {
+      "key": "atk",
+      "value": 19.0
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 1930
 }

@@ -1,25 +1,25 @@
 {
-  "setKey": "AubadeOfMorningstarAndMoon",
+  "setKey": "ADayCarvedFromRisingWinds",
   "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
       "key": "def",
-      "value": 16.0
+      "value": 19.0
     },
     {
-      "key": "hp",
-      "value": 269.0
-    },
-    {
-      "key": "atk",
-      "value": 14.0
+      "key": "atk_",
+      "value": 4.7
     },
     {
       "key": "eleMas",
       "value": 21.0
+    },
+    {
+      "key": "hp",
+      "value": 209.0
     }
   ],
   "location": "",

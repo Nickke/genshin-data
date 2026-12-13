@@ -1,25 +1,25 @@
 {
-  "setKey": "SilkenMoonsSerenade",
-  "slotKey": "circlet",
+  "setKey": "AubadeOfMorningstarAndMoon",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "heal_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 5.3
+      "key": "def",
+      "value": 21.0
     },
     {
-      "key": "atk",
-      "value": 16.0
-    },
-    {
-      "key": "def_",
-      "value": 6.6
+      "key": "atk_",
+      "value": 4.1
     },
     {
       "key": "enerRech_",
-      "value": 4.5
+      "value": 5.2
+    },
+    {
+      "key": "hp_",
+      "value": 5.3
     }
   ],
   "location": "",

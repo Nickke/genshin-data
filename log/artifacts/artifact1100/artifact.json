@@ -1,21 +1,21 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "plume",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "atk_",
-      "value": 5.3
-    },
-    {
-      "key": "def_",
-      "value": 5.8
-    },
-    {
       "key": "def",
       "value": 16.0
+    },
+    {
+      "key": "eleMas",
+      "value": 21.0
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.8
     },
     {
       "key": "hp_",

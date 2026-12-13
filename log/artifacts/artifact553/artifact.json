@@ -1,28 +1,28 @@
 {
   "setKey": "ScrollOfTheHeroOfCinderCity",
-  "slotKey": "goblet",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "eleMas",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "critDMG_",
-      "value": 5.4
+      "key": "eleMas",
+      "value": 21.0
     },
     {
-      "key": "hp",
-      "value": 269.0
+      "key": "atk",
+      "value": 18.0
     },
     {
       "key": "atk_",
-      "value": 4.1
+      "value": 5.8
     },
     {
       "key": "def_",
-      "value": 5.8
+      "value": 6.6
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 553
 }

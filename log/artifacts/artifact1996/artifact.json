@@ -1,17 +1,13 @@
 {
-  "setKey": "TravelingDoctor",
-  "slotKey": "plume",
-  "rarity": 3,
-  "mainStatKey": "atk",
+  "setKey": "GladiatorsFinale",
+  "slotKey": "goblet",
+  "rarity": 4,
+  "mainStatKey": "anemo_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 129.0
-    },
-    {
-      "key": "def",
-      "value": 10.0
+      "key": "enerRech_",
+      "value": 4.7
     }
   ],
   "location": "",

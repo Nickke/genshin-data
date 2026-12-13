@@ -1,28 +1,28 @@
 {
-  "setKey": "DeepwoodMemories",
+  "setKey": "GildedDreams",
   "slotKey": "flower",
   "rarity": 5,
   "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "def",
-      "value": 23.0
-    },
-    {
-      "key": "enerRech_",
-      "value": 4.5
+      "key": "def_",
+      "value": 7.3
     },
     {
       "key": "atk",
-      "value": 18.0
+      "value": 19.0
     },
     {
-      "key": "atk_",
-      "value": 5.3
+      "key": "hp_",
+      "value": 5.8
+    },
+    {
+      "key": "enerRech_",
+      "value": 6.5
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 673
 }

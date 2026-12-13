@@ -1,24 +1,28 @@
 {
-  "setKey": "EmblemOfSeveredFate",
-  "slotKey": "flower",
+  "setKey": "GladiatorsFinale",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "hydro_dmg_",
   "level": 20,
   "substats": [
     {
+      "key": "def_",
+      "value": 12.4
+    },
+    {
       "key": "critRate_",
-      "value": 6.2
+      "value": 9.3
     },
     {
       "key": "critDMG_",
       "value": 7.8
     },
     {
-      "key": "enerRech_",
-      "value": 10.4
+      "key": "atk_",
+      "value": 10.5
     }
   ],
-  "location": "Xingqiu",
-  "lock": false,
+  "location": "Yelan",
+  "lock": true,
   "id": 172
 }

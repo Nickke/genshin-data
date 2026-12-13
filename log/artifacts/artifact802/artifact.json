@@ -1,28 +1,28 @@
 {
-  "setKey": "ShimenawasReminiscence",
-  "slotKey": "plume",
+  "setKey": "EmblemOfSeveredFate",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "electro_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 209.0
+      "key": "enerRech_",
+      "value": 6.5
     },
     {
-      "key": "def",
+      "key": "eleMas",
       "value": 16.0
     },
     {
-      "key": "atk_",
-      "value": 4.1
+      "key": "atk",
+      "value": 16.0
     },
     {
-      "key": "critRate_",
-      "value": 3.5
+      "key": "critDMG_",
+      "value": 5.4
     }
   ],
-  "location": "",
+  "location": "Lisa",
   "lock": true,
   "id": 802
 }

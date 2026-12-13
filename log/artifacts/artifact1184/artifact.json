@@ -1,25 +1,25 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "goblet",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "geo_dmg_",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
       "key": "hp_",
-      "value": 5.3
+      "value": 4.1
     },
     {
-      "key": "atk",
+      "key": "def",
       "value": 16.0
     },
     {
-      "key": "hp",
-      "value": 269.0
+      "key": "enerRech_",
+      "value": 6.5
     },
     {
-      "key": "atk_",
-      "value": 5.3
+      "key": "def_",
+      "value": 7.3
     }
   ],
   "location": "",

@@ -1,28 +1,28 @@
 {
-  "setKey": "WanderersTroupe",
-  "slotKey": "flower",
+  "setKey": "BloodstainedChivalry",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "critDMG_",
   "level": 0,
   "substats": [
+    {
+      "key": "hp",
+      "value": 269.0
+    },
     {
       "key": "critRate_",
       "value": 3.9
     },
     {
-      "key": "hp_",
-      "value": 4.1
-    },
-    {
       "key": "atk",
-      "value": 19.0
+      "value": 14.0
     },
     {
       "key": "eleMas",
-      "value": 23.0
+      "value": 21.0
     }
   ],
-  "location": "Tighnari",
+  "location": "",
   "lock": true,
   "id": 978
 }

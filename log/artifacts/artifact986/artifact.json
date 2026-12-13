@@ -1,17 +1,17 @@
 {
-  "setKey": "WanderersTroupe",
-  "slotKey": "flower",
+  "setKey": "NoblesseOblige",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
       "key": "hp_",
-      "value": 4.1
+      "value": 5.3
     },
     {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "atk_",
+      "value": 4.1
     },
     {
       "key": "def_",
@@ -19,10 +19,10 @@
     },
     {
       "key": "eleMas",
-      "value": 16.0
+      "value": 23.0
     }
   ],
-  "location": "",
+  "location": "Chevreuse",
   "lock": true,
   "id": 986
 }

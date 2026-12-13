@@ -1,5 +1,5 @@
 {
-  "setKey": "WanderersTroupe",
+  "setKey": "NoblesseOblige",
   "slotKey": "flower",
   "rarity": 5,
   "mainStatKey": "hp",
@@ -10,19 +10,19 @@
       "value": 6.2
     },
     {
-      "key": "def",
-      "value": 16.0
-    },
-    {
-      "key": "atk_",
-      "value": 5.8
-    },
-    {
       "key": "critRate_",
-      "value": 3.9
+      "value": 3.5
+    },
+    {
+      "key": "hp_",
+      "value": 5.3
+    },
+    {
+      "key": "enerRech_",
+      "value": 6.5
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 980
 }

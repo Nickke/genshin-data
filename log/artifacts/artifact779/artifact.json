@@ -1,28 +1,28 @@
 {
   "setKey": "EmblemOfSeveredFate",
-  "slotKey": "circlet",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "def",
-      "value": 16.0
-    },
-    {
-      "key": "enerRech_",
-      "value": 5.8
-    },
-    {
-      "key": "atk_",
-      "value": 4.7
-    },
-    {
       "key": "critRate_",
       "value": 2.7
+    },
+    {
+      "key": "atk",
+      "value": 19.0
+    },
+    {
+      "key": "def",
+      "value": 23.0
+    },
+    {
+      "key": "def_",
+      "value": 5.1
     }
   ],
-  "location": "",
-  "lock": true,
+  "location": "KujouSara",
+  "lock": false,
   "id": 779
 }

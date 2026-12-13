@@ -1,25 +1,25 @@
 {
-  "setKey": "DisenchantmentInDeepShadow",
-  "slotKey": "flower",
+  "setKey": "ScarletProof",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
+      "key": "hp",
+      "value": 299.0
+    },
+    {
       "key": "enerRech_",
-      "value": 6.5
+      "value": 5.8
     },
     {
       "key": "def",
-      "value": 16.0
+      "value": 21.0
     },
     {
-      "key": "hp_",
-      "value": 5.3
-    },
-    {
-      "key": "atk",
-      "value": 18.0
+      "key": "critDMG_",
+      "value": 7.0
     }
   ],
   "location": "",

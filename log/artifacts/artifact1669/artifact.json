@@ -1,28 +1,28 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "goblet",
+  "slotKey": "sands",
   "rarity": 5,
   "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "def_",
-      "value": 7.3
+      "key": "critDMG_",
+      "value": 7.0
     },
     {
       "key": "enerRech_",
-      "value": 5.8
-    },
-    {
-      "key": "eleMas",
-      "value": 21.0
+      "value": 5.2
     },
     {
       "key": "critRate_",
       "value": 3.1
+    },
+    {
+      "key": "hp_",
+      "value": 4.1
     }
   ],
-  "location": "",
+  "location": "Arlecchino",
   "lock": true,
   "id": 1669
 }

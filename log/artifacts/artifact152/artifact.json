@@ -1,28 +1,28 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "circlet",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "critDMG_",
+  "mainStatKey": "eleMas",
   "level": 20,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 10.4
-    },
-    {
-      "key": "hp",
-      "value": 807.0
-    },
-    {
       "key": "critRate_",
-      "value": 3.9
+      "value": 18.3
     },
     {
-      "key": "def",
-      "value": 60.0
+      "key": "hp_",
+      "value": 11.7
+    },
+    {
+      "key": "atk",
+      "value": 14.0
+    },
+    {
+      "key": "critDMG_",
+      "value": 7.0
     }
   ],
-  "location": "Wriothesley",
-  "lock": false,
+  "location": "Nefer",
+  "lock": true,
   "id": 152
 }

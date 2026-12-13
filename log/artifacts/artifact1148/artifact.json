@@ -1,28 +1,28 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "sands",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "critRate_",
-      "value": 3.9
+      "key": "def_",
+      "value": 7.3
     },
     {
-      "key": "eleMas",
+      "key": "critRate_",
+      "value": 3.5
+    },
+    {
+      "key": "def",
       "value": 16.0
     },
     {
-      "key": "atk_",
-      "value": 4.1
-    },
-    {
       "key": "critDMG_",
-      "value": 6.2
+      "value": 7.0
     }
   ],
-  "location": "Mualani",
+  "location": "",
   "lock": true,
   "id": 1148
 }

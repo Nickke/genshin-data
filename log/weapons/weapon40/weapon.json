@@ -1,9 +1,9 @@
 {
-  "key": "FavoniusWarbow",
-  "level": 50,
-  "ascension": 2,
-  "refinement": 3,
-  "location": "Amber",
+  "key": "FavoniusLance",
+  "level": 60,
+  "ascension": 3,
+  "refinement": 5,
+  "location": "Arlecchino",
   "lock": false,
   "id": 40
 }

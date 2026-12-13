@@ -1,28 +1,28 @@
 {
-  "setKey": "MarechausseeHunter",
-  "slotKey": "flower",
+  "setKey": "UnfinishedReverie",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "critRate_",
-      "value": 3.5
-    },
-    {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "def",
+      "value": 16.0
     },
     {
       "key": "enerRech_",
-      "value": 6.5
+      "value": 5.2
     },
     {
       "key": "atk_",
-      "value": 4.7
+      "value": 5.8
+    },
+    {
+      "key": "critDMG_",
+      "value": 6.2
     }
   ],
-  "location": "",
+  "location": "Qiqi",
   "lock": false,
   "id": 607
 }

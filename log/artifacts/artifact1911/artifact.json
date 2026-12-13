@@ -1,13 +1,25 @@
 {
-  "setKey": "BloodstainedChivalry",
-  "slotKey": "plume",
-  "rarity": 4,
-  "mainStatKey": "atk",
+  "setKey": "MaidenBeloved",
+  "slotKey": "sands",
+  "rarity": 5,
+  "mainStatKey": "enerRech_",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 4170.0
+      "key": "atk_",
+      "value": 4.7
+    },
+    {
+      "key": "def",
+      "value": 19.0
+    },
+    {
+      "key": "hp_",
+      "value": 4.1
+    },
+    {
+      "key": "def_",
+      "value": 6.6
     }
   ],
   "location": "",

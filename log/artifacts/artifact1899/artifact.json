@@ -1,28 +1,28 @@
 {
-  "setKey": "BlizzardStrayer",
-  "slotKey": "goblet",
+  "setKey": "MaidenBeloved",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "cryo_dmg_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 4.5
+      "key": "hp",
+      "value": 239.0
+    },
+    {
+      "key": "critRate_",
+      "value": 2.7
     },
     {
       "key": "hp_",
-      "value": 5.8
-    },
-    {
-      "key": "critDMG_",
-      "value": 7.0
+      "value": 4.1
     },
     {
       "key": "def",
-      "value": 19.0
+      "value": 21.0
     }
   ],
-  "location": "Kaeya",
+  "location": "",
   "lock": true,
   "id": 1899
 }

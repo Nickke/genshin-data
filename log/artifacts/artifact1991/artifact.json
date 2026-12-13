@@ -1,16 +1,16 @@
 {
-  "setKey": "Berserker",
+  "setKey": "ScrollOfTheHeroOfCinderCity",
   "slotKey": "circlet",
   "rarity": 4,
   "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 17.0
+      "key": "",
+      "value": 137.0
     }
   ],
-  "location": "",
+  "location": "Kachina",
   "lock": false,
   "id": 1991
 }

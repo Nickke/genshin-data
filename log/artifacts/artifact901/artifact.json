@@ -1,28 +1,28 @@
 {
-  "setKey": "HeartOfDepth",
-  "slotKey": "goblet",
+  "setKey": "ShimenawasReminiscence",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "critRate_",
   "level": 0,
   "substats": [
     {
+      "key": "atk_",
+      "value": 5.8
+    },
+    {
+      "key": "hp_",
+      "value": 4.1
+    },
+    {
       "key": "atk",
-      "value": 16.0
+      "value": 14.0
     },
     {
       "key": "critDMG_",
-      "value": 5.4
-    },
-    {
-      "key": "eleMas",
-      "value": 19.0
-    },
-    {
-      "key": "def_",
-      "value": 6.6
+      "value": 7.8
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 901
 }

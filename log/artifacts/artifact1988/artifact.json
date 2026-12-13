@@ -1,13 +1,13 @@
 {
-  "setKey": "Berserker",
-  "slotKey": "goblet",
+  "setKey": "AubadeOfMorningstarAndMoon",
+  "slotKey": "plume",
   "rarity": 4,
-  "mainStatKey": "atk_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
       "key": "",
-      "value": 97.0
+      "value": 9970.0
     }
   ],
   "location": "",

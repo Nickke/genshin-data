@@ -1,28 +1,28 @@
 {
   "setKey": "WanderersTroupe",
-  "slotKey": "goblet",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "eleMas",
   "level": 0,
   "substats": [
     {
-      "key": "def",
-      "value": 23.0
+      "key": "enerRech_",
+      "value": 5.2
     },
     {
       "key": "hp",
-      "value": 239.0
+      "value": 209.0
+    },
+    {
+      "key": "def",
+      "value": 21.0
     },
     {
       "key": "critRate_",
-      "value": 3.1
-    },
-    {
-      "key": "enerRech_",
-      "value": 4.5
+      "value": 3.9
     }
   ],
-  "location": "Mika",
+  "location": "",
   "lock": true,
   "id": 1199
 }

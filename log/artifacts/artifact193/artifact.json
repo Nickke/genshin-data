@@ -1,17 +1,13 @@
 {
-  "setKey": "EmblemOfSeveredFate",
+  "setKey": "NoblesseOblige",
   "slotKey": "circlet",
-  "rarity": 5,
+  "rarity": 4,
   "mainStatKey": "hp_",
-  "level": 8,
+  "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 19.0
-    },
-    {
-      "key": "atk",
-      "value": 16.0
+      "key": "",
+      "value": 4170.0
     },
     {
       "key": "enerRech_",
@@ -19,7 +15,7 @@
     },
     {
       "key": "def",
-      "value": 42.0
+      "value": 13.0
     }
   ],
   "location": "",

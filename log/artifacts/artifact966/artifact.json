@@ -1,28 +1,28 @@
 {
-  "setKey": "CrimsonWitchOfFlames",
-  "slotKey": "circlet",
+  "setKey": "BloodstainedChivalry",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
+      "key": "def",
       "value": 19.0
-    },
-    {
-      "key": "hp",
-      "value": 299.0
-    },
-    {
-      "key": "def_",
-      "value": 5.1
     },
     {
       "key": "atk",
-      "value": 19.0
+      "value": 14.0
+    },
+    {
+      "key": "atk_",
+      "value": 5.8
+    },
+    {
+      "key": "critDMG_",
+      "value": 7.8
     }
   ],
-  "location": "Gaming",
+  "location": "",
   "lock": false,
   "id": 966
 }

@@ -1,28 +1,28 @@
 {
   "setKey": "HeartOfDepth",
-  "slotKey": "circlet",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "critRate_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 4.5
-    },
-    {
       "key": "hp_",
-      "value": 4.7
+      "value": 5.3
     },
     {
-      "key": "eleMas",
-      "value": 23.0
+      "key": "critDMG_",
+      "value": 5.4
     },
     {
       "key": "atk",
-      "value": 14.0
+      "value": 19.0
+    },
+    {
+      "key": "enerRech_",
+      "value": 4.5
     }
   ],
-  "location": "Lisa",
+  "location": "",
   "lock": true,
   "id": 907
 }

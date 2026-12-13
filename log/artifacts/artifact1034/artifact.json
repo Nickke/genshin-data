@@ -7,22 +7,22 @@
   "substats": [
     {
       "key": "def",
-      "value": 21.0
+      "value": 23.0
     },
     {
-      "key": "enerRech_",
-      "value": 4.5
-    },
-    {
-      "key": "critDMG_",
-      "value": 7.0
+      "key": "atk_",
+      "value": 5.8
     },
     {
       "key": "hp_",
-      "value": 5.8
+      "value": 4.1
+    },
+    {
+      "key": "eleMas",
+      "value": 16.0
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 1034
 }

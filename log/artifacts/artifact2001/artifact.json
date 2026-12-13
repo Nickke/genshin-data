@@ -1,17 +1,13 @@
 {
-  "setKey": "Scholar",
-  "slotKey": "plume",
+  "setKey": "LuckyDog",
+  "slotKey": "flower",
   "rarity": 3,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "def",
-      "value": 9.0
-    },
-    {
-      "key": "critRate_",
-      "value": 1.9
+      "key": "hp_",
+      "value": 3.2
     }
   ],
   "location": "",

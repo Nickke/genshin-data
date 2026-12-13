@@ -1,28 +1,28 @@
 {
   "setKey": "EmblemOfSeveredFate",
-  "slotKey": "sands",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 209.0
+      "key": "critRate_",
+      "value": 3.5
     },
     {
-      "key": "def",
-      "value": 16.0
-    },
-    {
-      "key": "atk_",
-      "value": 4.7
+      "key": "def_",
+      "value": 6.6
     },
     {
       "key": "atk",
-      "value": 16.0
+      "value": 18.0
+    },
+    {
+      "key": "hp_",
+      "value": 4.7
     }
   ],
-  "location": "Yaoyao",
+  "location": "Faruzan",
   "lock": false,
   "id": 745
 }

@@ -1,25 +1,25 @@
 {
   "setKey": "ScarletProof",
-  "slotKey": "circlet",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
       "key": "def",
-      "value": 23.0
-    },
-    {
-      "key": "atk",
-      "value": 19.0
-    },
-    {
-      "key": "hp",
-      "value": 209.0
+      "value": 21.0
     },
     {
       "key": "hp_",
-      "value": 5.3
+      "value": 4.1
+    },
+    {
+      "key": "atk_",
+      "value": 4.7
+    },
+    {
+      "key": "atk",
+      "value": 14.0
     }
   ],
   "location": "",

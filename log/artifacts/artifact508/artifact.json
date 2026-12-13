@@ -1,8 +1,8 @@
 {
   "setKey": "ObsidianCodex",
-  "slotKey": "circlet",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
@@ -10,16 +10,16 @@
       "value": 19.0
     },
     {
-      "key": "hp_",
+      "key": "atk_",
+      "value": 4.7
+    },
+    {
+      "key": "def_",
       "value": 5.8
     },
     {
       "key": "enerRech_",
       "value": 5.8
-    },
-    {
-      "key": "critDMG_",
-      "value": 5.4
     }
   ],
   "location": "",

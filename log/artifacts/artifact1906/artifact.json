@@ -1,13 +1,25 @@
 {
-  "setKey": "HeartOfTheFurnace",
-  "slotKey": "goblet",
-  "rarity": 4,
-  "mainStatKey": "def_",
+  "setKey": "MaidenBeloved",
+  "slotKey": "plume",
+  "rarity": 5,
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 14470.0
+      "key": "def",
+      "value": 21.0
+    },
+    {
+      "key": "hp_",
+      "value": 5.8
+    },
+    {
+      "key": "def_",
+      "value": 5.8
+    },
+    {
+      "key": "hp",
+      "value": 239.0
     }
   ],
   "location": "",

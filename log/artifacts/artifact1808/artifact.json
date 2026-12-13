@@ -1,28 +1,28 @@
 {
-  "setKey": "MaidenBeloved",
-  "slotKey": "flower",
+  "setKey": "GladiatorsFinale",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "def_",
-      "value": 7.3
+      "key": "critDMG_",
+      "value": 5.4
     },
     {
-      "key": "atk_",
-      "value": 5.8
-    },
-    {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "eleMas",
+      "value": 16.0
     },
     {
       "key": "critRate_",
-      "value": 3.5
+      "value": 3.9
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.8
     }
   ],
-  "location": "",
+  "location": "Gorou",
   "lock": true,
   "id": 1808
 }

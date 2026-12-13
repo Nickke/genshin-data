@@ -2,27 +2,27 @@
   "setKey": "GladiatorsFinale",
   "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "eleMas",
+  "mainStatKey": "cryo_dmg_",
   "level": 20,
   "substats": [
     {
-      "key": "hp",
-      "value": 239.0
-    },
-    {
-      "key": "def",
-      "value": 16.0
-    },
-    {
-      "key": "hp_",
-      "value": 11.7
+      "key": "critRate_",
+      "value": 3.5
     },
     {
       "key": "atk",
-      "value": 86.0
+      "value": 31.0
+    },
+    {
+      "key": "atk_",
+      "value": 15.2
+    },
+    {
+      "key": "hp_",
+      "value": 9.9
     }
   ],
-  "location": "Nefer",
-  "lock": true,
+  "location": "Skirk",
+  "lock": false,
   "id": 168
 }

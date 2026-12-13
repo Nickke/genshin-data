@@ -1,8 +1,8 @@
 {
-  "setKey": "ObsidianCodex",
-  "slotKey": "plume",
+  "setKey": "NightOfTheSkysUnveiling",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
@@ -10,16 +10,16 @@
       "value": 16.0
     },
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "hp_",
+      "value": 5.3
     },
     {
-      "key": "hp",
-      "value": 209.0
+      "key": "atk_",
+      "value": 4.7
     },
     {
-      "key": "enerRech_",
-      "value": 4.5
+      "key": "critDMG_",
+      "value": 7.0
     }
   ],
   "location": "",

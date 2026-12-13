@@ -1,28 +1,28 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "goblet",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "cryo_dmg_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
+    {
+      "key": "hp",
+      "value": 209.0
+    },
     {
       "key": "enerRech_",
       "value": 4.5
     },
     {
-      "key": "hp_",
-      "value": 4.7
-    },
-    {
       "key": "def_",
-      "value": 7.3
+      "value": 5.1
     },
     {
-      "key": "atk_",
-      "value": 4.7
+      "key": "critDMG_",
+      "value": 6.2
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 1643
 }

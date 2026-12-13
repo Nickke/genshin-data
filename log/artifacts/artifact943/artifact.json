@@ -1,28 +1,28 @@
 {
-  "setKey": "NoblesseOblige",
-  "slotKey": "sands",
+  "setKey": "HeartOfDepth",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "critRate_",
   "level": 0,
   "substats": [
     {
       "key": "atk",
-      "value": 16.0
-    },
-    {
-      "key": "def_",
-      "value": 5.1
+      "value": 14.0
     },
     {
       "key": "enerRech_",
-      "value": 5.8
+      "value": 6.5
     },
     {
       "key": "def",
-      "value": 16.0
+      "value": 23.0
+    },
+    {
+      "key": "hp_",
+      "value": 4.1
     }
   ],
-  "location": "",
-  "lock": false,
+  "location": "Rosaria",
+  "lock": true,
   "id": 943
 }

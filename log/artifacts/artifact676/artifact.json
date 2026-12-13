@@ -1,17 +1,13 @@
 {
-  "setKey": "DeepwoodMemories",
-  "slotKey": "plume",
+  "setKey": "GildedDreams",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 5.8
-    },
-    {
-      "key": "critRate_",
-      "value": 2.7
+      "key": "def",
+      "value": 21.0
     },
     {
       "key": "hp_",
@@ -20,9 +16,13 @@
     {
       "key": "critDMG_",
       "value": 7.8
+    },
+    {
+      "key": "def_",
+      "value": 5.8
     }
   ],
-  "location": "Yaoyao",
-  "lock": true,
+  "location": "Mualani",
+  "lock": false,
   "id": 676
 }

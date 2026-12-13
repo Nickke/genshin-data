@@ -1,28 +1,28 @@
 {
-  "setKey": "MaidenBeloved",
-  "slotKey": "flower",
+  "setKey": "GladiatorsFinale",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "critDMG_",
   "level": 0,
   "substats": [
     {
-      "key": "atk",
-      "value": 14.0
-    },
-    {
-      "key": "hp_",
-      "value": 5.8
-    },
-    {
-      "key": "eleMas",
-      "value": 23.0
+      "key": "def_",
+      "value": 6.6
     },
     {
       "key": "enerRech_",
-      "value": 5.2
+      "value": 5.8
+    },
+    {
+      "key": "hp_",
+      "value": 4.7
+    },
+    {
+      "key": "atk_",
+      "value": 4.1
     }
   ],
-  "location": "",
+  "location": "Xinyan",
   "lock": true,
   "id": 1807
 }

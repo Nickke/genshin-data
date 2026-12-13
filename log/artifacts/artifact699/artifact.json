@@ -1,28 +1,28 @@
 {
-  "setKey": "HuskOfOpulentDreams",
-  "slotKey": "goblet",
+  "setKey": "GildedDreams",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "eleMas",
-      "value": 21.0
-    },
-    {
-      "key": "enerRech_",
-      "value": 6.5
-    },
-    {
-      "key": "critRate_",
-      "value": 3.9
-    },
-    {
-      "key": "def_",
+      "key": "hp_",
       "value": 5.8
+    },
+    {
+      "key": "atk_",
+      "value": 5.8
+    },
+    {
+      "key": "atk",
+      "value": 14.0
+    },
+    {
+      "key": "eleMas",
+      "value": 23.0
     }
   ],
-  "location": "Yaoyao",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 699
 }

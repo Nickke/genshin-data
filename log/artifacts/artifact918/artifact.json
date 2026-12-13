@@ -1,25 +1,25 @@
 {
-  "setKey": "BloodstainedChivalry",
-  "slotKey": "flower",
+  "setKey": "HeartOfDepth",
+  "slotKey": "sands",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
+    {
+      "key": "critRate_",
+      "value": 2.7
+    },
+    {
+      "key": "hp",
+      "value": 209.0
+    },
     {
       "key": "def",
       "value": 23.0
     },
     {
-      "key": "atk_",
-      "value": 5.8
-    },
-    {
-      "key": "atk",
-      "value": 14.0
-    },
-    {
       "key": "critDMG_",
-      "value": 7.0
+      "value": 7.8
     }
   ],
   "location": "",

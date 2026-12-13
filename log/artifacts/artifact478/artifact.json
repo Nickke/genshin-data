@@ -1,25 +1,25 @@
 {
-  "setKey": "ObsidianCodex",
-  "slotKey": "sands",
+  "setKey": "LongNightsOath",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 6.5
-    },
-    {
-      "key": "hp",
-      "value": 209.0
-    },
-    {
-      "key": "eleMas",
-      "value": 19.0
-    },
-    {
       "key": "critRate_",
-      "value": 2.7
+      "value": 3.9
+    },
+    {
+      "key": "enerRech_",
+      "value": 4.5
+    },
+    {
+      "key": "atk_",
+      "value": 4.1
+    },
+    {
+      "key": "atk",
+      "value": 19.0
     }
   ],
   "location": "",

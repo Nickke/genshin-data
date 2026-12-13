@@ -1,28 +1,28 @@
 {
-  "setKey": "BlizzardStrayer",
-  "slotKey": "plume",
+  "setKey": "MaidenBeloved",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "def_",
+      "key": "atk",
+      "value": 14.0
+    },
+    {
+      "key": "hp_",
       "value": 5.8
     },
     {
-      "key": "atk_",
-      "value": 4.7
-    },
-    {
-      "key": "def",
+      "key": "eleMas",
       "value": 23.0
     },
     {
-      "key": "hp",
-      "value": 239.0
+      "key": "enerRech_",
+      "value": 5.2
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 1885
 }

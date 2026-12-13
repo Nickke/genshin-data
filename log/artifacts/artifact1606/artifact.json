@@ -1,25 +1,25 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "sands",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "atk",
-      "value": 19.0
+      "key": "enerRech_",
+      "value": 6.5
     },
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "def_",
+      "value": 7.3
     },
     {
       "key": "critRate_",
-      "value": 3.9
+      "value": 3.5
     },
     {
-      "key": "hp",
-      "value": 239.0
+      "key": "def",
+      "value": 16.0
     }
   ],
   "location": "",

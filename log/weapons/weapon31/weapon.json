@@ -1,9 +1,9 @@
 {
-  "key": "SilverLight",
-  "level": 80,
-  "ascension": 5,
-  "refinement": 3,
-  "location": "",
+  "key": "SacrificialSword",
+  "level": 90,
+  "ascension": 6,
+  "refinement": 1,
+  "location": "Xingqiu",
   "lock": false,
   "id": 31
 }

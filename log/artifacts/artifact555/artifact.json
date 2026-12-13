@@ -1,28 +1,28 @@
 {
   "setKey": "ScrollOfTheHeroOfCinderCity",
-  "slotKey": "goblet",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
       "key": "atk",
-      "value": 19.0
-    },
-    {
-      "key": "hp",
-      "value": 209.0
-    },
-    {
-      "key": "hp_",
-      "value": 4.1
+      "value": 16.0
     },
     {
       "key": "enerRech_",
-      "value": 4.5
+      "value": 6.5
+    },
+    {
+      "key": "def",
+      "value": 16.0
+    },
+    {
+      "key": "atk_",
+      "value": 4.1
     }
   ],
-  "location": "",
+  "location": "Kachina",
   "lock": false,
   "id": 555
 }

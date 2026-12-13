@@ -1,0 +1,131 @@
+2026-11-22 00:50:27.429|INFO|InventoryKamera|Kamera initialized
+2026-11-22 00:50:29.128|INFO|GenshinProcesor|Scraper initialized
+2026-11-22 00:50:29.166|INFO|MainForm|Inventory Kamera version 2.0.7
+2026-11-22 00:50:29.447|INFO|DatabaseManager|Checking for newer game data...
+2026-11-22 00:50:29.960|INFO|DatabaseManager|Checking for newer game data...
+2026-11-22 00:50:30.028|INFO|MainForm|Game data is up to date (7.2)
+2026-11-22 00:50:30.253|INFO|MainForm|Current game data is up to date with data for 7.2
+2026-12-13 16:34:13.021|INFO|MainForm|Starting scan
+2026-12-13 16:34:13.072|INFO|MainForm|Hotkey registered
+2026-12-13 16:34:13.072|INFO|MainForm|Scan settings: 
+	Game Version Data:			 7.2
+	Weapons:				 True
+	Artifacts:				 True
+	Characters:				 True
+	Dev Items:				 True
+	Materials:				 True
+	Min Weapon Rarity:		 1
+	Min Weapon Level:		 1
+	Equip Weapons:			 True
+	Min Artifact Rarity:	 1
+	Min Artifact Level:		 0
+	Equip Artifacts:		 True
+	Delay:					 0
+2026-12-13 16:34:13.305|DEBUG|Navigation|Checking for GenshinImpact.exe
+2026-12-13 16:34:13.416|DEBUG|Navigation|Found GenshinImpact.exe
+2026-12-13 16:34:13.416|DEBUG|Navigation|Window location (1600x900): x=160, y=101
+2026-12-13 16:34:14.290|INFO|InventoryKamera|Kamera initialized
+2026-12-13 16:34:14.290|INFO|MainForm|Resolution: 1600x900
+2026-12-13 16:35:10.743|INFO|MainForm|Starting scan
+2026-12-13 16:35:10.743|DEBUG|MainForm|Already running
+2026-12-13 16:35:21.299|INFO|MainForm|Starting scan
+2026-12-13 16:35:21.299|DEBUG|MainForm|Already running
+2026-12-13 16:35:22.597|INFO|MainForm|Starting scan
+2026-12-13 16:35:22.597|DEBUG|MainForm|Already running
+2026-12-13 16:35:23.651|INFO|MainForm|Starting scan
+2026-12-13 16:35:23.651|DEBUG|MainForm|Already running
+2026-12-13 16:35:24.608|INFO|MainForm|Hotkey pressed
+2026-12-13 16:35:24.654|INFO|MainForm|Hotkey removed
+2026-12-13 16:35:25.935|INFO|MainForm|Starting scan
+2026-12-13 16:35:25.935|INFO|MainForm|Hotkey registered
+2026-12-13 16:35:25.935|INFO|MainForm|Scan settings: 
+	Game Version Data:			 7.2
+	Weapons:				 True
+	Artifacts:				 True
+	Characters:				 True
+	Dev Items:				 True
+	Materials:				 True
+	Min Weapon Rarity:		 1
+	Min Weapon Level:		 1
+	Equip Weapons:			 True
+	Min Artifact Rarity:	 1
+	Min Artifact Level:		 0
+	Equip Artifacts:		 True
+	Delay:					 0
+2026-12-13 16:35:25.935|DEBUG|Navigation|Checking for GenshinImpact.exe
+2026-12-13 16:35:25.963|DEBUG|Navigation|Found GenshinImpact.exe
+2026-12-13 16:35:25.963|DEBUG|Navigation|Window location (1600x900): x=160, y=101
+2026-12-13 16:35:26.213|INFO|InventoryKamera|Kamera initialized
+2026-12-13 16:35:26.213|INFO|MainForm|Resolution: 1600x900
+2026-12-13 16:35:26.222|INFO|InventoryKamera|Logging directory reset
+2026-12-13 16:35:26.964|DEBUG|InventoryKamera|Added 3 workers
+2026-12-13 16:35:27.067|DEBUG|InventoryKamera|Thread #6 priority: Normal
+2026-12-13 16:35:27.261|DEBUG|InventoryKamera|Thread #9 priority: Normal
+2026-12-13 16:35:27.332|DEBUG|InventoryKamera|Thread #11 priority: Normal
+2026-12-13 16:35:36.245|DEBUG|GenshinProcesor|8 Engines restarted
+2026-12-13 16:35:36.249|INFO|GenshinProcesor|Internally set traveler custom name to nickke
+2026-12-13 16:35:36.280|INFO|GenshinProcesor|Internally set wanderer custom name to zefiro
+2026-12-13 16:35:36.280|INFO|GenshinProcesor|Internally set manekin custom name to bruce
+2026-12-13 16:35:36.280|INFO|GenshinProcesor|Internally set manekina custom name to saphire
+2026-12-13 16:35:36.280|INFO|InventoryKamera|Scanning weapons...
+2026-12-13 16:35:41.920|ERROR|UserInterface|Unable to locate Weapons item count.
+2026-12-13 16:35:43.945|INFO|InventoryKamera|Done scanning weapons
+2026-12-13 16:35:43.945|INFO|InventoryKamera|Scanning artifacts...
+2026-12-13 16:35:47.549|ERROR|UserInterface|Unable to locate Artifacts item count.
+2026-12-13 16:35:49.577|INFO|InventoryKamera|Done scanning artifacts
+2026-12-13 16:35:49.577|INFO|InventoryKamera|Scanning characters...
+2026-12-13 16:35:49.595|DEBUG|InventoryKamera|Thread 9 exit
+2026-12-13 16:35:49.595|DEBUG|InventoryKamera|Thread 6 exit
+2026-12-13 16:35:49.595|DEBUG|InventoryKamera|Thread 11 exit
+2026-12-13 16:35:54.727|DEBUG|CharacterScraper|OCR name region (invert=True) — block: 'equip artifacts
+er's name: anekin's ane:
+
+e [11194' | line: '“ name: ne'
+2026-12-13 16:35:54.817|DEBUG|GenshinProcesor|Most similar string found for anekin as manekin (85,7142857142857%)
+2026-12-13 16:35:54.848|DEBUG|CharacterScraper|Scanned character name as Manekin with element none
+2026-12-13 16:35:54.885|INFO|CharacterScraper|Skipping Manekin: no constellation UI, returning partial data
+2026-12-13 16:35:54.887|INFO|CharacterScraper|Skipping special character Manekin (no constellation UI)
+2026-12-13 16:35:57.022|DEBUG|CharacterScraper|OCR name region (invert=True) — block: 'equip artifacts
+er's name: anekin's ane:
+
+e [11194' | line: '“ name: ne'
+2026-12-13 16:35:57.036|DEBUG|GenshinProcesor|Most similar string found for anekin as manekin (85,7142857142857%)
+2026-12-13 16:35:57.036|DEBUG|CharacterScraper|Scanned character name as Manekin with element none
+2026-12-13 16:35:57.061|INFO|CharacterScraper|Skipping Manekin: no constellation UI, returning partial data
+2026-12-13 16:35:57.061|INFO|CharacterScraper|Skipping special character Manekin (no constellation UI)
+2026-12-13 16:35:59.271|DEBUG|CharacterScraper|OCR name region (invert=True) — block: 'equip artifacts
+er's name: anekin's ane:
+
+e [11194' | line: '“ name: ne'
+2026-12-13 16:35:59.271|DEBUG|GenshinProcesor|Most similar string found for anekin as manekin (85,7142857142857%)
+2026-12-13 16:35:59.271|DEBUG|CharacterScraper|Scanned character name as Manekin with element none
+2026-12-13 16:35:59.308|INFO|CharacterScraper|Skipping Manekin: no constellation UI, returning partial data
+2026-12-13 16:35:59.308|INFO|CharacterScraper|Skipping special character Manekin (no constellation UI)
+2026-12-13 16:36:01.526|DEBUG|CharacterScraper|OCR name region (invert=True) — block: 'equip artifacts
+er's name: anekin's ane:
+
+e [11194' | line: '“ name: ne'
+2026-12-13 16:36:01.532|DEBUG|GenshinProcesor|Most similar string found for anekin as manekin (85,7142857142857%)
+2026-12-13 16:36:01.532|DEBUG|CharacterScraper|Scanned character name as Manekin with element none
+2026-12-13 16:36:01.556|INFO|CharacterScraper|Skipping Manekin: no constellation UI, returning partial data
+2026-12-13 16:36:01.556|INFO|CharacterScraper|Skipping special character Manekin (no constellation UI)
+2026-12-13 16:36:03.969|INFO|InventoryKamera|Done scanning characters
+2026-12-13 16:36:03.969|INFO|InventoryKamera|Scanning character development materials...
+2026-12-13 16:36:07.407|DEBUG|MaterialScraper|Scanned mora input: System.Collections.Generic.List`1[System.String]
+2026-12-13 16:36:07.407|DEBUG|MaterialScraper|Parsed mora input: 
+2026-12-13 16:36:07.436|ERROR|UserInterface|Unable to parse mora count
+2026-12-13 16:36:14.278|WARN|InventoryScraper|ProcessScreenshot: no blobs detected in screenshot, returning empty page.
+2026-12-13 16:36:14.595|DEBUG|MaterialScraper|Scanning material page 1
+2026-12-13 16:36:14.595|DEBUG|MaterialScraper|Located 0 possible item locations on page.
+2026-12-13 16:36:14.595|WARN|MaterialScraper|Scan_Materials: page 1 returned no scannable items; aborting scan.
+2026-12-13 16:36:16.629|INFO|InventoryKamera|Done scanning character development materials
+2026-12-13 16:36:16.629|INFO|InventoryKamera|Scanning materials...
+2026-12-13 16:36:26.332|WARN|InventoryScraper|ProcessScreenshot: no blobs detected in screenshot, returning empty page.
+2026-12-13 16:36:26.605|DEBUG|MaterialScraper|Scanning material page 1
+2026-12-13 16:36:26.605|DEBUG|MaterialScraper|Located 0 possible item locations on page.
+2026-12-13 16:36:26.605|WARN|MaterialScraper|Scan_Materials: page 1 returned no scannable items; aborting scan.
+2026-12-13 16:36:28.618|INFO|InventoryKamera|Done scanning materials
+2026-12-13 16:36:28.690|INFO|MainForm|Data converted to GOOD
+2026-12-13 16:36:28.965|INFO|MainForm|Exported data
+2026-12-13 16:36:29.056|INFO|MainForm|Auto-copied JSON to C:\Users\nicob\Documents\GitHub\genshin-data\GenshinData
+2026-12-13 16:39:44.958|INFO|MainForm|Auto-copied log to C:\Users\nicob\Documents\GitHub\genshin-data\log

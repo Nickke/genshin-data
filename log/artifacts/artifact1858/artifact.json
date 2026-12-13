@@ -1,17 +1,13 @@
 {
-  "setKey": "MaidenBeloved",
+  "setKey": "GladiatorsFinale",
   "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "eleMas",
   "level": 0,
   "substats": [
     {
-      "key": "critDMG_",
-      "value": 5.4
-    },
-    {
-      "key": "critRate_",
-      "value": 3.9
+      "key": "def",
+      "value": 16.0
     },
     {
       "key": "atk",
@@ -19,10 +15,14 @@
     },
     {
       "key": "atk_",
-      "value": 4.7
+      "value": 4.1
+    },
+    {
+      "key": "hp_",
+      "value": 5.3
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 1858
 }

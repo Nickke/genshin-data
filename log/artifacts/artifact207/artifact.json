@@ -1,25 +1,25 @@
 {
   "setKey": "HeartOfTheFurnace",
-  "slotKey": "plume",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 5.8
+      "key": "enerRech_",
+      "value": 6.5
     },
     {
       "key": "atk_",
       "value": 5.3
     },
     {
-      "key": "hp",
-      "value": 269.0
+      "key": "def",
+      "value": 19.0
     },
     {
-      "key": "enerRech_",
-      "value": 5.8
+      "key": "eleMas",
+      "value": 21.0
     }
   ],
   "location": "",

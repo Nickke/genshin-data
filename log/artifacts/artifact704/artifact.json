@@ -1,5 +1,5 @@
 {
-  "setKey": "EmblemOfSeveredFate",
+  "setKey": "DeepwoodMemories",
   "slotKey": "flower",
   "rarity": 5,
   "mainStatKey": "hp",
@@ -7,22 +7,22 @@
   "substats": [
     {
       "key": "atk",
-      "value": 18.0
+      "value": 19.0
     },
     {
-      "key": "def_",
-      "value": 5.1
+      "key": "enerRech_",
+      "value": 5.2
     },
     {
-      "key": "atk_",
-      "value": 4.1
+      "key": "eleMas",
+      "value": 16.0
     },
     {
-      "key": "critRate_",
-      "value": 2.7
+      "key": "hp_",
+      "value": 5.8
     }
   ],
-  "location": "Mona",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 704
 }

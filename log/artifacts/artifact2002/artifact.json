@@ -1,17 +1,13 @@
 {
-  "setKey": "Scholar",
-  "slotKey": "plume",
+  "setKey": "Adventurer",
+  "slotKey": "flower",
   "rarity": 3,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 3.1
-    },
-    {
-      "key": "hp",
-      "value": 143.0
+      "key": "critDMG_",
+      "value": 4.2
     }
   ],
   "location": "",

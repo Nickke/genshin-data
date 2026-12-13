@@ -1,13 +1,25 @@
 {
-  "setKey": "BloodstainedChivalry",
-  "slotKey": "goblet",
-  "rarity": 4,
-  "mainStatKey": "atk_",
+  "setKey": "MaidenBeloved",
+  "slotKey": "sands",
+  "rarity": 5,
+  "mainStatKey": "eleMas",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 114470.0
+      "key": "atk",
+      "value": 14.0
+    },
+    {
+      "key": "hp",
+      "value": 269.0
+    },
+    {
+      "key": "hp_",
+      "value": 4.7
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.8
     }
   ],
   "location": "",

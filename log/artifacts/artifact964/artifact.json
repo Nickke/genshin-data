@@ -1,28 +1,28 @@
 {
-  "setKey": "CrimsonWitchOfFlames",
-  "slotKey": "sands",
+  "setKey": "BloodstainedChivalry",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
+    {
+      "key": "def",
+      "value": 21.0
+    },
     {
       "key": "enerRech_",
       "value": 5.8
     },
     {
-      "key": "eleMas",
-      "value": 21.0
-    },
-    {
-      "key": "def",
-      "value": 23.0
+      "key": "hp_",
+      "value": 4.7
     },
     {
       "key": "atk_",
-      "value": 5.3
+      "value": 4.7
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 964
 }

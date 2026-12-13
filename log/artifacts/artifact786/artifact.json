@@ -1,28 +1,28 @@
 {
   "setKey": "EmblemOfSeveredFate",
-  "slotKey": "circlet",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "heal_",
+  "mainStatKey": "cryo_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "atk",
-      "value": 14.0
-    },
-    {
-      "key": "eleMas",
-      "value": 21.0
-    },
-    {
       "key": "hp",
-      "value": 209.0
+      "value": 269.0
     },
     {
-      "key": "hp_",
-      "value": 5.3
+      "key": "atk_",
+      "value": 4.7
+    },
+    {
+      "key": "enerRech_",
+      "value": 6.5
+    },
+    {
+      "key": "def_",
+      "value": 6.6
     }
   ],
-  "location": "Mika",
-  "lock": false,
+  "location": "Rosaria",
+  "lock": true,
   "id": 786
 }

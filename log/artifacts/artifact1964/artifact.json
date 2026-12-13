@@ -1,13 +1,25 @@
 {
-  "setKey": "Gambler",
-  "slotKey": "goblet",
-  "rarity": 4,
-  "mainStatKey": "pyro_dmg_",
+  "setKey": "BlizzardStrayer",
+  "slotKey": "sands",
+  "rarity": 5,
+  "mainStatKey": "eleMas",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 14470.0
+      "key": "enerRech_",
+      "value": 5.8
+    },
+    {
+      "key": "atk",
+      "value": 14.0
+    },
+    {
+      "key": "hp",
+      "value": 209.0
+    },
+    {
+      "key": "atk_",
+      "value": 5.3
     }
   ],
   "location": "",

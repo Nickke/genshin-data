@@ -1,25 +1,25 @@
 {
-  "setKey": "AubadeOfMorningstarAndMoon",
-  "slotKey": "circlet",
+  "setKey": "ADayCarvedFromRisingWinds",
+  "slotKey": "goblet",
   "rarity": 5,
   "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
-      "key": "atk",
-      "value": 14.0
+      "key": "hp",
+      "value": 239.0
     },
     {
-      "key": "enerRech_",
-      "value": 5.2
-    },
-    {
-      "key": "def_",
+      "key": "hp_",
       "value": 5.8
     },
     {
-      "key": "eleMas",
-      "value": 21.0
+      "key": "def",
+      "value": 19.0
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.8
     }
   ],
   "location": "",

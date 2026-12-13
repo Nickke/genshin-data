@@ -1,28 +1,28 @@
 {
-  "setKey": "ObsidianCodex",
-  "slotKey": "plume",
+  "setKey": "NightOfTheSkysUnveiling",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hydro_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 4.1
+      "key": "def",
+      "value": 16.0
     },
     {
       "key": "hp",
-      "value": 269.0
+      "value": 209.0
     },
     {
-      "key": "atk_",
-      "value": 5.8
-    },
-    {
-      "key": "def",
+      "key": "eleMas",
       "value": 21.0
+    },
+    {
+      "key": "def_",
+      "value": 5.8
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 461
 }

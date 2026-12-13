@@ -1,16 +1,28 @@
 {
-  "setKey": "Instructor",
-  "slotKey": "flower",
-  "rarity": 4,
-  "mainStatKey": "hp",
+  "setKey": "BlizzardStrayer",
+  "slotKey": "sands",
+  "rarity": 5,
+  "mainStatKey": "enerRech_",
   "level": 0,
   "substats": [
     {
-      "key": "enerRech_",
-      "value": 4.7
+      "key": "atk",
+      "value": 14.0
+    },
+    {
+      "key": "critRate_",
+      "value": 3.9
+    },
+    {
+      "key": "eleMas",
+      "value": 23.0
+    },
+    {
+      "key": "hp_",
+      "value": 5.8
     }
   ],
-  "location": "",
+  "location": "Mika",
   "lock": false,
   "id": 1968
 }

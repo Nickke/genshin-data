@@ -1,9 +1,9 @@
 {
-  "key": "SacrificialSword",
+  "key": "PrototypeRancour",
   "level": 90,
   "ascension": 6,
-  "refinement": 5,
-  "location": "Furina",
+  "refinement": 2,
+  "location": "Kirara",
   "lock": false,
   "id": 27
 }

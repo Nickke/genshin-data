@@ -1,25 +1,25 @@
 {
-  "setKey": "SilkenMoonsSerenade",
-  "slotKey": "plume",
+  "setKey": "AubadeOfMorningstarAndMoon",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "def_",
-      "value": 5.8
-    },
-    {
-      "key": "hp",
-      "value": 269.0
+      "key": "atk",
+      "value": 18.0
     },
     {
       "key": "def",
-      "value": 16.0
+      "value": 21.0
+    },
+    {
+      "key": "def_",
+      "value": 7.3
     },
     {
       "key": "hp_",
-      "value": 4.7
+      "value": 5.3
     }
   ],
   "location": "",

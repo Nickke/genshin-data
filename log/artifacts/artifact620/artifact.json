@@ -1,25 +1,25 @@
 {
-  "setKey": "MarechausseeHunter",
-  "slotKey": "goblet",
+  "setKey": "GoldenTroupe",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "atk",
-      "value": 14.0
-    },
-    {
-      "key": "def_",
-      "value": 6.6
+      "key": "hp",
+      "value": 239.0
     },
     {
       "key": "def",
-      "value": 23.0
+      "value": 19.0
     },
     {
-      "key": "critDMG_",
-      "value": 7.0
+      "key": "def_",
+      "value": 5.8
+    },
+    {
+      "key": "enerRech_",
+      "value": 5.8
     }
   ],
   "location": "",

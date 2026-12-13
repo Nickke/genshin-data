@@ -1,13 +1,13 @@
 {
-  "setKey": "TravelingDoctor",
+  "setKey": "GladiatorsFinale",
   "slotKey": "flower",
-  "rarity": 3,
+  "rarity": 4,
   "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
-      "key": "atk_",
-      "value": 3.5
+      "key": "",
+      "value": 117.0
     }
   ],
   "location": "",

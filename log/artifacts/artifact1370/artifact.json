@@ -1,28 +1,28 @@
 {
-  "setKey": "ViridescentVenerer",
-  "slotKey": "goblet",
+  "setKey": "WanderersTroupe",
+  "slotKey": "circlet",
   "rarity": 5,
   "mainStatKey": "atk_",
   "level": 0,
   "substats": [
+    {
+      "key": "critDMG_",
+      "value": 5.4
+    },
     {
       "key": "def",
       "value": 19.0
     },
     {
       "key": "atk",
-      "value": 16.0
+      "value": 19.0
     },
     {
-      "key": "critRate_",
-      "value": 3.1
-    },
-    {
-      "key": "enerRech_",
-      "value": 6.5
+      "key": "eleMas",
+      "value": 21.0
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 1370
 }

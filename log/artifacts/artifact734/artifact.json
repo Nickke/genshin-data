@@ -1,28 +1,28 @@
 {
-  "setKey": "EmblemOfSeveredFate",
-  "slotKey": "plume",
+  "setKey": "HuskOfOpulentDreams",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
       "key": "eleMas",
-      "value": 19.0
-    },
-    {
-      "key": "def",
-      "value": 23.0
+      "value": 21.0
     },
     {
       "key": "enerRech_",
-      "value": 5.8
+      "value": 6.5
     },
     {
-      "key": "hp",
-      "value": 239.0
+      "key": "critRate_",
+      "value": 3.9
+    },
+    {
+      "key": "def_",
+      "value": 5.8
     }
   ],
-  "location": "Beidou",
+  "location": "Yaoyao",
   "lock": false,
   "id": 734
 }

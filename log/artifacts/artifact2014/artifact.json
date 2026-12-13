@@ -1,13 +1,17 @@
 {
-  "setKey": "Scholar",
-  "slotKey": "sands",
+  "setKey": "Berserker",
+  "slotKey": "circlet",
   "rarity": 3,
-  "mainStatKey": "hp_",
+  "mainStatKey": "atk_",
   "level": 0,
   "substats": [
     {
       "key": "eleMas",
-      "value": 10.0
+      "value": 11.0
+    },
+    {
+      "key": "def_",
+      "value": 3.1
     }
   ],
   "location": "",

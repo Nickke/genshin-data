@@ -1,25 +1,25 @@
 {
-  "setKey": "SilkenMoonsSerenade",
-  "slotKey": "sands",
+  "setKey": "AubadeOfMorningstarAndMoon",
+  "slotKey": "plume",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
       "key": "enerRech_",
-      "value": 6.5
+      "value": 4.5
     },
     {
       "key": "hp_",
-      "value": 5.3
+      "value": 4.1
     },
     {
-      "key": "atk",
-      "value": 19.0
+      "key": "def_",
+      "value": 6.6
     },
     {
       "key": "def",
-      "value": 16.0
+      "value": 19.0
     }
   ],
   "location": "",

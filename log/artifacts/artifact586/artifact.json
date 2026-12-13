@@ -1,28 +1,28 @@
 {
-  "setKey": "GoldenTroupe",
-  "slotKey": "sands",
+  "setKey": "ScrollOfTheHeroOfCinderCity",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "dendro_dmg_",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
-      "value": 5.8
-    },
-    {
-      "key": "enerRech_",
-      "value": 5.8
-    },
-    {
-      "key": "eleMas",
-      "value": 19.0
+      "key": "hp",
+      "value": 209.0
     },
     {
       "key": "def",
       "value": 16.0
+    },
+    {
+      "key": "atk_",
+      "value": 5.8
+    },
+    {
+      "key": "hp_",
+      "value": 4.7
     }
   ],
   "location": "",
-  "lock": false,
+  "lock": true,
   "id": 586
 }

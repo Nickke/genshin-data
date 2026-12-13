@@ -1,28 +1,24 @@
 {
-  "setKey": "ViridescentVenerer",
-  "slotKey": "circlet",
-  "rarity": 5,
-  "mainStatKey": "eleMas",
-  "level": 20,
+  "setKey": "Berserker",
+  "slotKey": "goblet",
+  "rarity": 4,
+  "mainStatKey": "atk_",
+  "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 3.0
-    },
-    {
-      "key": "hp_",
-      "value": 8.2
-    },
-    {
       "key": "enerRech_",
-      "value": 12.3
+      "value": 41.7
     },
     {
-      "key": "atk_",
-      "value": 5.8
+      "key": "critRate_",
+      "value": 4.7
+    },
+    {
+      "key": "critDMG_",
+      "value": 6.2
     }
   ],
-  "location": "YumemizukiMizuki",
+  "location": "",
   "lock": false,
   "id": 192
 }

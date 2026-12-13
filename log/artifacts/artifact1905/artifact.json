@@ -1,17 +1,25 @@
 {
-  "setKey": "HeartOfTheFurnace",
+  "setKey": "MaidenBeloved",
   "slotKey": "plume",
-  "rarity": 4,
+  "rarity": 5,
   "mainStatKey": "atk",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 1.0
+      "key": "enerRech_",
+      "value": 6.5
     },
     {
       "key": "eleMas",
-      "value": 17.0
+      "value": 21.0
+    },
+    {
+      "key": "hp",
+      "value": 209.0
+    },
+    {
+      "key": "def_",
+      "value": 5.1
     }
   ],
   "location": "",

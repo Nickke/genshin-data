@@ -1,28 +1,28 @@
 {
   "setKey": "GladiatorsFinale",
-  "slotKey": "circlet",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "critDMG_",
+  "mainStatKey": "anemo_dmg_",
   "level": 0,
   "substats": [
     {
       "key": "def_",
-      "value": 6.6
+      "value": 5.1
     },
     {
       "key": "enerRech_",
       "value": 5.8
     },
     {
-      "key": "hp_",
-      "value": 4.7
+      "key": "hp",
+      "value": 209.0
     },
     {
-      "key": "atk_",
-      "value": 4.1
+      "key": "eleMas",
+      "value": 16.0
     }
   ],
-  "location": "Xinyan",
+  "location": "",
   "lock": true,
   "id": 1731
 }

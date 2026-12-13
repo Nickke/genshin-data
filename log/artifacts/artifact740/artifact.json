@@ -1,8 +1,8 @@
 {
   "setKey": "EmblemOfSeveredFate",
-  "slotKey": "sands",
+  "slotKey": "flower",
   "rarity": 5,
-  "mainStatKey": "atk_",
+  "mainStatKey": "hp",
   "level": 0,
   "substats": [
     {
@@ -10,19 +10,19 @@
       "value": 16.0
     },
     {
-      "key": "hp",
-      "value": 209.0
-    },
-    {
-      "key": "hp_",
-      "value": 4.7
-    },
-    {
       "key": "enerRech_",
-      "value": 5.8
+      "value": 5.2
+    },
+    {
+      "key": "eleMas",
+      "value": 19.0
+    },
+    {
+      "key": "atk_",
+      "value": 4.7
     }
   ],
-  "location": "Beidou",
+  "location": "Lisa",
   "lock": true,
   "id": 740
 }

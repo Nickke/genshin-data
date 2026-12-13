@@ -1,28 +1,28 @@
 {
-  "setKey": "WanderersTroupe",
-  "slotKey": "flower",
+  "setKey": "NoblesseOblige",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
+      "key": "hp",
+      "value": 269.0
+    },
+    {
       "key": "hp_",
-      "value": 4.1
-    },
-    {
-      "key": "critRate_",
-      "value": 3.1
-    },
-    {
-      "key": "critDMG_",
-      "value": 6.2
+      "value": 5.8
     },
     {
       "key": "atk",
-      "value": 19.0
+      "value": 18.0
+    },
+    {
+      "key": "eleMas",
+      "value": 23.0
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 1006
 }

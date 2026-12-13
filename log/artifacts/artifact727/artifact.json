@@ -1,28 +1,28 @@
 {
-  "setKey": "EmblemOfSeveredFate",
-  "slotKey": "plume",
+  "setKey": "EchoesOfAnOffering",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "atk",
+  "mainStatKey": "geo_dmg_",
   "level": 0,
   "substats": [
-    {
-      "key": "hp_",
-      "value": 4.1
-    },
     {
       "key": "def",
       "value": 23.0
     },
     {
-      "key": "enerRech_",
-      "value": 4.5
+      "key": "hp",
+      "value": 239.0
     },
     {
-      "key": "atk_",
-      "value": 5.8
+      "key": "atk",
+      "value": 16.0
+    },
+    {
+      "key": "critDMG_",
+      "value": 5.4
     }
   ],
-  "location": "Dori",
-  "lock": true,
+  "location": "",
+  "lock": false,
   "id": 727
 }

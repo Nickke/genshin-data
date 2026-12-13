@@ -1,28 +1,28 @@
 {
-  "setKey": "CelestialGift",
-  "slotKey": "circlet",
+  "setKey": "DisenchantmentInDeepShadow",
+  "slotKey": "goblet",
   "rarity": 5,
-  "mainStatKey": "critRate_",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "hp",
-      "value": 239.0
-    },
-    {
-      "key": "eleMas",
-      "value": 16.0
-    },
-    {
-      "key": "def",
-      "value": 19.0
-    },
-    {
       "key": "atk",
       "value": 14.0
+    },
+    {
+      "key": "hp",
+      "value": 269.0
+    },
+    {
+      "key": "critRate_",
+      "value": 3.5
+    },
+    {
+      "key": "enerRech_",
+      "value": 6.5
     }
   ],
   "location": "",
-  "lock": true,
+  "lock": false,
   "id": 294
 }

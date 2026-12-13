@@ -1,17 +1,13 @@
 {
-  "setKey": "Berserker",
+  "setKey": "AubadeOfMorningstarAndMoon",
   "slotKey": "circlet",
   "rarity": 4,
-  "mainStatKey": "atk_",
+  "mainStatKey": "hp_",
   "level": 0,
   "substats": [
     {
-      "key": "",
-      "value": 117.0
-    },
-    {
-      "key": "atk",
-      "value": 16.0
+      "key": "eleMas",
+      "value": 137.0
     }
   ],
   "location": "",

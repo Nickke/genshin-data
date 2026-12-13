@@ -1,28 +1,28 @@
 {
-  "setKey": "DeepwoodMemories",
-  "slotKey": "flower",
+  "setKey": "FlowerOfParadiseLost",
+  "slotKey": "circlet",
   "rarity": 5,
-  "mainStatKey": "hp",
+  "mainStatKey": "def_",
   "level": 0,
   "substats": [
     {
-      "key": "hp_",
+      "key": "critRate_",
+      "value": 3.9
+    },
+    {
+      "key": "enerRech_",
       "value": 5.8
     },
     {
-      "key": "def_",
-      "value": 5.1
+      "key": "critDMG_",
+      "value": 5.4
     },
     {
-      "key": "def",
-      "value": 16.0
-    },
-    {
-      "key": "atk",
-      "value": 14.0
+      "key": "hp",
+      "value": 269.0
     }
   ],
-  "location": "Yaoyao",
-  "lock": false,
+  "location": "YunJin",
+  "lock": true,
   "id": 668
 }
